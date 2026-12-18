@@ -108,6 +108,8 @@ const boot=d=>{ d=d||{}; sir=Engine.normalize(d.sir||EXAMPLES[0].sir); t=d.sir?d
 boot();
 $('edgo').disabled=true; $('png').hidden=$('js').hidden=$('vid').hidden=false;
 fetch('/api/status').then(r=>r.json()).then(st=>{ model=!!st.model; $('note').textContent=st.note; $('imgrow').hidden=!st.vision;
-  if (model) setBusy(busy); else $('build').textContent='Model not connected'; }).catch(()=>{ $('build').textContent='App server not reachable'; $('note').textContent='Start it with: python -m sceneagents app'; });
+  if (model) setBusy(busy); else $('build').textContent='Model not connected'; }).catch(()=>{ const local=/^(127\.0\.0\.1|localhost|\[::1\])$/.test(location.hostname);
+  $('build').textContent=local?'App server not reachable':'Agents run on your computer';
+  $('note').innerHTML=local?'Start it with: <code>python -m sceneagents app</code>':'This online version plays, edits and saves scenes. To build new scenes with the AI agents, download the app and double-click its start file: see the <a href="https://github.com/Tahar159/thesis-appliaction#readme">instructions</a>.'; });
 window.__app={get sir(){return sir;},get log(){return log;}};
 }
