@@ -1,0 +1,479 @@
+[
+ {
+  "id": "f1",
+  "domain": "functions",
+  "instruction": "Plot f(x) = x^2 - 2x on axes and slide a tangent line along the curve, showing its slope live.",
+  "expect": {
+   "types": {
+    "axes": 1,
+    "curve": 1,
+    "tangent": 1
+   },
+   "function": "x^2-2*x",
+   "live": "slope",
+   "motion": true
+  }
+ },
+ {
+  "id": "f2",
+  "domain": "functions",
+  "instruction": "Plot y = sin(x) from 0 to 2π and shade the area under the curve between 0 and π.",
+  "expect": {
+   "types": {
+    "axes": 1,
+    "curve": 1,
+    "area": 1
+   },
+   "function": "sin(x)",
+   "params": [
+    [
+     "area",
+     "a",
+     0
+    ],
+    [
+     "area",
+     "b",
+     3.14159
+    ]
+   ]
+  }
+ },
+ {
+  "id": "f3",
+  "domain": "functions",
+  "instruction": "Show how a Riemann sum for x^2 on the interval from 0 to 3 gets closer to the integral: grow the number of rectangles from 3 to 30 and show the value of the sum live.",
+  "expect": {
+   "types": {
+    "axes": 1,
+    "curve": 1,
+    "riemann": 1
+   },
+   "function": "x^2",
+   "params": [
+    [
+     "riemann",
+     "a",
+     0
+    ],
+    [
+     "riemann",
+     "b",
+     3
+    ]
+   ],
+   "live": "value",
+   "motion": true
+  }
+ },
+ {
+  "id": "f4",
+  "domain": "functions",
+  "instruction": "Draw y = e^x and y = ln(x) on the same axes, with a label next to each curve.",
+  "expect": {
+   "types": {
+    "axes": 1,
+    "curve": 2,
+    "text": 2
+   },
+   "function": [
+    "exp(x)",
+    "ln(x)"
+   ]
+  }
+ },
+ {
+  "id": "f5",
+  "domain": "functions",
+  "instruction": "Plot a damped oscillation y = e^(-x/4) cos(3x) for x from 0 to 10, drawing the curve from left to right.",
+  "expect": {
+   "types": {
+    "axes": 1,
+    "curve": 1
+   },
+   "function": "exp(-x/4)*cos(3*x)",
+   "draws": "curve"
+  }
+ },
+ {
+  "id": "f6",
+  "domain": "functions",
+  "instruction": "Move a point along y = x^3 - 3x from x = -2 to x = 2 and show its x and y coordinates live.",
+  "expect": {
+   "types": {
+    "axes": 1,
+    "curve": 1,
+    "point": 1
+   },
+   "function": "x^3-3*x",
+   "live": "y",
+   "motion": true
+  }
+ },
+ {
+  "id": "f7",
+  "domain": "functions",
+  "instruction": "Draw the parabola y = x^2 - 4 and mark its two roots with points.",
+  "expect": {
+   "types": {
+    "axes": 1,
+    "curve": 1,
+    "point": 2
+   },
+   "function": "x^2-4",
+   "points_x": [
+    -2,
+    2
+   ]
+  }
+ },
+ {
+  "id": "f8",
+  "domain": "functions",
+  "instruction": "在坐标轴上画出 y = cos(x)，并让一条切线沿曲线移动，实时显示斜率。",
+  "expect": {
+   "types": {
+    "axes": 1,
+    "curve": 1,
+    "tangent": 1
+   },
+   "function": "cos(x)",
+   "live": "slope",
+   "motion": true,
+   "chinese": true
+  }
+ },
+ {
+  "id": "s1",
+  "domain": "algorithms",
+  "instruction": "Animate bubble sort on 7, 2, 9, 4, 1, 6.",
+  "expect": {
+   "types": {
+    "bars": 1
+   },
+   "values": [
+    7,
+    2,
+    9,
+    4,
+    1,
+    6
+   ],
+   "sort": "bubble"
+  }
+ },
+ {
+  "id": "s2",
+  "domain": "algorithms",
+  "instruction": "Animate selection sort on 12, 5, 8, 3, 15, 1, 9.",
+  "expect": {
+   "types": {
+    "bars": 1
+   },
+   "values": [
+    12,
+    5,
+    8,
+    3,
+    15,
+    1,
+    9
+   ],
+   "sort": "selection"
+  }
+ },
+ {
+  "id": "s3",
+  "domain": "algorithms",
+  "instruction": "Animate insertion sort on 4, 3, 2, 10, 12, 1, 5, 6.",
+  "expect": {
+   "types": {
+    "bars": 1
+   },
+   "values": [
+    4,
+    3,
+    2,
+    10,
+    12,
+    1,
+    5,
+    6
+   ],
+   "sort": "insertion"
+  }
+ },
+ {
+  "id": "s4",
+  "domain": "algorithms",
+  "instruction": "Show a bar chart of the values 5, 9, 3, 7 with a title, growing the bars from zero.",
+  "expect": {
+   "types": {
+    "bars": 1,
+    "text": 1
+   },
+   "values": [
+    5,
+    9,
+    3,
+    7
+   ],
+   "draws": "bars"
+  }
+ },
+ {
+  "id": "s5",
+  "domain": "algorithms",
+  "instruction": "用柱状图演示冒泡排序，数据为 6, 1, 8, 3, 5。",
+  "expect": {
+   "types": {
+    "bars": 1
+   },
+   "values": [
+    6,
+    1,
+    8,
+    3,
+    5
+   ],
+   "sort": "bubble",
+   "chinese": true
+  }
+ },
+ {
+  "id": "c1",
+  "domain": "chemistry",
+  "instruction": "Build a water molecule with its name as a title.",
+  "expect": {
+   "types": {
+    "text": 1
+   },
+   "atoms": {
+    "O": 1,
+    "H": 2
+   },
+   "bonds": {
+    "1": 2
+   }
+  }
+ },
+ {
+  "id": "c2",
+  "domain": "chemistry",
+  "instruction": "Show carbon dioxide with its double bonds.",
+  "expect": {
+   "atoms": {
+    "C": 1,
+    "O": 2
+   },
+   "bonds": {
+    "2": 2
+   }
+  }
+ },
+ {
+  "id": "c3",
+  "domain": "chemistry",
+  "instruction": "Draw methane with all its bonds, atoms appearing one after another.",
+  "expect": {
+   "atoms": {
+    "C": 1,
+    "H": 4
+   },
+   "bonds": {
+    "1": 4
+   },
+   "intro_order": true
+  }
+ },
+ {
+  "id": "c4",
+  "domain": "chemistry",
+  "instruction": "Draw ammonia, NH3.",
+  "expect": {
+   "atoms": {
+    "N": 1,
+    "H": 3
+   },
+   "bonds": {
+    "1": 3
+   }
+  }
+ },
+ {
+  "id": "c5",
+  "domain": "chemistry",
+  "instruction": "Draw ethene, C2H4, with the double bond between the carbon atoms.",
+  "expect": {
+   "atoms": {
+    "C": 2,
+    "H": 4
+   },
+   "bonds": {
+    "1": 4,
+    "2": 1
+   }
+  }
+ },
+ {
+  "id": "c6",
+  "domain": "chemistry",
+  "instruction": "Draw acetylene, C2H2, as a straight molecule with its triple bond.",
+  "expect": {
+   "atoms": {
+    "C": 2,
+    "H": 2
+   },
+   "bonds": {
+    "1": 2,
+    "3": 1
+   },
+   "collinear": true
+  }
+ },
+ {
+  "id": "c7",
+  "domain": "chemistry",
+  "instruction": "Draw benzene, C6H6, with alternating double bonds and all hydrogen atoms.",
+  "expect": {
+   "atoms": {
+    "C": 6,
+    "H": 6
+   },
+   "bonds": {
+    "1": 9,
+    "2": 3
+   }
+  }
+ },
+ {
+  "id": "p1",
+  "domain": "physics",
+  "instruction": "Simulate a simple pendulum with a rigid rod swinging about a fixed pivot.",
+  "expect": {
+   "types": {
+    "circle": 1,
+    "link": 1
+   },
+   "motion": true,
+   "rigid": true,
+   "periodic": true
+  }
+ },
+ {
+  "id": "p2",
+  "domain": "physics",
+  "instruction": "Show a block on a spring oscillating horizontally next to a wall.",
+  "expect": {
+   "types": {
+    "rect": 1
+   },
+   "spring": true,
+   "motion": true,
+   "periodic": true
+  }
+ },
+ {
+  "id": "p3",
+  "domain": "physics",
+  "instruction": "Show a ball in projectile motion following a parabola, without air resistance.",
+  "expect": {
+   "types": {
+    "circle": 1
+   },
+   "motion": true,
+   "parabolic": true
+  }
+ },
+ {
+  "id": "p4",
+  "domain": "physics",
+  "instruction": "Show a planet moving on a circular orbit around a star at constant speed.",
+  "expect": {
+   "types": {
+    "circle": 2
+   },
+   "motion": true,
+   "circular": true
+  }
+ },
+ {
+  "id": "p5",
+  "domain": "physics",
+  "instruction": "Draw the force diagram of a block at rest on a table: gravity down and normal force up, as labelled arrows.",
+  "expect": {
+   "types": {
+    "rect": 1,
+    "text": 2
+   },
+   "arrows": 2
+  }
+ },
+ {
+  "id": "p6",
+  "domain": "physics",
+  "instruction": "模拟单摆的周期运动，并显示周期公式。",
+  "expect": {
+   "types": {
+    "circle": 1,
+    "link": 1,
+    "text": 1
+   },
+   "motion": true,
+   "rigid": true,
+   "periodic": true,
+   "chinese": true
+  }
+ },
+ {
+  "id": "g1",
+  "domain": "diagrams",
+  "instruction": "Draw a right triangle with sides labelled a, b and c, and the formula a² + b² = c² next to it.",
+  "expect": {
+   "types": {
+    "polygon": 1,
+    "text": 4
+   },
+   "right_angle": true
+  }
+ },
+ {
+  "id": "g2",
+  "domain": "diagrams",
+  "instruction": "Draw a flow chart with three boxes, Input, Encoder and Output, joined left to right by arrows.",
+  "expect": {
+   "types": {
+    "rect": 3
+   },
+   "arrows": 2,
+   "words": [
+    "Input",
+    "Encoder",
+    "Output"
+   ]
+  }
+ },
+ {
+  "id": "g3",
+  "domain": "diagrams",
+  "instruction": "Draw a neural network with 3 input nodes, 4 hidden nodes and 2 output nodes, fully connected between layers.",
+  "expect": {
+   "types": {
+    "circle": 9,
+    "link": 20
+   }
+  }
+ },
+ {
+  "id": "g4",
+  "domain": "diagrams",
+  "instruction": "Draw a circle and show its radius as a labelled line from the centre to the edge.",
+  "expect": {
+   "types": {
+    "circle": 1,
+    "text": 1
+   },
+   "radius_line": true
+  }
+ }
+]

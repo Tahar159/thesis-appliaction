@@ -1,0 +1,11 @@
+# Your model settings: never commit them
+config.json
+.env
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+# Generated scenes
+output/

@@ -1,0 +1,7 @@
+{
+  "_help": "Copy to config.json. Any OpenAI-compatible service works. Replace the model names with ones your provider offers; set vision to true only for models that read images.",
+  "common": { "base_url": "https://YOUR-PROVIDER/v1", "api_key_env": "SCENE_API_KEY", "temperature": 0.2, "vision": false },
+  "light":    { "model": "YOUR-SMALL-MODEL" },
+  "standard": { "model": "YOUR-STANDARD-MODEL" },
+  "strong":   { "model": "YOUR-STRONGEST-MODEL" }
+}

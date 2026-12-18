@@ -1,0 +1,70 @@
+"""The browser app: progress events, the edit agent, and the local server's safety checks."""
+import asyncio, json, threading, urllib.request
+from http.server import ThreadingHTTPServer
+from pathlib import Path
+import pytest
+from autogen_ext.models.replay import ReplayChatCompletionClient
+from sceneagents.agents import Pipeline, edit
+from sceneagents.engine import normalize
+from test_all import EX, GEO, PLAN, STYLE, TL, D
+
+ROOT = Path(__file__).parent.parent
+
+
+def scripted(monkeypatch, **replies):
+    import sceneagents.agents as A
+    from autogen_agentchat.agents import AssistantAgent as real
+    box = {k: ReplayChatCompletionClient(v) for k, v in replies.items()}
+    monkeypatch.setattr(A, "AssistantAgent", lambda role, model_client, system_message: real(role, model_client=box[role], system_message=system_message))
+
+
+def test_progress_events(monkeypatch):
+    bad = {**GEO, "f": dict(axes="nope", expr="x^2-4")}
+    scripted(monkeypatch, parser=[PLAN], geometry=[D(dict(geometric=bad)), D(dict(geometric=dict(f=GEO["f"])))], style=[STYLE], animation=[TL])
+    steps, scenes = [], []
+    r = asyncio.run(Pipeline(dict.fromkeys(("light", "standard", "strong")), "loop", on_step=lambda k, v: steps.append((k, v["state"])), on_scene=scenes.append).run("Draw y = x^2 - 4"))
+    assert ("vision", "skipped") in steps and ("single", "skipped") in steps and steps.count(("geometry", "done")) == 2
+    assert steps[-1] == ("qa", "done") and ("qa", "working") in steps and scenes and not r["final"]["issues"]
+
+
+def test_edit_changes_only_what_is_named(monkeypatch):
+    scripted(monkeypatch, editor=[D(dict(styles=dict(bob=dict(color="#00aa00")), remove=["eq2"]))])
+    s = normalize(EX[3]["sir"]); out = asyncio.run(edit(dict.fromkeys(("light", "standard", "strong")), s, "make the bob green, drop the note"))
+    assert out["visual"]["styles"]["bob"]["color"] == "#00aa00" and "eq2" not in out["geometric"]
+    assert [o["id"] for o in out["semantic"]["objects"]] == [o["id"] for o in s["semantic"]["objects"] if o["id"] != "eq2"]
+    assert out["geometric"]["bob"] == s["geometric"]["bob"]
+
+
+@pytest.fixture
+def app(tmp_path, monkeypatch):
+    from sceneagents import server
+    monkeypatch.delenv("SCENE_API_KEY", raising=False)
+    server.Handler.config = str(tmp_path / "config.json")
+    httpd = ThreadingHTTPServer(("127.0.0.1", 0), server.Handler); threading.Thread(target=httpd.serve_forever, daemon=True).start()
+    opener = urllib.request.build_opener(urllib.request.ProxyHandler({}))
+    def call(path, body=None, ctype="application/json", host=None):
+        req = urllib.request.Request(f"http://127.0.0.1:{httpd.server_address[1]}{path}", data=None if body is None else json.dumps(body).encode(), headers={"Content-Type": ctype})
+        if host: req.add_header("Host", host)
+        try:
+            with opener.open(req, timeout=10) as r: return r.status, r.read()
+        except urllib.error.HTTPError as e: return e.code, e.read()
+    yield call, tmp_path, monkeypatch
+    httpd.shutdown(); httpd.server_close()
+
+
+def test_server_pages_and_status(app):
+    call, tmp, mp = app
+    code, page = call("/"); assert code == 200 and b"engine.js" in page and b"agents.js" not in page
+    assert call("/engine.js")[0] == 200 and call("/../config.json")[0] == 404 and call("/server.py")[0] == 404
+    assert not json.loads(call("/api/status")[1])["model"]
+    (tmp / "config.json").write_text((ROOT / "config.example.json").read_text(encoding="utf-8"), encoding="utf-8")
+    assert "SCENE_API_KEY" in json.loads(call("/api/status")[1])["note"]
+    mp.setenv("SCENE_API_KEY", "secret-value"); st = call("/api/status")[1]
+    assert json.loads(st)["model"] and b"secret-value" not in st
+
+
+def test_server_refuses_other_sites(app):
+    call, tmp, mp = app
+    assert call("/", host="evil.example")[0] == 403
+    assert call("/api/build", {"instruction": "x"}, ctype="text/plain")[0] == 400        # plain cross-site form posts cannot start a run
+    assert call("/api/build", {"instruction": "x"})[0] == 409                           # no model configured
