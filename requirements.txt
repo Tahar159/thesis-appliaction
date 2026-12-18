@@ -1,0 +1,8 @@
+autogen-agentchat>=0.7,<0.8
+autogen-ext[openai]>=0.7,<0.8
+scipy>=1.11
+Pillow>=10
+imageio-ffmpeg>=0.5
+pycairo>=1.25; platform_system == "Windows"
+cairocffi>=1.6; platform_system != "Windows"
+pytest>=8

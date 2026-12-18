@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <rect width="760" height="430" fill="#ffffff"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b7c85"/></marker>
+  <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f6fd1"/></marker></defs>
+  <g fill="#f7f9fa" stroke="#b9c6cc" stroke-width="1.2">
+    <rect x="20" y="20" width="170" height="52" rx="6"/><rect x="250" y="20" width="180" height="52" rx="6"/>
+    <rect x="250" y="110" width="180" height="52" rx="6"/>
+    <rect x="80" y="205" width="200" height="52" rx="6"/><rect x="400" y="205" width="200" height="52" rx="6"/>
+    <rect x="240" y="290" width="200" height="52" rx="6"/>
+    <rect x="590" y="360" width="150" height="52" rx="6"/>
+  </g>
+  <rect x="240" y="360" width="200" height="52" rx="6" fill="#e6f0fb" stroke="#1f6fd1" stroke-width="2"/>
+  <g text-anchor="middle" fill="#13232b">
+    <text x="105" y="43" font-weight="bold">Instruction</text><text x="105" y="61" font-size="12" fill="#51646e">and optional image</text>
+    <text x="340" y="43" font-weight="bold">Visual encoder</text><text x="340" y="61" font-size="12" fill="#51646e">only if there is an image</text>
+    <text x="340" y="133" font-weight="bold">Parsing agent</text><text x="340" y="151" font-size="12" fill="#51646e">semantic layer</text>
+    <text x="180" y="228" font-weight="bold">Geometry agent</text><text x="180" y="246" font-size="12" fill="#51646e">geometric layer</text>
+    <text x="500" y="228" font-weight="bold">Visual agent</text><text x="500" y="246" font-size="12" fill="#51646e">visual layer, in parallel</text>
+    <text x="340" y="313" font-weight="bold">Animation agent</text><text x="340" y="331" font-size="12" fill="#51646e">timeline</text>
+    <text x="340" y="383" font-weight="bold">Tuning and checks</text><text x="340" y="401" font-size="12" fill="#51646e">fixed rules, no model</text>
+    <text x="665" y="383" font-weight="bold">Scene</text><text x="665" y="401" font-size="12" fill="#51646e">data, picture, video</text>
+  </g>
+  <g stroke="#6b7c85" stroke-width="1.4" fill="none" marker-end="url(#a)">
+    <path d="M190 46H248"/><path d="M340 72V108"/><path d="M300 162V185H180V203"/><path d="M380 162V185H500V203"/>
+    <path d="M180 257V275H300V288"/><path d="M500 257V275H380V288"/><path d="M340 342V358"/><path d="M440 386H588"/>
+  </g>
+  <g stroke="#1f6fd1" stroke-width="2" fill="none" marker-end="url(#b)">
+    <path d="M240 400H40V231H78"/><path d="M240 375H215V316H238"/>
+  </g>
+  <g font-size="12" fill="#1f6fd1"><text x="48" y="320">geometry errors</text><text x="120" y="345">motion errors</text></g>
+</svg>

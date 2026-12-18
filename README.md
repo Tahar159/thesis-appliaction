@@ -1,1 +1,110 @@
-# thesis-appliaction
+# Scene agents
+
+Research prototype for the master's thesis *Digital scene construction by multi-agent collaboration* (Electronic Information, Jianghan University).
+
+It turns a written instruction, and optionally a reference image, into an animated 2D scientific scene. Several Microsoft AutoGen agents cooperate through one shared data structure, the **Scene Integrated Representation (SIR)**: a semantic layer, a geometric layer, a visual layer and a timeline. Automatic quality checks send errors back to the agent that made them.
+
+![Pipeline: instruction, parsing agent, geometry and visual agents in parallel, animation agent, tuning and checks, with feedback to the geometry and animation agents](docs/pipeline.svg)
+
+## What it does
+
+| Part of the proposal | In this application |
+|---|---|
+| Scene Integrated Representation | `sceneagents/engine.py`: 13 element types, 9 relation types, 7 timeline events, on a 48 × 27 stage |
+| Agents and coordinator | `sceneagents/agents.py`: parsing, geometry, visual, animation and visual-encoder agents, one AutoGen `AssistantAgent` each |
+| Feedback loop | Rule-based tuning first, then up to 2 rounds of problems sent back to the responsible agent |
+| Adaptive resource allocation | Model tier (light, standard, strong) chosen by task load `L = n + 2m + 2v` |
+| Text and image input | Instruction plus an optional reference image |
+| Dynamic modification | In the browser: drag elements, edit their numbers or layers, or type a change |
+| Evaluation | Localization, layout and semantic scores; 30 benchmark tasks with hidden answer keys; experiment runner with statistics; fault-injection study |
+
+## Install
+
+Python 3.10 or newer.
+
+```
+python -m venv .venv
+.venv\Scripts\activate            (Windows)
+source .venv/bin/activate         (macOS, Linux)
+pip install -r requirements.txt
+python -m pytest -q               (should say: 35 passed)
+```
+
+On macOS or Linux, Cairo itself must be installed for pictures and video (`brew install cairo` or `sudo apt install libcairo2`). Labels use the font Noto Sans CJK SC if it is installed.
+
+## Open the app
+
+```
+python -m sceneagents app
+```
+
+The app opens in your browser at http://127.0.0.1:8765. It runs only on your own computer. Without a model you can already open the four examples, play them, drag elements, edit layers, and save pictures, video and scene data. To build new scenes, connect a model first.
+
+## Connect a model
+
+Any service with an OpenAI-compatible API works, for example DeepSeek or Qwen (DashScope).
+
+1. Copy `config.example.json` to `config.json`. Fill in the service address and three model names: light, standard and strong.
+2. Put your key in the environment variable `SCENE_API_KEY`. Never write the key in a file, commit it, or send it to anyone. `config.json` is in `.gitignore`.
+   - Windows PowerShell: `$env:SCENE_API_KEY="..."`
+   - macOS, Linux: `export SCENE_API_KEY=...`
+3. For reference images, use a model that reads images and set `"vision": true`.
+4. Restart `python -m sceneagents app`. The page shows which models it uses.
+
+## Command line
+
+```
+python -m sceneagents build "Show a pendulum swinging about a fixed pivot"
+python -m sceneagents build "Rebuild this diagram" --image diagram.png
+python -m sceneagents examples        (draws the four examples; no model needed)
+python -m sceneagents render scene.json
+python -m sceneagents evaluate scene.json
+```
+
+`output/` then holds `scene.json` (the SIR), `scene.png`, `scene.mp4` and `record.json` (every agent reply, time and token count).
+
+## Run the thesis experiment
+
+```
+python -m sceneagents experiment --tasks f1,s1,c1 --repeats 1     (small trial first: 12 runs)
+python -m sceneagents experiment                                  (30 tasks x 4 conditions x 3 repeats = 360 runs)
+python -m sceneagents analyse                                     (writes results/results.md)
+python -m sceneagents faults                                      (fault-injection study; no model needed)
+```
+
+The full experiment costs money, so check the cost of the trial first. It can be stopped and continued: finished runs are kept in `results/runs.csv`. Failed runs are stored and count as 0. To repeat them, delete their rows.
+
+| Condition | What it is |
+|---|---|
+| single | One agent writes the whole scene (baseline) |
+| multi | Parsing, geometry, style and animation agents, no feedback |
+| loop | As multi, plus parameter tuning and up to 2 feedback rounds |
+| loop_adaptive | As loop, with the model tier chosen by task load |
+
+The first three use the same standard model, so differences come from the method and not from the model.
+
+## Files
+
+| File | Content |
+|---|---|
+| `sceneagents/engine.py` | SIR, formula parser, geometry, quality checks, parameter tuning |
+| `sceneagents/agents.py` | AutoGen agents, adaptive allocation, feedback loop, edit agent |
+| `sceneagents/prompts.py` | All prompts |
+| `sceneagents/server.py` | Local server for the browser app |
+| `sceneagents/web/` | Browser app: drawing, animation, editing, experiment log |
+| `sceneagents/benchmark.py`, `benchmark/tasks.json` | 30 tasks and their answer keys |
+| `sceneagents/experiment.py` | Experiment runner and statistics |
+| `sceneagents/faults.py`, `results/faults.csv` | Fault-injection study and its measured results |
+| `sceneagents/render.py` | PNG and MP4 output |
+
+## Status and limits
+
+- All automated tests pass with scripted model replies. The app was also tested in a browser against a stand-in model server. **It has not yet run with a real language model.**
+- Images are read by a multimodal model and passed on as text. There is no trained ViT cross-attention fusion module (proposal, slide 19).
+- AutoGen has been in maintenance mode since October 2025. Only `agents.py` depends on it.
+- The quality scores measure whether a scene agrees with itself. Task correctness against the answer keys is the stronger measure.
+- Text width is estimated, so scores are the same on every computer.
+
+## Use of AI
+
+The prototype code, tests and benchmark tasks were written with the help of Claude (Anthropic). Declare this in the thesis, following the national guideline of May 2026 and the university's rules.

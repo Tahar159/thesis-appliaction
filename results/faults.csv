@@ -1,0 +1,1601 @@
+family,scene,fault,issues_before,issues_after,detected,repaired
+function,0,off-grid position,1,0,1,1
+function,0,outside the stage,2,1,1,0
+function,0,overlapping label,1,0,1,1
+function,0,missing geometry,4,4,1,0
+function,0,broken reference,4,4,1,0
+function,0,violated relation,1,1,1,0
+function,0,motion off stage,1,1,1,0
+function,0,unknown timeline target,1,1,1,0
+function,1,off-grid position,1,0,1,1
+function,1,outside the stage,1,0,1,1
+function,1,overlapping label,1,0,1,1
+function,1,missing geometry,2,2,1,0
+function,1,broken reference,2,2,1,0
+function,1,violated relation,1,1,1,0
+function,1,motion off stage,1,1,1,0
+function,1,unknown timeline target,1,1,1,0
+function,2,off-grid position,1,0,1,1
+function,2,outside the stage,1,0,1,1
+function,2,overlapping label,1,0,1,1
+function,2,missing geometry,5,5,1,0
+function,2,broken reference,4,4,1,0
+function,2,violated relation,1,1,1,0
+function,2,motion off stage,1,1,1,0
+function,2,unknown timeline target,1,1,1,0
+function,3,off-grid position,1,0,1,1
+function,3,outside the stage,1,0,1,1
+function,3,overlapping label,2,1,1,0
+function,3,missing geometry,4,4,1,0
+function,3,broken reference,1,1,1,0
+function,3,violated relation,1,1,1,0
+function,3,motion off stage,1,1,1,0
+function,3,unknown timeline target,1,1,1,0
+function,4,off-grid position,1,0,1,1
+function,4,outside the stage,2,1,1,0
+function,4,overlapping label,2,1,1,0
+function,4,missing geometry,1,1,1,0
+function,4,broken reference,2,2,1,0
+function,4,violated relation,1,1,1,0
+function,4,motion off stage,1,1,1,0
+function,4,unknown timeline target,1,1,1,0
+function,5,off-grid position,1,0,1,1
+function,5,outside the stage,1,0,1,1
+function,5,overlapping label,2,1,1,0
+function,5,missing geometry,2,2,1,0
+function,5,broken reference,4,4,1,0
+function,5,violated relation,1,1,1,0
+function,5,motion off stage,1,1,1,0
+function,5,unknown timeline target,1,1,1,0
+function,6,off-grid position,1,0,1,1
+function,6,outside the stage,1,0,1,1
+function,6,overlapping label,2,0,1,1
+function,6,missing geometry,2,2,1,0
+function,6,broken reference,4,4,1,0
+function,6,violated relation,1,1,1,0
+function,6,motion off stage,1,1,1,0
+function,6,unknown timeline target,1,1,1,0
+function,7,off-grid position,1,0,1,1
+function,7,outside the stage,1,0,1,1
+function,7,overlapping label,2,1,1,0
+function,7,missing geometry,1,1,1,0
+function,7,broken reference,1,1,1,0
+function,7,violated relation,1,1,1,0
+function,7,motion off stage,1,1,1,0
+function,7,unknown timeline target,1,1,1,0
+function,8,off-grid position,1,0,1,1
+function,8,outside the stage,1,0,1,1
+function,8,overlapping label,2,1,1,0
+function,8,missing geometry,1,1,1,0
+function,8,broken reference,2,2,1,0
+function,8,violated relation,1,1,1,0
+function,8,motion off stage,1,1,1,0
+function,8,unknown timeline target,1,1,1,0
+function,9,off-grid position,1,0,1,1
+function,9,outside the stage,2,1,1,0
+function,9,overlapping label,2,1,1,0
+function,9,missing geometry,4,4,1,0
+function,9,broken reference,1,1,1,0
+function,9,violated relation,1,1,1,0
+function,9,motion off stage,1,1,1,0
+function,9,unknown timeline target,1,1,1,0
+function,10,off-grid position,1,0,1,1
+function,10,outside the stage,1,0,1,1
+function,10,overlapping label,1,0,1,1
+function,10,missing geometry,4,4,1,0
+function,10,broken reference,4,4,1,0
+function,10,violated relation,1,1,1,0
+function,10,motion off stage,1,1,1,0
+function,10,unknown timeline target,1,1,1,0
+function,11,off-grid position,1,0,1,1
+function,11,outside the stage,1,0,1,1
+function,11,overlapping label,2,0,1,1
+function,11,missing geometry,4,4,1,0
+function,11,broken reference,2,2,1,0
+function,11,violated relation,1,1,1,0
+function,11,motion off stage,1,1,1,0
+function,11,unknown timeline target,1,1,1,0
+function,12,off-grid position,1,0,1,1
+function,12,outside the stage,1,0,1,1
+function,12,overlapping label,1,0,1,1
+function,12,missing geometry,3,3,1,0
+function,12,broken reference,4,4,1,0
+function,12,violated relation,1,1,1,0
+function,12,motion off stage,1,1,1,0
+function,12,unknown timeline target,1,1,1,0
+function,13,off-grid position,1,0,1,1
+function,13,outside the stage,1,0,1,1
+function,13,overlapping label,2,1,1,0
+function,13,missing geometry,4,4,1,0
+function,13,broken reference,1,1,1,0
+function,13,violated relation,1,1,1,0
+function,13,motion off stage,1,1,1,0
+function,13,unknown timeline target,1,1,1,0
+function,14,off-grid position,1,0,1,1
+function,14,outside the stage,1,0,1,1
+function,14,overlapping label,2,1,1,0
+function,14,missing geometry,3,3,1,0
+function,14,broken reference,2,2,1,0
+function,14,violated relation,1,1,1,0
+function,14,motion off stage,1,1,1,0
+function,14,unknown timeline target,1,1,1,0
+function,15,off-grid position,1,0,1,1
+function,15,outside the stage,1,0,1,1
+function,15,overlapping label,1,0,1,1
+function,15,missing geometry,3,3,1,0
+function,15,broken reference,2,2,1,0
+function,15,violated relation,1,1,1,0
+function,15,motion off stage,1,1,1,0
+function,15,unknown timeline target,1,1,1,0
+function,16,off-grid position,1,0,1,1
+function,16,outside the stage,2,1,1,0
+function,16,overlapping label,1,0,1,1
+function,16,missing geometry,2,2,1,0
+function,16,broken reference,4,4,1,0
+function,16,violated relation,1,1,1,0
+function,16,motion off stage,1,1,1,0
+function,16,unknown timeline target,1,1,1,0
+function,17,off-grid position,1,0,1,1
+function,17,outside the stage,1,0,1,1
+function,17,overlapping label,2,1,1,0
+function,17,missing geometry,1,1,1,0
+function,17,broken reference,2,2,1,0
+function,17,violated relation,1,1,1,0
+function,17,motion off stage,1,1,1,0
+function,17,unknown timeline target,1,1,1,0
+function,18,off-grid position,1,0,1,1
+function,18,outside the stage,2,1,1,0
+function,18,overlapping label,2,1,1,0
+function,18,missing geometry,2,2,1,0
+function,18,broken reference,2,2,1,0
+function,18,violated relation,1,1,1,0
+function,18,motion off stage,1,1,1,0
+function,18,unknown timeline target,1,1,1,0
+function,19,off-grid position,1,0,1,1
+function,19,outside the stage,1,0,1,1
+function,19,overlapping label,1,0,1,1
+function,19,missing geometry,2,2,1,0
+function,19,broken reference,2,2,1,0
+function,19,violated relation,1,1,1,0
+function,19,motion off stage,1,1,1,0
+function,19,unknown timeline target,1,1,1,0
+function,20,off-grid position,1,0,1,1
+function,20,outside the stage,2,1,1,0
+function,20,overlapping label,2,1,1,0
+function,20,missing geometry,2,2,1,0
+function,20,broken reference,4,4,1,0
+function,20,violated relation,1,1,1,0
+function,20,motion off stage,1,1,1,0
+function,20,unknown timeline target,1,1,1,0
+function,21,off-grid position,1,0,1,1
+function,21,outside the stage,2,1,1,0
+function,21,overlapping label,1,0,1,1
+function,21,missing geometry,2,2,1,0
+function,21,broken reference,1,1,1,0
+function,21,violated relation,1,1,1,0
+function,21,motion off stage,1,1,1,0
+function,21,unknown timeline target,1,1,1,0
+function,22,off-grid position,1,0,1,1
+function,22,outside the stage,2,1,1,0
+function,22,overlapping label,2,1,1,0
+function,22,missing geometry,5,5,1,0
+function,22,broken reference,1,1,1,0
+function,22,violated relation,1,1,1,0
+function,22,motion off stage,1,1,1,0
+function,22,unknown timeline target,1,1,1,0
+function,23,off-grid position,1,0,1,1
+function,23,outside the stage,2,1,1,0
+function,23,overlapping label,1,0,1,1
+function,23,missing geometry,1,1,1,0
+function,23,broken reference,1,1,1,0
+function,23,violated relation,1,1,1,0
+function,23,motion off stage,1,1,1,0
+function,23,unknown timeline target,1,1,1,0
+function,24,off-grid position,1,0,1,1
+function,24,outside the stage,1,0,1,1
+function,24,overlapping label,1,0,1,1
+function,24,missing geometry,2,2,1,0
+function,24,broken reference,1,1,1,0
+function,24,violated relation,1,1,1,0
+function,24,motion off stage,1,1,1,0
+function,24,unknown timeline target,1,1,1,0
+function,25,off-grid position,1,0,1,1
+function,25,outside the stage,1,0,1,1
+function,25,overlapping label,1,0,1,1
+function,25,missing geometry,2,2,1,0
+function,25,broken reference,4,4,1,0
+function,25,violated relation,1,1,1,0
+function,25,motion off stage,1,1,1,0
+function,25,unknown timeline target,1,1,1,0
+function,26,off-grid position,1,0,1,1
+function,26,outside the stage,1,0,1,1
+function,26,overlapping label,2,1,1,0
+function,26,missing geometry,2,2,1,0
+function,26,broken reference,2,2,1,0
+function,26,violated relation,1,1,1,0
+function,26,motion off stage,1,1,1,0
+function,26,unknown timeline target,1,1,1,0
+function,27,off-grid position,1,0,1,1
+function,27,outside the stage,2,1,1,0
+function,27,overlapping label,2,1,1,0
+function,27,missing geometry,4,4,1,0
+function,27,broken reference,2,2,1,0
+function,27,violated relation,1,1,1,0
+function,27,motion off stage,1,1,1,0
+function,27,unknown timeline target,1,1,1,0
+function,28,off-grid position,1,0,1,1
+function,28,outside the stage,1,0,1,1
+function,28,overlapping label,2,1,1,0
+function,28,missing geometry,2,2,1,0
+function,28,broken reference,2,2,1,0
+function,28,violated relation,1,1,1,0
+function,28,motion off stage,1,1,1,0
+function,28,unknown timeline target,1,1,1,0
+function,29,off-grid position,1,0,1,1
+function,29,outside the stage,1,0,1,1
+function,29,overlapping label,2,1,1,0
+function,29,missing geometry,1,1,1,0
+function,29,broken reference,2,2,1,0
+function,29,violated relation,1,1,1,0
+function,29,motion off stage,1,1,1,0
+function,29,unknown timeline target,1,1,1,0
+function,30,off-grid position,1,0,1,1
+function,30,outside the stage,1,0,1,1
+function,30,overlapping label,2,1,1,0
+function,30,missing geometry,4,4,1,0
+function,30,broken reference,1,1,1,0
+function,30,violated relation,1,1,1,0
+function,30,motion off stage,1,1,1,0
+function,30,unknown timeline target,1,1,1,0
+function,31,off-grid position,1,0,1,1
+function,31,outside the stage,1,0,1,1
+function,31,overlapping label,2,1,1,0
+function,31,missing geometry,1,1,1,0
+function,31,broken reference,2,2,1,0
+function,31,violated relation,1,1,1,0
+function,31,motion off stage,1,1,1,0
+function,31,unknown timeline target,1,1,1,0
+function,32,off-grid position,1,0,1,1
+function,32,outside the stage,1,0,1,1
+function,32,overlapping label,2,1,1,0
+function,32,missing geometry,3,3,1,0
+function,32,broken reference,4,4,1,0
+function,32,violated relation,1,1,1,0
+function,32,motion off stage,1,1,1,0
+function,32,unknown timeline target,1,1,1,0
+function,33,off-grid position,1,0,1,1
+function,33,outside the stage,1,0,1,1
+function,33,overlapping label,1,0,1,1
+function,33,missing geometry,2,2,1,0
+function,33,broken reference,4,4,1,0
+function,33,violated relation,1,1,1,0
+function,33,motion off stage,1,1,1,0
+function,33,unknown timeline target,1,1,1,0
+function,34,off-grid position,1,0,1,1
+function,34,outside the stage,1,0,1,1
+function,34,overlapping label,2,1,1,0
+function,34,missing geometry,4,4,1,0
+function,34,broken reference,1,1,1,0
+function,34,violated relation,1,1,1,0
+function,34,motion off stage,1,1,1,0
+function,34,unknown timeline target,1,1,1,0
+function,35,off-grid position,1,0,1,1
+function,35,outside the stage,2,1,1,0
+function,35,overlapping label,1,0,1,1
+function,35,missing geometry,4,4,1,0
+function,35,broken reference,1,1,1,0
+function,35,violated relation,1,1,1,0
+function,35,motion off stage,1,1,1,0
+function,35,unknown timeline target,1,1,1,0
+function,36,off-grid position,1,0,1,1
+function,36,outside the stage,1,0,1,1
+function,36,overlapping label,2,0,1,1
+function,36,missing geometry,1,1,1,0
+function,36,broken reference,4,4,1,0
+function,36,violated relation,1,1,1,0
+function,36,motion off stage,1,1,1,0
+function,36,unknown timeline target,1,1,1,0
+function,37,off-grid position,1,0,1,1
+function,37,outside the stage,2,1,1,0
+function,37,overlapping label,2,1,1,0
+function,37,missing geometry,3,3,1,0
+function,37,broken reference,2,2,1,0
+function,37,violated relation,1,1,1,0
+function,37,motion off stage,1,1,1,0
+function,37,unknown timeline target,1,1,1,0
+function,38,off-grid position,1,0,1,1
+function,38,outside the stage,1,0,1,1
+function,38,overlapping label,2,0,1,1
+function,38,missing geometry,5,5,1,0
+function,38,broken reference,1,1,1,0
+function,38,violated relation,1,1,1,0
+function,38,motion off stage,1,1,1,0
+function,38,unknown timeline target,1,1,1,0
+function,39,off-grid position,1,0,1,1
+function,39,outside the stage,1,0,1,1
+function,39,overlapping label,2,1,1,0
+function,39,missing geometry,2,2,1,0
+function,39,broken reference,1,1,1,0
+function,39,violated relation,1,1,1,0
+function,39,motion off stage,1,1,1,0
+function,39,unknown timeline target,1,1,1,0
+bars,0,off-grid position,1,0,1,1
+bars,0,outside the stage,3,2,1,0
+bars,0,overlapping label,3,2,1,0
+bars,0,missing geometry,2,2,1,0
+bars,0,broken reference,2,2,1,0
+bars,0,violated relation,1,1,1,0
+bars,0,motion off stage,1,1,1,0
+bars,0,unknown timeline target,1,1,1,0
+bars,1,off-grid position,1,0,1,1
+bars,1,outside the stage,1,0,1,1
+bars,1,overlapping label,1,0,1,1
+bars,1,missing geometry,2,2,1,0
+bars,1,broken reference,3,3,1,0
+bars,1,violated relation,1,1,1,0
+bars,1,motion off stage,1,1,1,0
+bars,1,unknown timeline target,1,1,1,0
+bars,2,off-grid position,1,0,1,1
+bars,2,outside the stage,1,0,1,1
+bars,2,overlapping label,2,0,1,1
+bars,2,missing geometry,2,2,1,0
+bars,2,broken reference,3,3,1,0
+bars,2,violated relation,1,1,1,0
+bars,2,motion off stage,1,1,1,0
+bars,2,unknown timeline target,1,1,1,0
+bars,3,off-grid position,1,0,1,1
+bars,3,outside the stage,1,0,1,1
+bars,3,overlapping label,2,0,1,1
+bars,3,missing geometry,2,2,1,0
+bars,3,broken reference,3,3,1,0
+bars,3,violated relation,1,1,1,0
+bars,3,motion off stage,1,1,1,0
+bars,3,unknown timeline target,1,1,1,0
+bars,4,off-grid position,1,0,1,1
+bars,4,outside the stage,1,0,1,1
+bars,4,overlapping label,1,0,1,1
+bars,4,missing geometry,3,3,1,0
+bars,4,broken reference,3,3,1,0
+bars,4,violated relation,1,1,1,0
+bars,4,motion off stage,1,1,1,0
+bars,4,unknown timeline target,1,1,1,0
+bars,5,off-grid position,1,0,1,1
+bars,5,outside the stage,2,1,1,0
+bars,5,overlapping label,1,0,1,1
+bars,5,missing geometry,2,2,1,0
+bars,5,broken reference,3,3,1,0
+bars,5,violated relation,1,1,1,0
+bars,5,motion off stage,1,1,1,0
+bars,5,unknown timeline target,1,1,1,0
+bars,6,off-grid position,1,0,1,1
+bars,6,outside the stage,1,0,1,1
+bars,6,overlapping label,2,1,1,0
+bars,6,missing geometry,2,2,1,0
+bars,6,broken reference,3,3,1,0
+bars,6,violated relation,1,1,1,0
+bars,6,motion off stage,1,1,1,0
+bars,6,unknown timeline target,1,1,1,0
+bars,7,off-grid position,1,0,1,1
+bars,7,outside the stage,1,0,1,1
+bars,7,overlapping label,2,0,1,1
+bars,7,missing geometry,3,3,1,0
+bars,7,broken reference,3,3,1,0
+bars,7,violated relation,1,1,1,0
+bars,7,motion off stage,1,1,1,0
+bars,7,unknown timeline target,1,1,1,0
+bars,8,off-grid position,1,0,1,1
+bars,8,outside the stage,2,1,1,0
+bars,8,overlapping label,3,1,1,0
+bars,8,missing geometry,3,3,1,0
+bars,8,broken reference,3,3,1,0
+bars,8,violated relation,1,1,1,0
+bars,8,motion off stage,1,1,1,0
+bars,8,unknown timeline target,1,1,1,0
+bars,9,off-grid position,1,0,1,1
+bars,9,outside the stage,1,0,1,1
+bars,9,overlapping label,3,2,1,0
+bars,9,missing geometry,2,2,1,0
+bars,9,broken reference,2,2,1,0
+bars,9,violated relation,1,1,1,0
+bars,9,motion off stage,1,1,1,0
+bars,9,unknown timeline target,1,1,1,0
+bars,10,off-grid position,1,0,1,1
+bars,10,outside the stage,3,2,1,0
+bars,10,overlapping label,1,0,1,1
+bars,10,missing geometry,2,2,1,0
+bars,10,broken reference,3,3,1,0
+bars,10,violated relation,1,1,1,0
+bars,10,motion off stage,1,1,1,0
+bars,10,unknown timeline target,1,1,1,0
+bars,11,off-grid position,1,0,1,1
+bars,11,outside the stage,1,0,1,1
+bars,11,overlapping label,2,1,1,0
+bars,11,missing geometry,2,2,1,0
+bars,11,broken reference,2,2,1,0
+bars,11,violated relation,1,1,1,0
+bars,11,motion off stage,1,1,1,0
+bars,11,unknown timeline target,1,1,1,0
+bars,12,off-grid position,1,0,1,1
+bars,12,outside the stage,3,2,1,0
+bars,12,overlapping label,2,1,1,0
+bars,12,missing geometry,2,2,1,0
+bars,12,broken reference,2,2,1,0
+bars,12,violated relation,1,1,1,0
+bars,12,motion off stage,1,1,1,0
+bars,12,unknown timeline target,1,1,1,0
+bars,13,off-grid position,1,0,1,1
+bars,13,outside the stage,1,0,1,1
+bars,13,overlapping label,2,1,1,0
+bars,13,missing geometry,2,2,1,0
+bars,13,broken reference,3,3,1,0
+bars,13,violated relation,1,1,1,0
+bars,13,motion off stage,1,1,1,0
+bars,13,unknown timeline target,1,1,1,0
+bars,14,off-grid position,1,0,1,1
+bars,14,outside the stage,1,0,1,1
+bars,14,overlapping label,1,0,1,1
+bars,14,missing geometry,2,2,1,0
+bars,14,broken reference,2,2,1,0
+bars,14,violated relation,1,1,1,0
+bars,14,motion off stage,1,1,1,0
+bars,14,unknown timeline target,1,1,1,0
+bars,15,off-grid position,1,0,1,1
+bars,15,outside the stage,1,0,1,1
+bars,15,overlapping label,3,2,1,0
+bars,15,missing geometry,3,3,1,0
+bars,15,broken reference,3,3,1,0
+bars,15,violated relation,1,1,1,0
+bars,15,motion off stage,1,1,1,0
+bars,15,unknown timeline target,1,1,1,0
+bars,16,off-grid position,1,0,1,1
+bars,16,outside the stage,1,0,1,1
+bars,16,overlapping label,1,0,1,1
+bars,16,missing geometry,3,3,1,0
+bars,16,broken reference,3,3,1,0
+bars,16,violated relation,1,1,1,0
+bars,16,motion off stage,1,1,1,0
+bars,16,unknown timeline target,1,1,1,0
+bars,17,off-grid position,1,0,1,1
+bars,17,outside the stage,3,2,1,0
+bars,17,overlapping label,3,2,1,0
+bars,17,missing geometry,2,2,1,0
+bars,17,broken reference,2,2,1,0
+bars,17,violated relation,1,1,1,0
+bars,17,motion off stage,1,1,1,0
+bars,17,unknown timeline target,1,1,1,0
+bars,18,off-grid position,1,0,1,1
+bars,18,outside the stage,1,0,1,1
+bars,18,overlapping label,3,2,1,0
+bars,18,missing geometry,2,2,1,0
+bars,18,broken reference,2,2,1,0
+bars,18,violated relation,1,1,1,0
+bars,18,motion off stage,1,1,1,0
+bars,18,unknown timeline target,1,1,1,0
+bars,19,off-grid position,1,0,1,1
+bars,19,outside the stage,1,0,1,1
+bars,19,overlapping label,2,1,1,0
+bars,19,missing geometry,2,2,1,0
+bars,19,broken reference,2,2,1,0
+bars,19,violated relation,1,1,1,0
+bars,19,motion off stage,1,1,1,0
+bars,19,unknown timeline target,1,1,1,0
+bars,20,off-grid position,1,0,1,1
+bars,20,outside the stage,2,1,1,0
+bars,20,overlapping label,1,0,1,1
+bars,20,missing geometry,3,3,1,0
+bars,20,broken reference,3,3,1,0
+bars,20,violated relation,1,1,1,0
+bars,20,motion off stage,1,1,1,0
+bars,20,unknown timeline target,1,1,1,0
+bars,21,off-grid position,1,0,1,1
+bars,21,outside the stage,1,0,1,1
+bars,21,overlapping label,2,1,1,0
+bars,21,missing geometry,3,3,1,0
+bars,21,broken reference,2,2,1,0
+bars,21,violated relation,1,1,1,0
+bars,21,motion off stage,1,1,1,0
+bars,21,unknown timeline target,1,1,1,0
+bars,22,off-grid position,1,0,1,1
+bars,22,outside the stage,1,0,1,1
+bars,22,overlapping label,1,0,1,1
+bars,22,missing geometry,2,2,1,0
+bars,22,broken reference,3,3,1,0
+bars,22,violated relation,1,1,1,0
+bars,22,motion off stage,1,1,1,0
+bars,22,unknown timeline target,1,1,1,0
+bars,23,off-grid position,1,0,1,1
+bars,23,outside the stage,1,0,1,1
+bars,23,overlapping label,3,2,1,0
+bars,23,missing geometry,3,3,1,0
+bars,23,broken reference,2,2,1,0
+bars,23,violated relation,1,1,1,0
+bars,23,motion off stage,1,1,1,0
+bars,23,unknown timeline target,1,1,1,0
+bars,24,off-grid position,1,0,1,1
+bars,24,outside the stage,1,0,1,1
+bars,24,overlapping label,2,1,1,0
+bars,24,missing geometry,2,2,1,0
+bars,24,broken reference,3,3,1,0
+bars,24,violated relation,1,1,1,0
+bars,24,motion off stage,1,1,1,0
+bars,24,unknown timeline target,1,1,1,0
+bars,25,off-grid position,1,0,1,1
+bars,25,outside the stage,1,0,1,1
+bars,25,overlapping label,3,1,1,0
+bars,25,missing geometry,2,2,1,0
+bars,25,broken reference,2,2,1,0
+bars,25,violated relation,1,1,1,0
+bars,25,motion off stage,1,1,1,0
+bars,25,unknown timeline target,1,1,1,0
+bars,26,off-grid position,1,0,1,1
+bars,26,outside the stage,1,0,1,1
+bars,26,overlapping label,1,0,1,1
+bars,26,missing geometry,2,2,1,0
+bars,26,broken reference,3,3,1,0
+bars,26,violated relation,1,1,1,0
+bars,26,motion off stage,1,1,1,0
+bars,26,unknown timeline target,1,1,1,0
+bars,27,off-grid position,1,0,1,1
+bars,27,outside the stage,2,1,1,0
+bars,27,overlapping label,2,1,1,0
+bars,27,missing geometry,2,2,1,0
+bars,27,broken reference,3,3,1,0
+bars,27,violated relation,1,1,1,0
+bars,27,motion off stage,1,1,1,0
+bars,27,unknown timeline target,1,1,1,0
+bars,28,off-grid position,1,0,1,1
+bars,28,outside the stage,3,3,1,0
+bars,28,overlapping label,2,0,1,1
+bars,28,missing geometry,3,3,1,0
+bars,28,broken reference,2,2,1,0
+bars,28,violated relation,1,1,1,0
+bars,28,motion off stage,1,1,1,0
+bars,28,unknown timeline target,1,1,1,0
+bars,29,off-grid position,1,0,1,1
+bars,29,outside the stage,1,0,1,1
+bars,29,overlapping label,2,0,1,1
+bars,29,missing geometry,2,2,1,0
+bars,29,broken reference,3,3,1,0
+bars,29,violated relation,1,1,1,0
+bars,29,motion off stage,1,1,1,0
+bars,29,unknown timeline target,1,1,1,0
+bars,30,off-grid position,1,0,1,1
+bars,30,outside the stage,1,0,1,1
+bars,30,overlapping label,1,0,1,1
+bars,30,missing geometry,2,2,1,0
+bars,30,broken reference,3,3,1,0
+bars,30,violated relation,1,1,1,0
+bars,30,motion off stage,1,1,1,0
+bars,30,unknown timeline target,1,1,1,0
+bars,31,off-grid position,1,0,1,1
+bars,31,outside the stage,1,0,1,1
+bars,31,overlapping label,3,1,1,0
+bars,31,missing geometry,3,3,1,0
+bars,31,broken reference,3,3,1,0
+bars,31,violated relation,1,1,1,0
+bars,31,motion off stage,1,1,1,0
+bars,31,unknown timeline target,1,1,1,0
+bars,32,off-grid position,1,0,1,1
+bars,32,outside the stage,3,2,1,0
+bars,32,overlapping label,2,0,1,1
+bars,32,missing geometry,2,2,1,0
+bars,32,broken reference,3,3,1,0
+bars,32,violated relation,1,1,1,0
+bars,32,motion off stage,1,1,1,0
+bars,32,unknown timeline target,1,1,1,0
+bars,33,off-grid position,1,0,1,1
+bars,33,outside the stage,1,0,1,1
+bars,33,overlapping label,1,0,1,1
+bars,33,missing geometry,2,2,1,0
+bars,33,broken reference,2,2,1,0
+bars,33,violated relation,1,1,1,0
+bars,33,motion off stage,1,1,1,0
+bars,33,unknown timeline target,1,1,1,0
+bars,34,off-grid position,1,0,1,1
+bars,34,outside the stage,2,1,1,0
+bars,34,overlapping label,2,0,1,1
+bars,34,missing geometry,2,2,1,0
+bars,34,broken reference,3,3,1,0
+bars,34,violated relation,1,1,1,0
+bars,34,motion off stage,1,1,1,0
+bars,34,unknown timeline target,1,1,1,0
+bars,35,off-grid position,1,0,1,1
+bars,35,outside the stage,1,0,1,1
+bars,35,overlapping label,3,2,1,0
+bars,35,missing geometry,2,2,1,0
+bars,35,broken reference,2,2,1,0
+bars,35,violated relation,1,1,1,0
+bars,35,motion off stage,1,1,1,0
+bars,35,unknown timeline target,1,1,1,0
+bars,36,off-grid position,1,0,1,1
+bars,36,outside the stage,3,2,1,0
+bars,36,overlapping label,2,0,1,1
+bars,36,missing geometry,3,3,1,0
+bars,36,broken reference,2,2,1,0
+bars,36,violated relation,1,1,1,0
+bars,36,motion off stage,1,1,1,0
+bars,36,unknown timeline target,1,1,1,0
+bars,37,off-grid position,1,0,1,1
+bars,37,outside the stage,1,0,1,1
+bars,37,overlapping label,2,1,1,0
+bars,37,missing geometry,2,2,1,0
+bars,37,broken reference,2,2,1,0
+bars,37,violated relation,1,1,1,0
+bars,37,motion off stage,1,1,1,0
+bars,37,unknown timeline target,1,1,1,0
+bars,38,off-grid position,1,0,1,1
+bars,38,outside the stage,1,0,1,1
+bars,38,overlapping label,2,1,1,0
+bars,38,missing geometry,2,2,1,0
+bars,38,broken reference,2,2,1,0
+bars,38,violated relation,1,1,1,0
+bars,38,motion off stage,1,1,1,0
+bars,38,unknown timeline target,1,1,1,0
+bars,39,off-grid position,1,0,1,1
+bars,39,outside the stage,1,0,1,1
+bars,39,overlapping label,3,2,1,0
+bars,39,missing geometry,2,2,1,0
+bars,39,broken reference,3,3,1,0
+bars,39,violated relation,1,1,1,0
+bars,39,motion off stage,1,1,1,0
+bars,39,unknown timeline target,1,1,1,0
+molecule,0,off-grid position,1,0,1,1
+molecule,0,outside the stage,1,0,1,1
+molecule,0,overlapping label,2,0,1,1
+molecule,0,missing geometry,5,5,1,0
+molecule,0,broken reference,2,2,1,0
+molecule,0,violated relation,1,1,1,0
+molecule,0,motion off stage,3,3,1,0
+molecule,0,unknown timeline target,1,1,1,0
+molecule,1,off-grid position,1,0,1,1
+molecule,1,outside the stage,1,0,1,1
+molecule,1,overlapping label,2,0,1,1
+molecule,1,missing geometry,5,5,1,0
+molecule,1,broken reference,2,2,1,0
+molecule,1,violated relation,1,1,1,0
+molecule,1,motion off stage,1,1,1,0
+molecule,1,unknown timeline target,1,1,1,0
+molecule,2,off-grid position,1,0,1,1
+molecule,2,outside the stage,1,0,1,1
+molecule,2,overlapping label,1,0,1,1
+molecule,2,missing geometry,2,2,1,0
+molecule,2,broken reference,2,2,1,0
+molecule,2,violated relation,1,1,1,0
+molecule,2,motion off stage,1,1,1,0
+molecule,2,unknown timeline target,1,1,1,0
+molecule,3,off-grid position,1,0,1,1
+molecule,3,outside the stage,1,0,1,1
+molecule,3,overlapping label,2,0,1,1
+molecule,3,missing geometry,2,2,1,0
+molecule,3,broken reference,2,2,1,0
+molecule,3,violated relation,1,1,1,0
+molecule,3,motion off stage,2,2,1,0
+molecule,3,unknown timeline target,1,1,1,0
+molecule,4,off-grid position,1,0,1,1
+molecule,4,outside the stage,1,0,1,1
+molecule,4,overlapping label,3,1,1,0
+molecule,4,missing geometry,5,5,1,0
+molecule,4,broken reference,2,2,1,0
+molecule,4,violated relation,1,1,1,0
+molecule,4,motion off stage,2,2,1,0
+molecule,4,unknown timeline target,1,1,1,0
+molecule,5,off-grid position,1,0,1,1
+molecule,5,outside the stage,1,0,1,1
+molecule,5,overlapping label,4,1,1,0
+molecule,5,missing geometry,2,2,1,0
+molecule,5,broken reference,2,2,1,0
+molecule,5,violated relation,1,1,1,0
+molecule,5,motion off stage,1,1,1,0
+molecule,5,unknown timeline target,1,1,1,0
+molecule,6,off-grid position,1,0,1,1
+molecule,6,outside the stage,2,1,1,0
+molecule,6,overlapping label,2,1,1,0
+molecule,6,missing geometry,2,2,1,0
+molecule,6,broken reference,2,2,1,0
+molecule,6,violated relation,1,1,1,0
+molecule,6,motion off stage,2,2,1,0
+molecule,6,unknown timeline target,1,1,1,0
+molecule,7,off-grid position,1,0,1,1
+molecule,7,outside the stage,1,0,1,1
+molecule,7,overlapping label,2,1,1,0
+molecule,7,missing geometry,5,5,1,0
+molecule,7,broken reference,2,2,1,0
+molecule,7,violated relation,1,1,1,0
+molecule,7,motion off stage,1,1,1,0
+molecule,7,unknown timeline target,1,1,1,0
+molecule,8,off-grid position,1,0,1,1
+molecule,8,outside the stage,1,0,1,1
+molecule,8,overlapping label,2,1,1,0
+molecule,8,missing geometry,2,2,1,0
+molecule,8,broken reference,2,2,1,0
+molecule,8,violated relation,1,1,1,0
+molecule,8,motion off stage,1,1,1,0
+molecule,8,unknown timeline target,1,1,1,0
+molecule,9,off-grid position,1,0,1,1
+molecule,9,outside the stage,1,0,1,1
+molecule,9,overlapping label,1,0,1,1
+molecule,9,missing geometry,2,2,1,0
+molecule,9,broken reference,2,2,1,0
+molecule,9,violated relation,1,1,1,0
+molecule,9,motion off stage,1,1,1,0
+molecule,9,unknown timeline target,1,1,1,0
+molecule,10,off-grid position,1,0,1,1
+molecule,10,outside the stage,1,0,1,1
+molecule,10,overlapping label,2,0,1,1
+molecule,10,missing geometry,2,2,1,0
+molecule,10,broken reference,2,2,1,0
+molecule,10,violated relation,1,1,1,0
+molecule,10,motion off stage,1,1,1,0
+molecule,10,unknown timeline target,1,1,1,0
+molecule,11,off-grid position,1,0,1,1
+molecule,11,outside the stage,1,0,1,1
+molecule,11,overlapping label,2,0,1,1
+molecule,11,missing geometry,5,5,1,0
+molecule,11,broken reference,2,2,1,0
+molecule,11,violated relation,1,1,1,0
+molecule,11,motion off stage,2,2,1,0
+molecule,11,unknown timeline target,1,1,1,0
+molecule,12,off-grid position,1,0,1,1
+molecule,12,outside the stage,1,0,1,1
+molecule,12,overlapping label,1,0,1,1
+molecule,12,missing geometry,5,5,1,0
+molecule,12,broken reference,2,2,1,0
+molecule,12,violated relation,1,1,1,0
+molecule,12,motion off stage,1,1,1,0
+molecule,12,unknown timeline target,1,1,1,0
+molecule,13,off-grid position,1,0,1,1
+molecule,13,outside the stage,2,1,1,0
+molecule,13,overlapping label,2,1,1,0
+molecule,13,missing geometry,2,2,1,0
+molecule,13,broken reference,2,2,1,0
+molecule,13,violated relation,1,1,1,0
+molecule,13,motion off stage,2,2,1,0
+molecule,13,unknown timeline target,1,1,1,0
+molecule,14,off-grid position,1,0,1,1
+molecule,14,outside the stage,2,1,1,0
+molecule,14,overlapping label,1,0,1,1
+molecule,14,missing geometry,2,2,1,0
+molecule,14,broken reference,2,2,1,0
+molecule,14,violated relation,1,1,1,0
+molecule,14,motion off stage,1,1,1,0
+molecule,14,unknown timeline target,1,1,1,0
+molecule,15,off-grid position,1,0,1,1
+molecule,15,outside the stage,2,1,1,0
+molecule,15,overlapping label,2,0,1,1
+molecule,15,missing geometry,2,2,1,0
+molecule,15,broken reference,2,2,1,0
+molecule,15,violated relation,1,1,1,0
+molecule,15,motion off stage,2,2,1,0
+molecule,15,unknown timeline target,1,1,1,0
+molecule,16,off-grid position,1,0,1,1
+molecule,16,outside the stage,1,0,1,1
+molecule,16,overlapping label,2,1,1,0
+molecule,16,missing geometry,5,5,1,0
+molecule,16,broken reference,2,2,1,0
+molecule,16,violated relation,1,1,1,0
+molecule,16,motion off stage,2,2,1,0
+molecule,16,unknown timeline target,1,1,1,0
+molecule,17,off-grid position,1,0,1,1
+molecule,17,outside the stage,2,1,1,0
+molecule,17,overlapping label,1,0,1,1
+molecule,17,missing geometry,2,2,1,0
+molecule,17,broken reference,2,2,1,0
+molecule,17,violated relation,1,1,1,0
+molecule,17,motion off stage,2,2,1,0
+molecule,17,unknown timeline target,1,1,1,0
+molecule,18,off-grid position,1,0,1,1
+molecule,18,outside the stage,2,1,1,0
+molecule,18,overlapping label,1,0,1,1
+molecule,18,missing geometry,2,2,1,0
+molecule,18,broken reference,2,2,1,0
+molecule,18,violated relation,1,1,1,0
+molecule,18,motion off stage,2,2,1,0
+molecule,18,unknown timeline target,1,1,1,0
+molecule,19,off-grid position,1,0,1,1
+molecule,19,outside the stage,2,1,1,0
+molecule,19,overlapping label,3,1,1,0
+molecule,19,missing geometry,5,5,1,0
+molecule,19,broken reference,2,2,1,0
+molecule,19,violated relation,1,1,1,0
+molecule,19,motion off stage,1,1,1,0
+molecule,19,unknown timeline target,1,1,1,0
+molecule,20,off-grid position,1,0,1,1
+molecule,20,outside the stage,2,1,1,0
+molecule,20,overlapping label,1,1,1,0
+molecule,20,missing geometry,2,2,1,0
+molecule,20,broken reference,2,2,1,0
+molecule,20,violated relation,1,1,1,0
+molecule,20,motion off stage,2,2,1,0
+molecule,20,unknown timeline target,1,1,1,0
+molecule,21,off-grid position,1,0,1,1
+molecule,21,outside the stage,1,0,1,1
+molecule,21,overlapping label,2,1,1,0
+molecule,21,missing geometry,2,2,1,0
+molecule,21,broken reference,2,2,1,0
+molecule,21,violated relation,1,1,1,0
+molecule,21,motion off stage,2,2,1,0
+molecule,21,unknown timeline target,1,1,1,0
+molecule,22,off-grid position,1,0,1,1
+molecule,22,outside the stage,2,1,1,0
+molecule,22,overlapping label,3,0,1,1
+molecule,22,missing geometry,5,5,1,0
+molecule,22,broken reference,2,2,1,0
+molecule,22,violated relation,1,1,1,0
+molecule,22,motion off stage,1,1,1,0
+molecule,22,unknown timeline target,1,1,1,0
+molecule,23,off-grid position,1,0,1,1
+molecule,23,outside the stage,1,0,1,1
+molecule,23,overlapping label,2,0,1,1
+molecule,23,missing geometry,2,2,1,0
+molecule,23,broken reference,2,2,1,0
+molecule,23,violated relation,1,1,1,0
+molecule,23,motion off stage,1,1,1,0
+molecule,23,unknown timeline target,1,1,1,0
+molecule,24,off-grid position,1,0,1,1
+molecule,24,outside the stage,2,1,1,0
+molecule,24,overlapping label,2,0,1,1
+molecule,24,missing geometry,2,2,1,0
+molecule,24,broken reference,2,2,1,0
+molecule,24,violated relation,1,1,1,0
+molecule,24,motion off stage,1,1,1,0
+molecule,24,unknown timeline target,1,1,1,0
+molecule,25,off-grid position,1,0,1,1
+molecule,25,outside the stage,1,0,1,1
+molecule,25,overlapping label,1,0,1,1
+molecule,25,missing geometry,2,2,1,0
+molecule,25,broken reference,2,2,1,0
+molecule,25,violated relation,1,1,1,0
+molecule,25,motion off stage,1,1,1,0
+molecule,25,unknown timeline target,1,1,1,0
+molecule,26,off-grid position,1,0,1,1
+molecule,26,outside the stage,2,1,1,0
+molecule,26,overlapping label,1,1,1,0
+molecule,26,missing geometry,2,2,1,0
+molecule,26,broken reference,2,2,1,0
+molecule,26,violated relation,1,1,1,0
+molecule,26,motion off stage,2,2,1,0
+molecule,26,unknown timeline target,1,1,1,0
+molecule,27,off-grid position,1,0,1,1
+molecule,27,outside the stage,2,1,1,0
+molecule,27,overlapping label,2,0,1,1
+molecule,27,missing geometry,5,5,1,0
+molecule,27,broken reference,2,2,1,0
+molecule,27,violated relation,1,1,1,0
+molecule,27,motion off stage,1,1,1,0
+molecule,27,unknown timeline target,1,1,1,0
+molecule,28,off-grid position,1,0,1,1
+molecule,28,outside the stage,2,1,1,0
+molecule,28,overlapping label,3,1,1,0
+molecule,28,missing geometry,2,2,1,0
+molecule,28,broken reference,2,2,1,0
+molecule,28,violated relation,1,1,1,0
+molecule,28,motion off stage,1,1,1,0
+molecule,28,unknown timeline target,1,1,1,0
+molecule,29,off-grid position,1,0,1,1
+molecule,29,outside the stage,1,0,1,1
+molecule,29,overlapping label,1,0,1,1
+molecule,29,missing geometry,2,2,1,0
+molecule,29,broken reference,2,2,1,0
+molecule,29,violated relation,1,1,1,0
+molecule,29,motion off stage,1,1,1,0
+molecule,29,unknown timeline target,1,1,1,0
+molecule,30,off-grid position,1,0,1,1
+molecule,30,outside the stage,1,0,1,1
+molecule,30,overlapping label,1,0,1,1
+molecule,30,missing geometry,5,5,1,0
+molecule,30,broken reference,2,2,1,0
+molecule,30,violated relation,1,1,1,0
+molecule,30,motion off stage,2,2,1,0
+molecule,30,unknown timeline target,1,1,1,0
+molecule,31,off-grid position,1,0,1,1
+molecule,31,outside the stage,1,0,1,1
+molecule,31,overlapping label,2,0,1,1
+molecule,31,missing geometry,2,2,1,0
+molecule,31,broken reference,2,2,1,0
+molecule,31,violated relation,1,1,1,0
+molecule,31,motion off stage,2,2,1,0
+molecule,31,unknown timeline target,1,1,1,0
+molecule,32,off-grid position,1,0,1,1
+molecule,32,outside the stage,1,0,1,1
+molecule,32,overlapping label,2,1,1,0
+molecule,32,missing geometry,2,2,1,0
+molecule,32,broken reference,2,2,1,0
+molecule,32,violated relation,1,1,1,0
+molecule,32,motion off stage,2,2,1,0
+molecule,32,unknown timeline target,1,1,1,0
+molecule,33,off-grid position,1,0,1,1
+molecule,33,outside the stage,1,0,1,1
+molecule,33,overlapping label,1,0,1,1
+molecule,33,missing geometry,2,2,1,0
+molecule,33,broken reference,2,2,1,0
+molecule,33,violated relation,1,1,1,0
+molecule,33,motion off stage,2,2,1,0
+molecule,33,unknown timeline target,1,1,1,0
+molecule,34,off-grid position,1,0,1,1
+molecule,34,outside the stage,1,0,1,1
+molecule,34,overlapping label,4,1,1,0
+molecule,34,missing geometry,2,2,1,0
+molecule,34,broken reference,2,2,1,0
+molecule,34,violated relation,1,1,1,0
+molecule,34,motion off stage,3,3,1,0
+molecule,34,unknown timeline target,1,1,1,0
+molecule,35,off-grid position,1,0,1,1
+molecule,35,outside the stage,2,1,1,0
+molecule,35,overlapping label,2,0,1,1
+molecule,35,missing geometry,2,2,1,0
+molecule,35,broken reference,2,2,1,0
+molecule,35,violated relation,1,1,1,0
+molecule,35,motion off stage,1,1,1,0
+molecule,35,unknown timeline target,1,1,1,0
+molecule,36,off-grid position,1,0,1,1
+molecule,36,outside the stage,1,0,1,1
+molecule,36,overlapping label,2,0,1,1
+molecule,36,missing geometry,2,2,1,0
+molecule,36,broken reference,2,2,1,0
+molecule,36,violated relation,1,1,1,0
+molecule,36,motion off stage,2,2,1,0
+molecule,36,unknown timeline target,1,1,1,0
+molecule,37,off-grid position,1,0,1,1
+molecule,37,outside the stage,1,0,1,1
+molecule,37,overlapping label,1,0,1,1
+molecule,37,missing geometry,5,5,1,0
+molecule,37,broken reference,2,2,1,0
+molecule,37,violated relation,1,1,1,0
+molecule,37,motion off stage,2,2,1,0
+molecule,37,unknown timeline target,1,1,1,0
+molecule,38,off-grid position,1,0,1,1
+molecule,38,outside the stage,1,0,1,1
+molecule,38,overlapping label,2,0,1,1
+molecule,38,missing geometry,2,2,1,0
+molecule,38,broken reference,2,2,1,0
+molecule,38,violated relation,1,1,1,0
+molecule,38,motion off stage,4,4,1,0
+molecule,38,unknown timeline target,1,1,1,0
+molecule,39,off-grid position,1,0,1,1
+molecule,39,outside the stage,1,0,1,1
+molecule,39,overlapping label,2,1,1,0
+molecule,39,missing geometry,5,5,1,0
+molecule,39,broken reference,2,2,1,0
+molecule,39,violated relation,1,1,1,0
+molecule,39,motion off stage,1,1,1,0
+molecule,39,unknown timeline target,1,1,1,0
+pendulum,0,off-grid position,1,0,1,1
+pendulum,0,outside the stage,1,0,1,1
+pendulum,0,overlapping label,2,0,1,1
+pendulum,0,missing geometry,2,2,1,0
+pendulum,0,broken reference,2,2,1,0
+pendulum,0,violated relation,1,1,1,0
+pendulum,0,motion off stage,1,1,1,0
+pendulum,0,unknown timeline target,1,1,1,0
+pendulum,1,off-grid position,1,0,1,1
+pendulum,1,outside the stage,1,0,1,1
+pendulum,1,overlapping label,2,1,1,0
+pendulum,1,missing geometry,2,2,1,0
+pendulum,1,broken reference,2,2,1,0
+pendulum,1,violated relation,1,1,1,0
+pendulum,1,motion off stage,1,1,1,0
+pendulum,1,unknown timeline target,1,1,1,0
+pendulum,2,off-grid position,1,0,1,1
+pendulum,2,outside the stage,1,0,1,1
+pendulum,2,overlapping label,2,0,1,1
+pendulum,2,missing geometry,2,2,1,0
+pendulum,2,broken reference,2,2,1,0
+pendulum,2,violated relation,1,1,1,0
+pendulum,2,motion off stage,1,1,1,0
+pendulum,2,unknown timeline target,1,1,1,0
+pendulum,3,off-grid position,1,0,1,1
+pendulum,3,outside the stage,2,1,1,0
+pendulum,3,overlapping label,2,0,1,1
+pendulum,3,missing geometry,2,2,1,0
+pendulum,3,broken reference,2,2,1,0
+pendulum,3,violated relation,1,1,1,0
+pendulum,3,motion off stage,1,1,1,0
+pendulum,3,unknown timeline target,1,1,1,0
+pendulum,4,off-grid position,1,0,1,1
+pendulum,4,outside the stage,2,1,1,0
+pendulum,4,overlapping label,2,0,1,1
+pendulum,4,missing geometry,4,4,1,0
+pendulum,4,broken reference,2,2,1,0
+pendulum,4,violated relation,1,1,1,0
+pendulum,4,motion off stage,1,1,1,0
+pendulum,4,unknown timeline target,1,1,1,0
+pendulum,5,off-grid position,1,0,1,1
+pendulum,5,outside the stage,1,0,1,1
+pendulum,5,overlapping label,2,1,1,0
+pendulum,5,missing geometry,2,2,1,0
+pendulum,5,broken reference,2,2,1,0
+pendulum,5,violated relation,1,1,1,0
+pendulum,5,motion off stage,1,1,1,0
+pendulum,5,unknown timeline target,1,1,1,0
+pendulum,6,off-grid position,1,0,1,1
+pendulum,6,outside the stage,1,0,1,1
+pendulum,6,overlapping label,2,0,1,1
+pendulum,6,missing geometry,2,2,1,0
+pendulum,6,broken reference,2,2,1,0
+pendulum,6,violated relation,1,1,1,0
+pendulum,6,motion off stage,1,1,1,0
+pendulum,6,unknown timeline target,1,1,1,0
+pendulum,7,off-grid position,1,0,1,1
+pendulum,7,outside the stage,2,1,1,0
+pendulum,7,overlapping label,2,1,1,0
+pendulum,7,missing geometry,4,4,1,0
+pendulum,7,broken reference,2,2,1,0
+pendulum,7,violated relation,1,1,1,0
+pendulum,7,motion off stage,1,1,1,0
+pendulum,7,unknown timeline target,1,1,1,0
+pendulum,8,off-grid position,1,0,1,1
+pendulum,8,outside the stage,2,1,1,0
+pendulum,8,overlapping label,2,0,1,1
+pendulum,8,missing geometry,4,4,1,0
+pendulum,8,broken reference,2,2,1,0
+pendulum,8,violated relation,1,1,1,0
+pendulum,8,motion off stage,1,1,1,0
+pendulum,8,unknown timeline target,1,1,1,0
+pendulum,9,off-grid position,1,0,1,1
+pendulum,9,outside the stage,1,0,1,1
+pendulum,9,overlapping label,1,0,1,1
+pendulum,9,missing geometry,2,2,1,0
+pendulum,9,broken reference,2,2,1,0
+pendulum,9,violated relation,1,1,1,0
+pendulum,9,motion off stage,1,1,1,0
+pendulum,9,unknown timeline target,1,1,1,0
+pendulum,10,off-grid position,1,0,1,1
+pendulum,10,outside the stage,2,1,1,0
+pendulum,10,overlapping label,2,1,1,0
+pendulum,10,missing geometry,2,2,1,0
+pendulum,10,broken reference,2,2,1,0
+pendulum,10,violated relation,1,1,1,0
+pendulum,10,motion off stage,1,1,1,0
+pendulum,10,unknown timeline target,1,1,1,0
+pendulum,11,off-grid position,1,0,1,1
+pendulum,11,outside the stage,2,1,1,0
+pendulum,11,overlapping label,2,1,1,0
+pendulum,11,missing geometry,2,2,1,0
+pendulum,11,broken reference,2,2,1,0
+pendulum,11,violated relation,1,1,1,0
+pendulum,11,motion off stage,1,1,1,0
+pendulum,11,unknown timeline target,1,1,1,0
+pendulum,12,off-grid position,1,0,1,1
+pendulum,12,outside the stage,2,1,1,0
+pendulum,12,overlapping label,2,1,1,0
+pendulum,12,missing geometry,4,4,1,0
+pendulum,12,broken reference,2,2,1,0
+pendulum,12,violated relation,1,1,1,0
+pendulum,12,motion off stage,1,1,1,0
+pendulum,12,unknown timeline target,1,1,1,0
+pendulum,13,off-grid position,1,0,1,1
+pendulum,13,outside the stage,1,0,1,1
+pendulum,13,overlapping label,2,1,1,0
+pendulum,13,missing geometry,4,4,1,0
+pendulum,13,broken reference,2,2,1,0
+pendulum,13,violated relation,1,1,1,0
+pendulum,13,motion off stage,1,1,1,0
+pendulum,13,unknown timeline target,1,1,1,0
+pendulum,14,off-grid position,1,0,1,1
+pendulum,14,outside the stage,1,0,1,1
+pendulum,14,overlapping label,2,1,1,0
+pendulum,14,missing geometry,4,4,1,0
+pendulum,14,broken reference,2,2,1,0
+pendulum,14,violated relation,1,1,1,0
+pendulum,14,motion off stage,1,1,1,0
+pendulum,14,unknown timeline target,1,1,1,0
+pendulum,15,off-grid position,1,0,1,1
+pendulum,15,outside the stage,1,0,1,1
+pendulum,15,overlapping label,2,0,1,1
+pendulum,15,missing geometry,4,4,1,0
+pendulum,15,broken reference,2,2,1,0
+pendulum,15,violated relation,1,1,1,0
+pendulum,15,motion off stage,1,1,1,0
+pendulum,15,unknown timeline target,1,1,1,0
+pendulum,16,off-grid position,1,0,1,1
+pendulum,16,outside the stage,1,0,1,1
+pendulum,16,overlapping label,2,1,1,0
+pendulum,16,missing geometry,4,4,1,0
+pendulum,16,broken reference,2,2,1,0
+pendulum,16,violated relation,1,1,1,0
+pendulum,16,motion off stage,1,1,1,0
+pendulum,16,unknown timeline target,1,1,1,0
+pendulum,17,off-grid position,1,0,1,1
+pendulum,17,outside the stage,1,0,1,1
+pendulum,17,overlapping label,1,0,1,1
+pendulum,17,missing geometry,4,4,1,0
+pendulum,17,broken reference,2,2,1,0
+pendulum,17,violated relation,1,1,1,0
+pendulum,17,motion off stage,1,1,1,0
+pendulum,17,unknown timeline target,1,1,1,0
+pendulum,18,off-grid position,1,0,1,1
+pendulum,18,outside the stage,1,0,1,1
+pendulum,18,overlapping label,2,0,1,1
+pendulum,18,missing geometry,2,2,1,0
+pendulum,18,broken reference,2,2,1,0
+pendulum,18,violated relation,1,1,1,0
+pendulum,18,motion off stage,1,1,1,0
+pendulum,18,unknown timeline target,1,1,1,0
+pendulum,19,off-grid position,1,0,1,1
+pendulum,19,outside the stage,2,1,1,0
+pendulum,19,overlapping label,1,0,1,1
+pendulum,19,missing geometry,2,2,1,0
+pendulum,19,broken reference,2,2,1,0
+pendulum,19,violated relation,1,1,1,0
+pendulum,19,motion off stage,1,1,1,0
+pendulum,19,unknown timeline target,1,1,1,0
+pendulum,20,off-grid position,1,0,1,1
+pendulum,20,outside the stage,1,0,1,1
+pendulum,20,overlapping label,1,0,1,1
+pendulum,20,missing geometry,2,2,1,0
+pendulum,20,broken reference,2,2,1,0
+pendulum,20,violated relation,1,1,1,0
+pendulum,20,motion off stage,1,1,1,0
+pendulum,20,unknown timeline target,1,1,1,0
+pendulum,21,off-grid position,1,0,1,1
+pendulum,21,outside the stage,1,0,1,1
+pendulum,21,overlapping label,2,0,1,1
+pendulum,21,missing geometry,4,4,1,0
+pendulum,21,broken reference,2,2,1,0
+pendulum,21,violated relation,1,1,1,0
+pendulum,21,motion off stage,1,1,1,0
+pendulum,21,unknown timeline target,1,1,1,0
+pendulum,22,off-grid position,1,0,1,1
+pendulum,22,outside the stage,1,0,1,1
+pendulum,22,overlapping label,1,0,1,1
+pendulum,22,missing geometry,2,2,1,0
+pendulum,22,broken reference,2,2,1,0
+pendulum,22,violated relation,1,1,1,0
+pendulum,22,motion off stage,1,1,1,0
+pendulum,22,unknown timeline target,1,1,1,0
+pendulum,23,off-grid position,1,0,1,1
+pendulum,23,outside the stage,1,0,1,1
+pendulum,23,overlapping label,1,0,1,1
+pendulum,23,missing geometry,2,2,1,0
+pendulum,23,broken reference,2,2,1,0
+pendulum,23,violated relation,1,1,1,0
+pendulum,23,motion off stage,1,1,1,0
+pendulum,23,unknown timeline target,1,1,1,0
+pendulum,24,off-grid position,1,0,1,1
+pendulum,24,outside the stage,2,1,1,0
+pendulum,24,overlapping label,2,0,1,1
+pendulum,24,missing geometry,2,2,1,0
+pendulum,24,broken reference,2,2,1,0
+pendulum,24,violated relation,1,1,1,0
+pendulum,24,motion off stage,1,1,1,0
+pendulum,24,unknown timeline target,1,1,1,0
+pendulum,25,off-grid position,1,0,1,1
+pendulum,25,outside the stage,1,0,1,1
+pendulum,25,overlapping label,2,1,1,0
+pendulum,25,missing geometry,2,2,1,0
+pendulum,25,broken reference,2,2,1,0
+pendulum,25,violated relation,1,1,1,0
+pendulum,25,motion off stage,1,1,1,0
+pendulum,25,unknown timeline target,1,1,1,0
+pendulum,26,off-grid position,1,0,1,1
+pendulum,26,outside the stage,1,0,1,1
+pendulum,26,overlapping label,2,0,1,1
+pendulum,26,missing geometry,4,4,1,0
+pendulum,26,broken reference,2,2,1,0
+pendulum,26,violated relation,1,1,1,0
+pendulum,26,motion off stage,1,1,1,0
+pendulum,26,unknown timeline target,1,1,1,0
+pendulum,27,off-grid position,1,0,1,1
+pendulum,27,outside the stage,1,0,1,1
+pendulum,27,overlapping label,2,0,1,1
+pendulum,27,missing geometry,4,4,1,0
+pendulum,27,broken reference,2,2,1,0
+pendulum,27,violated relation,1,1,1,0
+pendulum,27,motion off stage,1,1,1,0
+pendulum,27,unknown timeline target,1,1,1,0
+pendulum,28,off-grid position,1,0,1,1
+pendulum,28,outside the stage,1,0,1,1
+pendulum,28,overlapping label,2,0,1,1
+pendulum,28,missing geometry,2,2,1,0
+pendulum,28,broken reference,2,2,1,0
+pendulum,28,violated relation,1,1,1,0
+pendulum,28,motion off stage,1,1,1,0
+pendulum,28,unknown timeline target,1,1,1,0
+pendulum,29,off-grid position,1,0,1,1
+pendulum,29,outside the stage,1,0,1,1
+pendulum,29,overlapping label,1,0,1,1
+pendulum,29,missing geometry,2,2,1,0
+pendulum,29,broken reference,2,2,1,0
+pendulum,29,violated relation,1,1,1,0
+pendulum,29,motion off stage,1,1,1,0
+pendulum,29,unknown timeline target,1,1,1,0
+pendulum,30,off-grid position,1,0,1,1
+pendulum,30,outside the stage,1,0,1,1
+pendulum,30,overlapping label,2,0,1,1
+pendulum,30,missing geometry,4,4,1,0
+pendulum,30,broken reference,2,2,1,0
+pendulum,30,violated relation,1,1,1,0
+pendulum,30,motion off stage,1,1,1,0
+pendulum,30,unknown timeline target,1,1,1,0
+pendulum,31,off-grid position,1,0,1,1
+pendulum,31,outside the stage,1,0,1,1
+pendulum,31,overlapping label,1,0,1,1
+pendulum,31,missing geometry,2,2,1,0
+pendulum,31,broken reference,2,2,1,0
+pendulum,31,violated relation,1,1,1,0
+pendulum,31,motion off stage,1,1,1,0
+pendulum,31,unknown timeline target,1,1,1,0
+pendulum,32,off-grid position,1,0,1,1
+pendulum,32,outside the stage,1,0,1,1
+pendulum,32,overlapping label,2,1,1,0
+pendulum,32,missing geometry,4,4,1,0
+pendulum,32,broken reference,2,2,1,0
+pendulum,32,violated relation,1,1,1,0
+pendulum,32,motion off stage,1,1,1,0
+pendulum,32,unknown timeline target,1,1,1,0
+pendulum,33,off-grid position,1,0,1,1
+pendulum,33,outside the stage,1,0,1,1
+pendulum,33,overlapping label,2,1,1,0
+pendulum,33,missing geometry,4,4,1,0
+pendulum,33,broken reference,2,2,1,0
+pendulum,33,violated relation,1,1,1,0
+pendulum,33,motion off stage,1,1,1,0
+pendulum,33,unknown timeline target,1,1,1,0
+pendulum,34,off-grid position,1,0,1,1
+pendulum,34,outside the stage,1,0,1,1
+pendulum,34,overlapping label,2,0,1,1
+pendulum,34,missing geometry,2,2,1,0
+pendulum,34,broken reference,2,2,1,0
+pendulum,34,violated relation,1,1,1,0
+pendulum,34,motion off stage,1,1,1,0
+pendulum,34,unknown timeline target,1,1,1,0
+pendulum,35,off-grid position,1,0,1,1
+pendulum,35,outside the stage,2,1,1,0
+pendulum,35,overlapping label,2,1,1,0
+pendulum,35,missing geometry,2,2,1,0
+pendulum,35,broken reference,2,2,1,0
+pendulum,35,violated relation,1,1,1,0
+pendulum,35,motion off stage,1,1,1,0
+pendulum,35,unknown timeline target,1,1,1,0
+pendulum,36,off-grid position,1,0,1,1
+pendulum,36,outside the stage,1,0,1,1
+pendulum,36,overlapping label,2,0,1,1
+pendulum,36,missing geometry,2,2,1,0
+pendulum,36,broken reference,2,2,1,0
+pendulum,36,violated relation,1,1,1,0
+pendulum,36,motion off stage,1,1,1,0
+pendulum,36,unknown timeline target,1,1,1,0
+pendulum,37,off-grid position,1,0,1,1
+pendulum,37,outside the stage,1,0,1,1
+pendulum,37,overlapping label,2,0,1,1
+pendulum,37,missing geometry,4,4,1,0
+pendulum,37,broken reference,2,2,1,0
+pendulum,37,violated relation,1,1,1,0
+pendulum,37,motion off stage,1,1,1,0
+pendulum,37,unknown timeline target,1,1,1,0
+pendulum,38,off-grid position,1,0,1,1
+pendulum,38,outside the stage,1,0,1,1
+pendulum,38,overlapping label,2,0,1,1
+pendulum,38,missing geometry,2,2,1,0
+pendulum,38,broken reference,2,2,1,0
+pendulum,38,violated relation,1,1,1,0
+pendulum,38,motion off stage,1,1,1,0
+pendulum,38,unknown timeline target,1,1,1,0
+pendulum,39,off-grid position,1,0,1,1
+pendulum,39,outside the stage,2,1,1,0
+pendulum,39,overlapping label,2,0,1,1
+pendulum,39,missing geometry,2,2,1,0
+pendulum,39,broken reference,2,2,1,0
+pendulum,39,violated relation,1,1,1,0
+pendulum,39,motion off stage,1,1,1,0
+pendulum,39,unknown timeline target,1,1,1,0
+process,0,off-grid position,1,0,1,1
+process,0,outside the stage,2,1,1,0
+process,0,overlapping label,2,0,1,1
+process,0,missing geometry,1,1,1,0
+process,0,broken reference,1,1,1,0
+process,0,violated relation,1,1,1,0
+process,0,motion off stage,1,1,1,0
+process,0,unknown timeline target,1,1,1,0
+process,1,off-grid position,1,0,1,1
+process,1,outside the stage,1,0,1,1
+process,1,overlapping label,2,0,1,1
+process,1,missing geometry,1,1,1,0
+process,1,broken reference,1,1,1,0
+process,1,violated relation,1,1,1,0
+process,1,motion off stage,1,1,1,0
+process,1,unknown timeline target,1,1,1,0
+process,2,off-grid position,1,0,1,1
+process,2,outside the stage,1,0,1,1
+process,2,overlapping label,2,0,1,1
+process,2,missing geometry,1,1,1,0
+process,2,broken reference,1,1,1,0
+process,2,violated relation,1,1,1,0
+process,2,motion off stage,2,2,1,0
+process,2,unknown timeline target,1,1,1,0
+process,3,off-grid position,1,0,1,1
+process,3,outside the stage,2,1,1,0
+process,3,overlapping label,2,0,1,1
+process,3,missing geometry,2,2,1,0
+process,3,broken reference,1,1,1,0
+process,3,violated relation,1,1,1,0
+process,3,motion off stage,3,3,1,0
+process,3,unknown timeline target,1,1,1,0
+process,4,off-grid position,1,0,1,1
+process,4,outside the stage,1,0,1,1
+process,4,overlapping label,2,0,1,1
+process,4,missing geometry,1,1,1,0
+process,4,broken reference,1,1,1,0
+process,4,violated relation,1,1,1,0
+process,4,motion off stage,1,1,1,0
+process,4,unknown timeline target,1,1,1,0
+process,5,off-grid position,1,0,1,1
+process,5,outside the stage,1,0,1,1
+process,5,overlapping label,2,0,1,1
+process,5,missing geometry,2,2,1,0
+process,5,broken reference,1,1,1,0
+process,5,violated relation,1,1,1,0
+process,5,motion off stage,1,1,1,0
+process,5,unknown timeline target,1,1,1,0
+process,6,off-grid position,1,0,1,1
+process,6,outside the stage,1,0,1,1
+process,6,overlapping label,2,0,1,1
+process,6,missing geometry,1,1,1,0
+process,6,broken reference,1,1,1,0
+process,6,violated relation,1,1,1,0
+process,6,motion off stage,2,2,1,0
+process,6,unknown timeline target,1,1,1,0
+process,7,off-grid position,1,0,1,1
+process,7,outside the stage,1,0,1,1
+process,7,overlapping label,2,0,1,1
+process,7,missing geometry,5,5,1,0
+process,7,broken reference,1,1,1,0
+process,7,violated relation,1,1,1,0
+process,7,motion off stage,2,2,1,0
+process,7,unknown timeline target,1,1,1,0
+process,8,off-grid position,1,0,1,1
+process,8,outside the stage,1,0,1,1
+process,8,overlapping label,2,0,1,1
+process,8,missing geometry,1,1,1,0
+process,8,broken reference,1,1,1,0
+process,8,violated relation,1,1,1,0
+process,8,motion off stage,1,1,1,0
+process,8,unknown timeline target,1,1,1,0
+process,9,off-grid position,1,0,1,1
+process,9,outside the stage,1,0,1,1
+process,9,overlapping label,2,0,1,1
+process,9,missing geometry,1,1,1,0
+process,9,broken reference,1,1,1,0
+process,9,violated relation,1,1,1,0
+process,9,motion off stage,1,1,1,0
+process,9,unknown timeline target,1,1,1,0
+process,10,off-grid position,1,0,1,1
+process,10,outside the stage,2,1,1,0
+process,10,overlapping label,2,0,1,1
+process,10,missing geometry,5,5,1,0
+process,10,broken reference,1,1,1,0
+process,10,violated relation,1,1,1,0
+process,10,motion off stage,2,2,1,0
+process,10,unknown timeline target,1,1,1,0
+process,11,off-grid position,1,0,1,1
+process,11,outside the stage,2,1,1,0
+process,11,overlapping label,2,0,1,1
+process,11,missing geometry,3,3,1,0
+process,11,broken reference,1,1,1,0
+process,11,violated relation,1,1,1,0
+process,11,motion off stage,1,1,1,0
+process,11,unknown timeline target,1,1,1,0
+process,12,off-grid position,1,0,1,1
+process,12,outside the stage,1,0,1,1
+process,12,overlapping label,2,0,1,1
+process,12,missing geometry,1,1,1,0
+process,12,broken reference,1,1,1,0
+process,12,violated relation,1,1,1,0
+process,12,motion off stage,1,1,1,0
+process,12,unknown timeline target,1,1,1,0
+process,13,off-grid position,1,0,1,1
+process,13,outside the stage,1,0,1,1
+process,13,overlapping label,2,0,1,1
+process,13,missing geometry,1,1,1,0
+process,13,broken reference,1,1,1,0
+process,13,violated relation,1,1,1,0
+process,13,motion off stage,1,1,1,0
+process,13,unknown timeline target,1,1,1,0
+process,14,off-grid position,1,0,1,1
+process,14,outside the stage,1,0,1,1
+process,14,overlapping label,2,0,1,1
+process,14,missing geometry,3,3,1,0
+process,14,broken reference,1,1,1,0
+process,14,violated relation,1,1,1,0
+process,14,motion off stage,1,1,1,0
+process,14,unknown timeline target,1,1,1,0
+process,15,off-grid position,1,0,1,1
+process,15,outside the stage,1,0,1,1
+process,15,overlapping label,2,0,1,1
+process,15,missing geometry,5,5,1,0
+process,15,broken reference,1,1,1,0
+process,15,violated relation,1,1,1,0
+process,15,motion off stage,2,2,1,0
+process,15,unknown timeline target,1,1,1,0
+process,16,off-grid position,1,0,1,1
+process,16,outside the stage,1,0,1,1
+process,16,overlapping label,2,0,1,1
+process,16,missing geometry,2,2,1,0
+process,16,broken reference,1,1,1,0
+process,16,violated relation,1,1,1,0
+process,16,motion off stage,1,1,1,0
+process,16,unknown timeline target,1,1,1,0
+process,17,off-grid position,1,0,1,1
+process,17,outside the stage,1,0,1,1
+process,17,overlapping label,2,0,1,1
+process,17,missing geometry,1,1,1,0
+process,17,broken reference,1,1,1,0
+process,17,violated relation,1,1,1,0
+process,17,motion off stage,1,1,1,0
+process,17,unknown timeline target,1,1,1,0
+process,18,off-grid position,1,0,1,1
+process,18,outside the stage,1,0,1,1
+process,18,overlapping label,2,0,1,1
+process,18,missing geometry,5,5,1,0
+process,18,broken reference,1,1,1,0
+process,18,violated relation,1,1,1,0
+process,18,motion off stage,1,1,1,0
+process,18,unknown timeline target,1,1,1,0
+process,19,off-grid position,1,0,1,1
+process,19,outside the stage,2,1,1,0
+process,19,overlapping label,2,0,1,1
+process,19,missing geometry,3,3,1,0
+process,19,broken reference,1,1,1,0
+process,19,violated relation,1,1,1,0
+process,19,motion off stage,3,3,1,0
+process,19,unknown timeline target,1,1,1,0
+process,20,off-grid position,1,0,1,1
+process,20,outside the stage,1,0,1,1
+process,20,overlapping label,2,0,1,1
+process,20,missing geometry,1,1,1,0
+process,20,broken reference,1,1,1,0
+process,20,violated relation,1,1,1,0
+process,20,motion off stage,1,1,1,0
+process,20,unknown timeline target,1,1,1,0
+process,21,off-grid position,1,0,1,1
+process,21,outside the stage,1,0,1,1
+process,21,overlapping label,2,0,1,1
+process,21,missing geometry,3,3,1,0
+process,21,broken reference,1,1,1,0
+process,21,violated relation,1,1,1,0
+process,21,motion off stage,2,2,1,0
+process,21,unknown timeline target,1,1,1,0
+process,22,off-grid position,1,0,1,1
+process,22,outside the stage,1,0,1,1
+process,22,overlapping label,2,0,1,1
+process,22,missing geometry,3,3,1,0
+process,22,broken reference,1,1,1,0
+process,22,violated relation,1,1,1,0
+process,22,motion off stage,1,1,1,0
+process,22,unknown timeline target,1,1,1,0
+process,23,off-grid position,1,0,1,1
+process,23,outside the stage,1,0,1,1
+process,23,overlapping label,2,0,1,1
+process,23,missing geometry,1,1,1,0
+process,23,broken reference,1,1,1,0
+process,23,violated relation,1,1,1,0
+process,23,motion off stage,2,2,1,0
+process,23,unknown timeline target,1,1,1,0
+process,24,off-grid position,1,0,1,1
+process,24,outside the stage,1,0,1,1
+process,24,overlapping label,2,0,1,1
+process,24,missing geometry,4,4,1,0
+process,24,broken reference,1,1,1,0
+process,24,violated relation,1,1,1,0
+process,24,motion off stage,1,1,1,0
+process,24,unknown timeline target,1,1,1,0
+process,25,off-grid position,1,0,1,1
+process,25,outside the stage,1,0,1,1
+process,25,overlapping label,2,0,1,1
+process,25,missing geometry,1,1,1,0
+process,25,broken reference,1,1,1,0
+process,25,violated relation,1,1,1,0
+process,25,motion off stage,2,2,1,0
+process,25,unknown timeline target,1,1,1,0
+process,26,off-grid position,1,0,1,1
+process,26,outside the stage,1,0,1,1
+process,26,overlapping label,2,0,1,1
+process,26,missing geometry,5,5,1,0
+process,26,broken reference,1,1,1,0
+process,26,violated relation,1,1,1,0
+process,26,motion off stage,2,2,1,0
+process,26,unknown timeline target,1,1,1,0
+process,27,off-grid position,1,0,1,1
+process,27,outside the stage,1,0,1,1
+process,27,overlapping label,2,0,1,1
+process,27,missing geometry,5,5,1,0
+process,27,broken reference,1,1,1,0
+process,27,violated relation,1,1,1,0
+process,27,motion off stage,1,1,1,0
+process,27,unknown timeline target,1,1,1,0
+process,28,off-grid position,1,0,1,1
+process,28,outside the stage,1,0,1,1
+process,28,overlapping label,2,0,1,1
+process,28,missing geometry,5,5,1,0
+process,28,broken reference,1,1,1,0
+process,28,violated relation,1,1,1,0
+process,28,motion off stage,1,1,1,0
+process,28,unknown timeline target,1,1,1,0
+process,29,off-grid position,1,0,1,1
+process,29,outside the stage,2,1,1,0
+process,29,overlapping label,2,0,1,1
+process,29,missing geometry,4,4,1,0
+process,29,broken reference,1,1,1,0
+process,29,violated relation,1,1,1,0
+process,29,motion off stage,2,2,1,0
+process,29,unknown timeline target,1,1,1,0
+process,30,off-grid position,1,0,1,1
+process,30,outside the stage,2,1,1,0
+process,30,overlapping label,2,0,1,1
+process,30,missing geometry,5,5,1,0
+process,30,broken reference,1,1,1,0
+process,30,violated relation,1,1,1,0
+process,30,motion off stage,1,1,1,0
+process,30,unknown timeline target,1,1,1,0
+process,31,off-grid position,1,0,1,1
+process,31,outside the stage,1,0,1,1
+process,31,overlapping label,2,0,1,1
+process,31,missing geometry,1,1,1,0
+process,31,broken reference,1,1,1,0
+process,31,violated relation,1,1,1,0
+process,31,motion off stage,1,1,1,0
+process,31,unknown timeline target,1,1,1,0
+process,32,off-grid position,1,0,1,1
+process,32,outside the stage,1,0,1,1
+process,32,overlapping label,2,0,1,1
+process,32,missing geometry,5,5,1,0
+process,32,broken reference,1,1,1,0
+process,32,violated relation,1,1,1,0
+process,32,motion off stage,1,1,1,0
+process,32,unknown timeline target,1,1,1,0
+process,33,off-grid position,1,0,1,1
+process,33,outside the stage,1,0,1,1
+process,33,overlapping label,2,0,1,1
+process,33,missing geometry,4,4,1,0
+process,33,broken reference,1,1,1,0
+process,33,violated relation,1,1,1,0
+process,33,motion off stage,1,1,1,0
+process,33,unknown timeline target,1,1,1,0
+process,34,off-grid position,1,0,1,1
+process,34,outside the stage,2,1,1,0
+process,34,overlapping label,2,0,1,1
+process,34,missing geometry,4,4,1,0
+process,34,broken reference,1,1,1,0
+process,34,violated relation,1,1,1,0
+process,34,motion off stage,1,1,1,0
+process,34,unknown timeline target,1,1,1,0
+process,35,off-grid position,1,0,1,1
+process,35,outside the stage,1,0,1,1
+process,35,overlapping label,2,0,1,1
+process,35,missing geometry,4,4,1,0
+process,35,broken reference,1,1,1,0
+process,35,violated relation,1,1,1,0
+process,35,motion off stage,1,1,1,0
+process,35,unknown timeline target,1,1,1,0
+process,36,off-grid position,1,0,1,1
+process,36,outside the stage,1,0,1,1
+process,36,overlapping label,2,0,1,1
+process,36,missing geometry,2,2,1,0
+process,36,broken reference,1,1,1,0
+process,36,violated relation,1,1,1,0
+process,36,motion off stage,2,2,1,0
+process,36,unknown timeline target,1,1,1,0
+process,37,off-grid position,1,0,1,1
+process,37,outside the stage,2,1,1,0
+process,37,overlapping label,2,0,1,1
+process,37,missing geometry,1,1,1,0
+process,37,broken reference,1,1,1,0
+process,37,violated relation,1,1,1,0
+process,37,motion off stage,1,1,1,0
+process,37,unknown timeline target,1,1,1,0
+process,38,off-grid position,1,0,1,1
+process,38,outside the stage,2,1,1,0
+process,38,overlapping label,2,0,1,1
+process,38,missing geometry,3,3,1,0
+process,38,broken reference,1,1,1,0
+process,38,violated relation,1,1,1,0
+process,38,motion off stage,1,1,1,0
+process,38,unknown timeline target,1,1,1,0
+process,39,off-grid position,1,0,1,1
+process,39,outside the stage,1,0,1,1
+process,39,overlapping label,2,0,1,1
+process,39,missing geometry,2,2,1,0
+process,39,broken reference,1,1,1,0
+process,39,violated relation,1,1,1,0
+process,39,motion off stage,1,1,1,0
+process,39,unknown timeline target,1,1,1,0
