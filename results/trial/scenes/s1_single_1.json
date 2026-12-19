@@ -1,0 +1,217 @@
+{
+ "sir": {
+  "title": "Bubble Sort Animation",
+  "semantic": {
+   "objects": [
+    {
+     "id": "bars1",
+     "type": "bars",
+     "label": "Array to sort"
+    },
+    {
+     "id": "title",
+     "type": "text",
+     "label": "Title"
+    },
+    {
+     "id": "sorting",
+     "type": "text",
+     "label": "Sorting status"
+    },
+    {
+     "id": "sorted",
+     "type": "text",
+     "label": "Sorted status"
+    }
+   ],
+   "relations": [
+    {
+     "type": "above",
+     "from": "title",
+     "to": "bars1"
+    },
+    {
+     "type": "below",
+     "from": "sorting",
+     "to": "bars1"
+    },
+    {
+     "type": "below",
+     "from": "sorted",
+     "to": "bars1"
+    }
+   ],
+   "motion": ""
+  },
+  "geometric": {
+   "bars1": {
+    "x": 8,
+    "y": 6,
+    "w": 32,
+    "h": 16,
+    "values": [
+     7,
+     2,
+     9,
+     4,
+     1,
+     6
+    ]
+   },
+   "title": {
+    "x": 24,
+    "y": 2.5,
+    "size": 1.8,
+    "text": "Bubble Sort",
+    "align": "center"
+   },
+   "sorting": {
+    "x": 24,
+    "y": 24.5,
+    "size": 1.2,
+    "text": "Sorting...",
+    "align": "center"
+   },
+   "sorted": {
+    "x": 24,
+    "y": 24.5,
+    "size": 1.2,
+    "text": "Sorted!",
+    "align": "center"
+   }
+  },
+  "visual": {
+   "theme": "board",
+   "styles": {
+    "bars1": {
+     "color": "#44aaff",
+     "width": 2.0,
+     "fill": 1
+    },
+    "title": {
+     "color": "#ffffff",
+     "width": 1.0
+    },
+    "sorting": {
+     "color": "#ffcc00",
+     "width": 1.0
+    },
+    "sorted": {
+     "color": "#44ff44",
+     "width": 1.0
+    }
+   }
+  },
+  "timeline": [
+   {
+    "action": "appear",
+    "target": "bars1",
+    "start": 0,
+    "dur": 1.0
+   },
+   {
+    "action": "appear",
+    "target": "title",
+    "start": 0,
+    "dur": 1.0
+   },
+   {
+    "action": "appear",
+    "target": "sorting",
+    "start": 1.0,
+    "dur": 0.5
+   },
+   {
+    "action": "sort",
+    "target": "bars1",
+    "start": 2.0,
+    "dur": 15.0,
+    "algorithm": "bubble"
+   },
+   {
+    "action": "fade",
+    "target": "sorting",
+    "start": 17.0,
+    "dur": 0.5
+   },
+   {
+    "action": "appear",
+    "target": "sorted",
+    "start": 17.5,
+    "dur": 0.5
+   }
+  ]
+ },
+ "first": {
+  "loc": 1.0,
+  "lay": 1.0,
+  "sem": 1.0,
+  "ok": {
+   "loc": 12,
+   "lay": 6,
+   "sem": 17
+  },
+  "tot": {
+   "loc": 12,
+   "lay": 6,
+   "sem": 17
+  },
+  "issues": []
+ },
+ "final": {
+  "loc": 1.0,
+  "lay": 1.0,
+  "sem": 1.0,
+  "ok": {
+   "loc": 12,
+   "lay": 6,
+   "sem": 17
+  },
+  "tot": {
+   "loc": 12,
+   "lay": 6,
+   "sem": 17
+  },
+  "issues": []
+ },
+ "record": {
+  "turns": [
+   {
+    "role": "single",
+    "tier": "standard",
+    "seconds": 56.298,
+    "reply": "{\n  \"title\": \"Bubble Sort Animation\",\n  \"semantic\": {\n    \"objects\": [\n      {\"id\": \"bars1\", \"type\": \"bars\", \"label\": \"Array to sort\"},\n      {\"id\": \"title\", \"type\": \"text\", \"label\": \"Title\"},\n      {\"id\": \"sorting\", \"type\": \"text\", \"label\": \"Sorting status\"},\n      {\"id\": \"sorted\", \"type\": \"text\", \"label\": \"Sorted status\"}\n    ],\n    \"relations\": [\n      {\"type\": \"above\", \"from\": \"title\", \"to\": \"bars1\"},\n      {\"type\": \"below\", \"from\": \"sorting\", \"to\": \"bars1\"},\n      {\"type\": \"below\", \"from\": \"sorted\", \"to\": \"bars1\"}\n    ],\n    \"motion\": \"\"\n  },\n  \"geometric\": {\n    \"bars1\": {\"type\": \"bars\", \"x\": 8, \"y\": 6, \"w\": 32, \"h\": 16, \"values\": [7, 2, 9, 4, 1, 6]},\n    \"title\": {\"type\": \"text\", \"x\": 24, \"y\": 2.5, \"text\": \"Bubble Sort\", \"size\": 1.8, \"align\": \"center\"},\n    \"sorting\": {\"type\": \"text\", \"x\": 24, \"y\": 24.5, \"text\": \"Sorting...\", \"size\": 1.2, \"align\": \"center\"},\n    \"sorted\": {\"type\": \"text\", \"x\": 24, \"y\": 24.5, \"text\": \"Sorted!\", \"size\": 1.2, \"align\": \"center\"}\n  },\n  \"visual\": {\n    \"theme\": \"board\",\n    \"styles\": {\n      \"bars1\": {\"color\": \"#44aaff\", \"width\": 2, \"fill\": 1},\n      \"title\": {\"color\": \"#ffffff\", \"width\": 1},\n      \"sorting\": {\"color\": \"#ffcc00\", \"width\": 1},\n      \"sorted\": {\"color\": \"#44ff44\", \"width\": 1}\n    }\n  },\n  \"timeline\": [\n    {\"action\": \"appear\", \"target\": \"bars1\", \"start\": 0, \"dur\": 1},\n    {\"action\": \"appear\", \"target\": \"title\", \"start\": 0, \"dur\": 1},\n    {\"action\": \"appear\", \"target\": \"sorting\", \"start\": 1, \"dur\": 0.5},\n    {\"action\": \"sort\", \"target\": \"bars1\", \"algorithm\": \"bubble\", \"start\": 2, \"dur\": 15},\n    {\"action\": \"fade\", \"target\": \"sorting\", \"start\": 17, \"dur\": 0.5},\n    {\"action\": \"appear\", \"target\": \"sorted\", \"start\": 17.5, \"dur\": 0.5}\n  ]\n}",
+    "prompt_tokens": 1000,
+    "completion_tokens": 4554
+   }
+  ],
+  "retries": 0,
+  "rounds": 0,
+  "tuning": [],
+  "mode": "single",
+  "policy": "uniform",
+  "seconds": 56.3,
+  "calls": 1,
+  "prompt_tokens": 1000,
+  "completion_tokens": 4554
+ },
+ "task": {
+  "id": "s1",
+  "domain": "algorithms",
+  "instruction": "Animate bubble sort on 7, 2, 9, 4, 1, 6.",
+  "expect": {
+   "types": {
+    "bars": 1
+   },
+   "values": [
+    7,
+    2,
+    9,
+    4,
+    1,
+    6
+   ],
+   "sort": "bubble"
+  }
+ }
+}

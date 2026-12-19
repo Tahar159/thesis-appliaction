@@ -1,0 +1,250 @@
+{
+ "sir": {
+  "title": "Water Molecule",
+  "semantic": {
+   "objects": [
+    {
+     "id": "title",
+     "type": "text",
+     "label": "Scene title"
+    },
+    {
+     "id": "o",
+     "type": "circle",
+     "label": "Oxygen atom"
+    },
+    {
+     "id": "h1",
+     "type": "circle",
+     "label": "Hydrogen atom 1"
+    },
+    {
+     "id": "h2",
+     "type": "circle",
+     "label": "Hydrogen atom 2"
+    },
+    {
+     "id": "b1",
+     "type": "link",
+     "label": "Covalent bond 1"
+    },
+    {
+     "id": "b2",
+     "type": "link",
+     "label": "Covalent bond 2"
+    }
+   ],
+   "relations": [
+    {
+     "type": "above",
+     "from": "title",
+     "to": "o"
+    }
+   ],
+   "motion": ""
+  },
+  "geometric": {
+   "title": {
+    "x": 24,
+    "y": 2.5,
+    "size": 1.8,
+    "text": "Water Molecule",
+    "align": "center"
+   },
+   "o": {
+    "cx": 24,
+    "cy": 12,
+    "r": 4,
+    "text": "O",
+    "element": "O"
+   },
+   "h1": {
+    "cx": 14.25,
+    "cy": 19.5,
+    "r": 2.5,
+    "text": "H",
+    "element": "H"
+   },
+   "h2": {
+    "cx": 33.75,
+    "cy": 19.5,
+    "r": 2.5,
+    "text": "H",
+    "element": "H"
+   },
+   "b1": {
+    "order": 1,
+    "from": "o",
+    "to": "h1",
+    "style": "line"
+   },
+   "b2": {
+    "order": 1,
+    "from": "o",
+    "to": "h2",
+    "style": "line"
+   }
+  },
+  "visual": {
+   "theme": "blueprint",
+   "styles": {
+    "title": {
+     "color": "#ffffff",
+     "width": 3.0,
+     "fill": 0
+    },
+    "b1": {
+     "color": "#00ffff",
+     "width": 4.0,
+     "fill": 0
+    },
+    "b2": {
+     "color": "#ffcc00",
+     "width": 4.0,
+     "fill": 0
+    }
+   }
+  },
+  "timeline": [
+   {
+    "action": "appear",
+    "target": "title",
+    "start": 0,
+    "dur": 1.0
+   },
+   {
+    "action": "appear",
+    "target": "o",
+    "start": 1.0,
+    "dur": 1.0
+   },
+   {
+    "action": "appear",
+    "target": "h1",
+    "start": 2.0,
+    "dur": 1.0
+   },
+   {
+    "action": "appear",
+    "target": "h2",
+    "start": 3.0,
+    "dur": 1.0
+   },
+   {
+    "action": "draw",
+    "target": "b1",
+    "start": 4.0,
+    "dur": 1.0
+   },
+   {
+    "action": "draw",
+    "target": "b2",
+    "start": 5.0,
+    "dur": 1.0
+   },
+   {
+    "action": "drive",
+    "target": "o",
+    "start": 6.0,
+    "dur": 2.0,
+    "set": {
+     "cx": "24+0.5*sin(t)"
+    }
+   }
+  ]
+ },
+ "first": {
+  "loc": 1.0,
+  "lay": 1.0,
+  "sem": 1.0,
+  "ok": {
+   "loc": 18,
+   "lay": 6,
+   "sem": 20
+  },
+  "tot": {
+   "loc": 18,
+   "lay": 6,
+   "sem": 20
+  },
+  "issues": []
+ },
+ "final": {
+  "loc": 1.0,
+  "lay": 1.0,
+  "sem": 1.0,
+  "ok": {
+   "loc": 18,
+   "lay": 6,
+   "sem": 20
+  },
+  "tot": {
+   "loc": 18,
+   "lay": 6,
+   "sem": 20
+  },
+  "issues": []
+ },
+ "record": {
+  "turns": [
+   {
+    "role": "parser",
+    "tier": "light",
+    "seconds": 43.049,
+    "reply": "{\n  \"title\": \"Water Molecule\",\n  \"objects\": [\n    {\n      \"id\": \"title\",\n      \"type\": \"text\",\n      \"label\": \"Scene title\",\n      \"x\": 0,\n      \"y\": 3,\n      \"text\": \"Water Molecule\",\n      \"size\": 1.8,\n      \"align\": \"center\"\n    },\n    {\n      \"id\": \"o\",\n      \"type\": \"circle\",\n      \"label\": \"Oxygen atom\",\n      \"cx\": 0,\n      \"cy\": 0,\n      \"r\": 0.6,\n      \"text\": \"O\",\n      \"element\": \"O\"\n    },\n    {\n      \"id\": \"h1\",\n      \"type\": \"circle\",\n      \"label\": \"Hydrogen atom 1\",\n      \"cx\": -1.2,\n      \"cy\": 0.8,\n      \"r\": 0.4,\n      \"text\": \"H\",\n      \"element\": \"H\"\n    },\n    {\n      \"id\": \"h2\",\n      \"type\": \"circle\",\n      \"label\": \"Hydrogen atom 2\",\n      \"cx\": 1.2,\n      \"cy\": 0.8,\n      \"r\": 0.4,\n      \"text\": \"H\",\n      \"element\": \"H\"\n    },\n    {\n      \"id\": \"b1\",\n      \"type\": \"link\",\n      \"label\": \"Covalent bond 1\",\n      \"from\": \"o\",\n      \"to\": \"h1\",\n      \"style\": \"line\"\n    },\n    {\n      \"id\": \"b2\",\n      \"type\": \"link\",\n      \"label\": \"Covalent bond 2\",\n      \"from\": \"o\",\n      \"to\": \"h2\",\n      \"style\": \"line\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"type\": \"above\",\n      \"from\": \"title\",\n      \"to\": \"o\"\n    }\n  ],\n  \"motion\": \"\"\n}",
+    "prompt_tokens": 654,
+    "completion_tokens": 3875
+   },
+   {
+    "role": "style",
+    "tier": "light",
+    "seconds": 22.625,
+    "reply": "{\n  \"theme\": \"blueprint\",\n  \"styles\": {\n    \"title\": {\n      \"color\": \"#ffffff\",\n      \"width\": 3,\n      \"fill\": 0,\n      \"dash\": false\n    },\n    \"b1\": {\n      \"color\": \"#00ffff\",\n      \"width\": 4,\n      \"fill\": 0,\n      \"dash\": false\n    },\n    \"b2\": {\n      \"color\": \"#ffcc00\",\n      \"width\": 4,\n      \"fill\": 0,\n      \"dash\": false\n    }\n  }\n}",
+    "prompt_tokens": 369,
+    "completion_tokens": 2004
+   },
+   {
+    "role": "geometry",
+    "tier": "standard",
+    "seconds": 93.392,
+    "reply": "{\n  \"geometric\": {\n    \"title\": {\n      \"x\": 24,\n      \"y\": 2.5,\n      \"text\": \"Water Molecule\",\n      \"size\": 1.8,\n      \"align\": \"center\"\n    },\n    \"o\": {\n      \"cx\": 24,\n      \"cy\": 12,\n      \"r\": 4,\n      \"text\": \"O\",\n      \"element\": \"O\"\n    },\n    \"h1\": {\n      \"cx\": 14.25,\n      \"cy\": 19.5,\n      \"r\": 2.5,\n      \"text\": \"H\",\n      \"element\": \"H\"\n    },\n    \"h2\": {\n      \"cx\": 33.75,\n      \"cy\": 19.5,\n      \"r\": 2.5,\n      \"text\": \"H\",\n      \"element\": \"H\"\n    },\n    \"b1\": {\n      \"from\": \"o\",\n      \"to\": \"h1\",\n      \"style\": \"line\",\n      \"order\": 1\n    },\n    \"b2\": {\n      \"from\": \"o\",\n      \"to\": \"h2\",\n      \"style\": \"line\",\n      \"order\": 1\n    }\n  }\n}",
+    "prompt_tokens": 830,
+    "completion_tokens": 5660
+   },
+   {
+    "role": "animation",
+    "tier": "standard",
+    "seconds": 36.194,
+    "reply": "{\n  \"timeline\": [\n    {\"action\": \"appear\", \"target\": \"title\", \"start\": 0, \"dur\": 1},\n    {\"action\": \"appear\", \"target\": \"o\", \"start\": 1, \"dur\": 1},\n    {\"action\": \"appear\", \"target\": \"h1\", \"start\": 2, \"dur\": 1},\n    {\"action\": \"appear\", \"target\": \"h2\", \"start\": 3, \"dur\": 1},\n    {\"action\": \"draw\", \"target\": \"b1\", \"start\": 4, \"dur\": 1},\n    {\"action\": \"draw\", \"target\": \"b2\", \"start\": 5, \"dur\": 1},\n    {\"action\": \"drive\", \"target\": \"o\", \"set\": {\"cx\": \"24+0.5*sin(t)\"}, \"start\": 6, \"dur\": 2}\n  ]\n}",
+    "prompt_tokens": 807,
+    "completion_tokens": 2173
+   }
+  ],
+  "retries": 0,
+  "rounds": 0,
+  "tuning": [],
+  "mode": "loop",
+  "policy": "adaptive",
+  "seconds": 172.64,
+  "calls": 4,
+  "prompt_tokens": 2660,
+  "completion_tokens": 13712
+ },
+ "task": {
+  "id": "c1",
+  "domain": "chemistry",
+  "instruction": "Build a water molecule with its name as a title.",
+  "expect": {
+   "types": {
+    "text": 1
+   },
+   "atoms": {
+    "O": 1,
+    "H": 2
+   },
+   "bonds": {
+    "1": 2
+   }
+  }
+ }
+}

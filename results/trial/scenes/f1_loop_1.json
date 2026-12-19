@@ -1,0 +1,336 @@
+{
+ "sir": {
+  "title": "f(x) = x² − 2x with a sliding tangent line",
+  "semantic": {
+   "objects": [
+    {
+     "id": "title",
+     "type": "text",
+     "label": "Scene title displayed at the top"
+    },
+    {
+     "id": "ax",
+     "type": "axes",
+     "label": "Coordinate axes on which the function is plotted"
+    },
+    {
+     "id": "c",
+     "type": "curve",
+     "label": "The parabola f(x) = x² − 2x drawn on the axes"
+    },
+    {
+     "id": "p",
+     "type": "point",
+     "label": "A draggable point sitting on the curve whose x-position determines where the tangent is drawn"
+    },
+    {
+     "id": "t",
+     "type": "tangent",
+     "label": "Tangent line to the curve at the point's x; its slope is shown live"
+    },
+    {
+     "id": "s",
+     "type": "text",
+     "label": "Live readout of the tangent slope {t.slope}"
+    }
+   ],
+   "relations": [
+    {
+     "type": "on",
+     "from": "c",
+     "to": "ax"
+    },
+    {
+     "type": "on",
+     "from": "p",
+     "to": "c"
+    },
+    {
+     "type": "on",
+     "from": "t",
+     "to": "c"
+    },
+    {
+     "type": "connected",
+     "from": "s",
+     "to": "t"
+    }
+   ],
+   "motion": "Point p slides along curve c from left to right; tangent t follows at p's current x-position; slope text s updates live"
+  },
+  "geometric": {
+   "title": {
+    "x": 24,
+    "y": 1.5,
+    "size": 1.8,
+    "text": "f(x) = x² − 2x with a sliding tangent line",
+    "align": "center"
+   },
+   "ax": {
+    "x": 7,
+    "y": 5,
+    "w": 30,
+    "h": 18,
+    "xmin": -1,
+    "xmax": 4,
+    "ymin": -2,
+    "ymax": 8
+   },
+   "c": {
+    "from_x": -1,
+    "to_x": 4,
+    "expr": "x^2-2*x",
+    "axes": "ax"
+   },
+   "p": {
+    "x": 1,
+    "r": 0.5,
+    "curve": "c"
+   },
+   "t": {
+    "at": 1,
+    "len": 8,
+    "curve": "c"
+   },
+   "s": {
+    "size": 1,
+    "dx": -10,
+    "dy": -2,
+    "text": "slope = {t.slope}",
+    "anchor": "t"
+   }
+  },
+  "visual": {
+   "theme": "board",
+   "styles": {
+    "title": {
+     "color": "#ffffff",
+     "width": 1.0,
+     "fill": 0
+    },
+    "ax": {
+     "color": "#aaaaaa",
+     "width": 2.0,
+     "fill": 0
+    },
+    "c": {
+     "color": "#00ffff",
+     "width": 3.0,
+     "fill": 0
+    },
+    "p": {
+     "color": "#ff00ff",
+     "width": 4.0,
+     "fill": 1
+    },
+    "t": {
+     "color": "#ffff00",
+     "width": 2.0,
+     "fill": 0,
+     "dash": true
+    },
+    "s": {
+     "color": "#ffff00",
+     "width": 1.0,
+     "fill": 0
+    }
+   }
+  },
+  "timeline": [
+   {
+    "action": "appear",
+    "target": "title",
+    "start": 0,
+    "dur": 1.0
+   },
+   {
+    "action": "appear",
+    "target": "ax",
+    "start": 1.0,
+    "dur": 1.0
+   },
+   {
+    "action": "draw",
+    "target": "c",
+    "start": 2.0,
+    "dur": 2.0
+   },
+   {
+    "action": "appear",
+    "target": "p",
+    "start": 4.0,
+    "dur": 0.5
+   },
+   {
+    "action": "appear",
+    "target": "t",
+    "start": 4.0,
+    "dur": 0.5
+   },
+   {
+    "action": "tween",
+    "target": "p",
+    "start": 4.5,
+    "dur": 1.0,
+    "param": "x",
+    "to": -1.0,
+    "from": 1.0
+   },
+   {
+    "action": "tween",
+    "target": "t",
+    "start": 4.5,
+    "dur": 1.0,
+    "param": "at",
+    "to": -1.0,
+    "from": 1.0
+   },
+   {
+    "action": "appear",
+    "target": "s",
+    "start": 5.5,
+    "dur": 0.5
+   },
+   {
+    "action": "drive",
+    "target": "p",
+    "start": 6.0,
+    "dur": 10.0,
+    "set": {
+     "x": "-1+0.5*t"
+    }
+   },
+   {
+    "action": "drive",
+    "target": "t",
+    "start": 6.0,
+    "dur": 10.0,
+    "set": {
+     "at": "-1+0.5*t"
+    }
+   }
+  ]
+ },
+ "first": {
+  "loc": 1.0,
+  "lay": 1.0,
+  "sem": 0.9615384615384616,
+  "ok": {
+   "loc": 25,
+   "lay": 1,
+   "sem": 25
+  },
+  "tot": {
+   "loc": 25,
+   "lay": 1,
+   "sem": 26
+  },
+  "issues": [
+   {
+    "metric": "sem",
+    "layer": "geometric",
+    "id": "s",
+    "msg": "relation \"s connected t\" does not hold"
+   }
+  ]
+ },
+ "final": {
+  "loc": 1.0,
+  "lay": 0.0,
+  "sem": 1.0,
+  "ok": {
+   "loc": 25,
+   "lay": 0,
+   "sem": 26
+  },
+  "tot": {
+   "loc": 25,
+   "lay": 1,
+   "sem": 26
+  },
+  "issues": [
+   {
+    "metric": "lay",
+    "layer": "geometric",
+    "id": "title",
+    "msg": "overlaps \"s\""
+   }
+  ]
+ },
+ "record": {
+  "turns": [
+   {
+    "role": "parser",
+    "tier": "standard",
+    "seconds": 20.222,
+    "reply": "{\"title\":\"f(x) = x² − 2x with a sliding tangent line\",\"objects\":[{\"id\":\"title\",\"type\":\"text\",\"label\":\"Scene title displayed at the top\"},{\"id\":\"ax\",\"type\":\"axes\",\"label\":\"Coordinate axes on which the function is plotted\"},{\"id\":\"c\",\"type\":\"curve\",\"label\":\"The parabola f(x) = x² − 2x drawn on the axes\"},{\"id\":\"p\",\"type\":\"point\",\"label\":\"A draggable point sitting on the curve whose x-position determines where the tangent is drawn\"},{\"id\":\"t\",\"type\":\"tangent\",\"label\":\"Tangent line to the curve at the point's x; its slope is shown live\"},{\"id\":\"s\",\"type\":\"text\",\"label\":\"Live readout of the tangent slope {t.slope}\"}],\"relations\":[{\"type\":\"on\",\"from\":\"c\",\"to\":\"ax\"},{\"type\":\"on\",\"from\":\"p\",\"to\":\"c\"},{\"type\":\"on\",\"from\":\"t\",\"to\":\"c\"},{\"type\":\"connected\",\"from\":\"s\",\"to\":\"t\"}],\"motion\":\"Point p slides along curve c from left to right; tangent t follows at p's current x-position; slope text s updates live\"}",
+    "prompt_tokens": 671,
+    "completion_tokens": 1076
+   },
+   {
+    "role": "style",
+    "tier": "standard",
+    "seconds": 7.842,
+    "reply": "{\"theme\": \"board\", \"styles\": {\"title\": {\"color\": \"#ffffff\", \"width\": 1, \"fill\": 0, \"dash\": false}, \"ax\": {\"color\": \"#aaaaaa\", \"width\": 2, \"fill\": 0, \"dash\": false}, \"c\": {\"color\": \"#00ffff\", \"width\": 3, \"fill\": 0, \"dash\": false}, \"p\": {\"color\": \"#ff00ff\", \"width\": 4, \"fill\": 1, \"dash\": false}, \"t\": {\"color\": \"#ffff00\", \"width\": 2, \"fill\": 0, \"dash\": true}, \"s\": {\"color\": \"#ffff00\", \"width\": 1, \"fill\": 0, \"dash\": false}}}",
+    "prompt_tokens": 522,
+    "completion_tokens": 353
+   },
+   {
+    "role": "geometry",
+    "tier": "standard",
+    "seconds": 133.633,
+    "reply": "{\n  \"geometric\": {\n    \"title\": {\n      \"type\": \"text\",\n      \"x\": 24,\n      \"y\": 2,\n      \"text\": \"f(x) = x² − 2x with a sliding tangent line\",\n      \"size\": 1.8,\n      \"align\": \"center\"\n    },\n    \"ax\": {\n      \"type\": \"axes\",\n      \"x\": 7,\n      \"y\": 5,\n      \"w\": 30,\n      \"h\": 18,\n      \"xmin\": -1,\n      \"xmax\": 4,\n      \"ymin\": -2,\n      \"ymax\": 8\n    },\n    \"c\": {\n      \"type\": \"curve\",\n      \"axes\": \"ax\",\n      \"expr\": \"x^2-2*x\",\n      \"from_x\": -1,\n      \"to_x\": 4\n    },\n    \"p\": {\n      \"type\": \"point\",\n      \"curve\": \"c\",\n      \"x\": 1,\n      \"r\": 0.5\n    },\n    \"t\": {\n      \"type\": \"tangent\",\n      \"curve\": \"c\",\n      \"at\": 1,\n      \"len\": 8\n    },\n    \"s\": {\n      \"type\": \"text\",\n      \"x\": 39,\n      \"y\": 14,\n      \"text\": \"slope = {t.slope}\",\n      \"size\": 1,\n      \"align\": \"left\"\n    }\n  }\n}",
+    "prompt_tokens": 983,
+    "completion_tokens": 7568
+   },
+   {
+    "role": "animation",
+    "tier": "standard",
+    "seconds": 137.446,
+    "reply": "{\n  \"timeline\": [\n    {\"action\": \"appear\", \"target\": \"title\", \"start\": 0, \"dur\": 1},\n    {\"action\": \"appear\", \"target\": \"ax\", \"start\": 1, \"dur\": 1},\n    {\"action\": \"draw\", \"target\": \"c\", \"start\": 2, \"dur\": 2},\n    {\"action\": \"appear\", \"target\": \"p\", \"start\": 4, \"dur\": 0.5},\n    {\"action\": \"appear\", \"target\": \"t\", \"start\": 4, \"dur\": 0.5},\n    {\"action\": \"tween\", \"target\": \"p\", \"param\": \"x\", \"from\": 1, \"to\": -1, \"start\": 4.5, \"dur\": 1},\n    {\"action\": \"tween\", \"target\": \"t\", \"param\": \"at\", \"from\": 1, \"to\": -1, \"start\": 4.5, \"dur\": 1},\n    {\"action\": \"appear\", \"target\": \"s\", \"start\": 5.5, \"dur\": 0.5},\n    {\"action\": \"drive\", \"target\": \"p\", \"set\": {\"x\": \"-1+0.5*t\"}, \"start\": 6, \"dur\": 10},\n    {\"action\": \"drive\", \"target\": \"t\", \"set\": {\"at\": \"-1+0.5*t\"}, \"start\": 6, \"dur\": 10}\n  ]\n}",
+    "prompt_tokens": 963,
+    "completion_tokens": 8962
+   },
+   {
+    "role": "geometry",
+    "tier": "standard",
+    "seconds": 19.739,
+    "reply": "{\"geometric\":{\"s\":{\"anchor\":\"t\",\"dx\":4,\"dy\":-2,\"text\":\"slope = {t.slope}\",\"size\":1}}}",
+    "prompt_tokens": 1256,
+    "completion_tokens": 1133
+   },
+   {
+    "role": "geometry",
+    "tier": "standard",
+    "seconds": 31.424,
+    "reply": "{\n  \"title\": {\n    \"x\": 24,\n    \"y\": 1.5,\n    \"size\": 1.8,\n    \"text\": \"f(x) = x² − 2x with a sliding tangent line\",\n    \"align\": \"center\"\n  },\n  \"s\": {\n    \"size\": 1,\n    \"dx\": -10,\n    \"dy\": -2,\n    \"text\": \"slope = {t.slope}\",\n    \"anchor\": \"t\"\n  }\n}",
+    "prompt_tokens": 1249,
+    "completion_tokens": 1894
+   }
+  ],
+  "retries": 0,
+  "rounds": 2,
+  "tuning": [],
+  "mode": "loop",
+  "policy": "uniform",
+  "seconds": 342.47,
+  "calls": 6,
+  "prompt_tokens": 5644,
+  "completion_tokens": 20986
+ },
+ "task": {
+  "id": "f1",
+  "domain": "functions",
+  "instruction": "Plot f(x) = x^2 - 2x on axes and slide a tangent line along the curve, showing its slope live.",
+  "expect": {
+   "types": {
+    "axes": 1,
+    "curve": 1,
+    "tangent": 1
+   },
+   "function": "x^2-2*x",
+   "live": "slope",
+   "motion": true
+  }
+ }
+}

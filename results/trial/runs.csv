@@ -1,0 +1,13 @@
+task,domain,condition,repeat,status,task_score,failed,loc,lay,sem,draft_loc,draft_lay,draft_sem,issues,calls,rounds,retries,seconds,prompt_tokens,completion_tokens,elements,error
+c1,chemistry,loop_adaptive,1,ok,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,0,4,0,0,172.64,2660,13712,6,
+s1,algorithms,loop_adaptive,1,ok,0.3333,at least 1 bars; values,1.0,1.0,1.0,1.0,1.0,1.0,0,4,0,0,186.47,3223,20015,7,
+f1,functions,single,1,ok,1.0,,1.0,1.0,0.8333,1.0,1.0,0.8333,4,1,0,0,64.16,1006,3863,6,
+c1,chemistry,single,1,ok,0.0,at least 1 text; atom counts; bond counts,1.0,1.0,0.0,1.0,1.0,0.0,12,1,0,0,64.11,989,3905,0,
+s1,algorithms,loop,1,ok,0.3333,at least 1 bars; values,1.0,1.0,1.0,1.0,1.0,1.0,0,4,0,0,142.46,3937,10457,7,
+s1,algorithms,multi,1,ok,0.3333,at least 1 bars; values,1.0,1.0,0.9643,1.0,1.0,0.9643,1,4,0,0,194.92,3601,16856,7,
+c1,chemistry,loop,1,ok,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,0,4,0,0,103.6,2689,8529,6,
+s1,algorithms,single,1,ok,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,0,1,0,0,56.3,1000,4554,4,
+f1,functions,multi,1,ok,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,0,4,0,0,181.83,3131,13782,6,
+c1,chemistry,multi,1,ok,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,0,4,0,0,116.54,2863,8679,6,
+f1,functions,loop_adaptive,1,ok,1.0,,1.0,1.0,0.9545,1.0,1.0,0.9545,1,6,2,0,754.57,5362,29754,6,
+f1,functions,loop,1,ok,1.0,,1.0,0.0,1.0,1.0,1.0,0.9615,1,6,2,0,342.47,5644,20986,6,

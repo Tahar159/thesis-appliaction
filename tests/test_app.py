@@ -4,7 +4,7 @@ from http.server import ThreadingHTTPServer
 from pathlib import Path
 import pytest
 from autogen_ext.models.replay import ReplayChatCompletionClient
-from sceneagents.agents import Pipeline, edit
+from sceneagents.agents import Pipeline, edit, no_new_problems
 from sceneagents.engine import normalize
 from test_all import EX, GEO, PLAN, STYLE, TL, D
 
@@ -68,3 +68,9 @@ def test_server_refuses_other_sites(app):
     assert call("/", host="evil.example")[0] == 403
     assert call("/api/build", {"instruction": "x"}, ctype="text/plain")[0] == 400        # plain cross-site form posts cannot start a run
     assert call("/api/build", {"instruction": "x"})[0] == 409                           # no model configured
+
+
+def test_a_repair_may_not_swap_one_problem_for_another():
+    q = lambda *ids: dict(issues=[dict(metric="sem", id=i, msg="x") for i in ids])
+    assert no_new_problems(q(), q("a")) and no_new_problems(q("a"), q("a", "b")) and no_new_problems(q("a"), q("a"))
+    assert not no_new_problems(q("b"), q("a")) and not no_new_problems(q("a", "c"), q("a", "b"))
