@@ -1,0 +1,170 @@
+{
+ "title": "Sliding Tangent on a Cubic",
+ "semantic": {
+  "objects": [
+   {
+    "id": "ax",
+    "type": "axes",
+    "label": "coordinate axes spanning x in [-2,4] and y in [0,4]"
+   },
+   {
+    "id": "c1",
+    "type": "curve",
+    "label": "f(x) = x^3/6 - x^2/2 + 2"
+   },
+   {
+    "id": "p1",
+    "type": "point",
+    "label": "point on curve that slides from x = -1.2 to x = 3.4"
+   },
+   {
+    "id": "t1",
+    "type": "tangent",
+    "label": "tangent line to curve at the sliding point, showing instantaneous slope"
+   },
+   {
+    "id": "s1",
+    "type": "text",
+    "label": "live slope readout displaying {t1.slope}"
+   }
+  ],
+  "relations": [
+   {
+    "type": "on",
+    "from": "c1",
+    "to": "ax"
+   },
+   {
+    "type": "on",
+    "from": "p1",
+    "to": "c1"
+   },
+   {
+    "type": "on",
+    "from": "t1",
+    "to": "c1"
+   },
+   {
+    "type": "connected",
+    "from": "s1",
+    "to": "t1"
+   }
+  ],
+  "motion": "point p1 slides continuously along curve c1 from x = -1.2 to x = 3.4; tangent t1 follows at p1's current position; slope text s1 updates live with the tangent's current slope"
+ },
+ "geometric": {
+  "ax": {
+   "x": 5,
+   "y": 4,
+   "w": 38,
+   "h": 20,
+   "xmin": -2,
+   "xmax": 4,
+   "ymin": 0,
+   "ymax": 4
+  },
+  "c1": {
+   "from_x": -2,
+   "to_x": 4,
+   "expr": "(x^3)/6 - (x^2)/2 + 2",
+   "axes": "ax"
+  },
+  "p1": {
+   "x": -1.2,
+   "r": 0.5,
+   "curve": "c1"
+  },
+  "t1": {
+   "at": -1.2,
+   "len": 10,
+   "curve": "c1"
+  },
+  "s1": {
+   "size": 1.2,
+   "dx": 2,
+   "dy": -2,
+   "text": "slope = {t1.slope}",
+   "anchor": "t1"
+  }
+ },
+ "visual": {
+  "theme": "blueprint",
+  "styles": {
+   "ax": {
+    "color": "#FFFFFF",
+    "width": 2.0,
+    "fill": 0
+   },
+   "c1": {
+    "color": "#FFFFFF",
+    "width": 3.0,
+    "fill": 0
+   },
+   "p1": {
+    "color": "#FFFFFF",
+    "width": 2.0,
+    "fill": 1
+   },
+   "t1": {
+    "color": "#FFFFFF",
+    "width": 2.0,
+    "fill": 0
+   },
+   "s1": {
+    "color": "#FFFFFF",
+    "width": 1.0,
+    "fill": 0
+   }
+  }
+ },
+ "timeline": [
+  {
+   "action": "appear",
+   "target": "ax",
+   "start": 0,
+   "dur": 1.0
+  },
+  {
+   "action": "draw",
+   "target": "c1",
+   "start": 1.0,
+   "dur": 2.0
+  },
+  {
+   "action": "appear",
+   "target": "p1",
+   "start": 3.0,
+   "dur": 1.0
+  },
+  {
+   "action": "appear",
+   "target": "t1",
+   "start": 4.0,
+   "dur": 1.0
+  },
+  {
+   "action": "appear",
+   "target": "s1",
+   "start": 5.0,
+   "dur": 1.0
+  },
+  {
+   "action": "tween",
+   "target": "p1",
+   "start": 6.0,
+   "dur": 12.0,
+   "param": "x",
+   "to": 3.4,
+   "from": -1.2
+  },
+  {
+   "action": "tween",
+   "target": "t1",
+   "start": 6.0,
+   "dur": 12.0,
+   "param": "at",
+   "to": 3.4,
+   "from": -1.2
+  }
+ ]
+}
