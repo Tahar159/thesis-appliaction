@@ -1,0 +1,153 @@
+{
+ "title": "Tangent Line Sliding Along a Cubic Curve",
+ "semantic": {
+  "objects": [
+   {
+    "id": "axes",
+    "type": "axes",
+    "label": "coordinate axes for the plot"
+   },
+   {
+    "id": "curve",
+    "type": "curve",
+    "label": "f(x) = x^3/6 - x^2/2 + 2 plotted on axes"
+   },
+   {
+    "id": "tan",
+    "type": "tangent",
+    "label": "tangent line touching the curve, its slope shown live"
+   },
+   {
+    "id": "title",
+    "type": "text",
+    "label": "scene title"
+   },
+   {
+    "id": "slope",
+    "type": "text",
+    "label": "live display of tangent slope {tan.slope}"
+   }
+  ],
+  "relations": [
+   {
+    "type": "on",
+    "from": "curve",
+    "to": "axes"
+   },
+   {
+    "type": "on",
+    "from": "tan",
+    "to": "curve"
+   },
+   {
+    "type": "connected",
+    "from": "slope",
+    "to": "tan"
+   }
+  ],
+  "motion": "tangent at-parameter slides from x = -1.2 to x = 3.4 along the curve"
+ },
+ "geometric": {
+  "axes": {
+   "x": 6,
+   "y": 4,
+   "w": 36,
+   "h": 20,
+   "xmin": -2,
+   "xmax": 4,
+   "ymin": 0,
+   "ymax": 4
+  },
+  "curve": {
+   "from_x": -2,
+   "to_x": 4,
+   "expr": "x^3/6 - x^2/2 + 2",
+   "axes": "axes"
+  },
+  "tan": {
+   "at": -1.2,
+   "len": 8,
+   "curve": "curve"
+  },
+  "title": {
+   "x": 24,
+   "y": 2,
+   "size": 1.8,
+   "text": "Tangent Line Sliding Along a Cubic Curve",
+   "align": "center"
+  },
+  "slope": {
+   "size": 1.2,
+   "dx": 0,
+   "dy": -5,
+   "text": "slope = {tan.slope}",
+   "anchor": "tan"
+  }
+ },
+ "visual": {
+  "theme": "board",
+  "styles": {
+   "axes": {
+    "color": "#ffffff",
+    "width": 2.0
+   },
+   "curve": {
+    "color": "#00ffff",
+    "width": 3.0
+   },
+   "tan": {
+    "color": "#ffff00",
+    "width": 2.0
+   },
+   "title": {
+    "color": "#ffffff",
+    "width": 1.0
+   },
+   "slope": {
+    "color": "#ffff00",
+    "width": 1.0
+   }
+  }
+ },
+ "timeline": [
+  {
+   "action": "appear",
+   "target": "axes",
+   "start": 0,
+   "dur": 1.0
+  },
+  {
+   "action": "draw",
+   "target": "curve",
+   "start": 1.5,
+   "dur": 2.0
+  },
+  {
+   "action": "appear",
+   "target": "title",
+   "start": 3.0,
+   "dur": 1.0
+  },
+  {
+   "action": "appear",
+   "target": "tan",
+   "start": 4.0,
+   "dur": 1.0
+  },
+  {
+   "action": "appear",
+   "target": "slope",
+   "start": 5.0,
+   "dur": 1.0
+  },
+  {
+   "action": "drive",
+   "target": "tan",
+   "start": 6.0,
+   "dur": 12.0,
+   "set": {
+    "at": "-1.2+23*t/60"
+   }
+  }
+ ]
+}

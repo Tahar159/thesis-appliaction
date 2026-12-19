@@ -24,7 +24,7 @@ ACTS = '''Timeline events (start and dur in seconds):
 {"action":"drive","target":id,"set":{"cx":"24+8*sin(2*t)"},"start":0,"dur":12}  motion by formula; t is seconds since start
 {"action":"sort","target":barsId,"algorithm":"bubble"|"selection"|"insertion","start":1,"dur":15}  the engine computes every comparison and swap
 Elements without appear or draw are visible from the start. Links, tangents and anchored text follow automatically, so only move the element they depend on. Introduce elements in a teaching order, about 8 to 25 seconds in total.'''
-VIS = '{"theme":"board"|"paper"|"blueprint","styles":{id:{"color":"#rrggbb","width":1-8,"fill":0-1,"dash":true|false}}}. board is near-black, paper is white, blueprint is deep blue. Colours need strong contrast with the background. Give related elements the same colour. Leave atoms with an element symbol unstyled.'
+VIS = '{"theme":"board"|"paper"|"blueprint","styles":{id:{"color":"#rrggbb","width":1-8,"fill":0-1,"dash":true|false}}}. board is near-black, paper is white, blueprint is deep blue. Colours need strong contrast with the background. Give each main element (curve, tangent, moving point, bars, atoms of different kinds) its own colour so they are easy to tell apart; a label takes the colour of the element it describes. Use at least three colours unless the scene has fewer elements. Leave atoms with an element symbol unstyled.'
 JSON_ONLY = "Reply with one JSON object only, no prose and no code fence."
 IDS = "ids are letters and digits, starting with a letter."
 
@@ -45,7 +45,7 @@ def vision():
 
 
 def parser(instruction, ref):
-    return f'Instruction: {j(instruction)}{ref}\nUse the fewest elements that teach the idea well, at most 40, including a title. Give only relations that matter. Return {{"title":"","objects":[{{"id":"","type":"","label":"what it is and what it shows"}}],"relations":[{{"type":"","from":"","to":""}}],"motion":"what moves, in order"}}. {IDS}'
+    return f'Instruction: {j(instruction)}{ref}\nUse the fewest elements that teach the idea well, at most 40. Always include one text element with id "title" for the scene title. Give only relations that matter. Return {{"title":"","objects":[{{"id":"","type":"","label":"what it is and what it shows"}}],"relations":[{{"type":"","from":"","to":""}}],"motion":"what moves, in order"}}. {IDS}'
 
 
 def context(instruction, sir):

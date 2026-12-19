@@ -237,7 +237,7 @@ function related(st,r) {
     case 'aligned_h': return Math.abs(a[1]-b[1])<=.5; case 'aligned_v': return Math.abs(a[0]-b[0])<=.5;
     case 'inside': return ba[0]>=bb[0]-.5&&ba[1]>=bb[1]-.5&&ba[2]<=bb[2]+.5&&ba[3]<=bb[3]+.5;
     case 'connected': return Object.values(st).some(q=>q.type==='link'&&(q.p.from===r.from&&q.p.to===r.to||q.p.from===r.to&&q.p.to===r.from))
-      ||A.type==='link'&&(A.p.from===r.to||A.p.to===r.to)||B.type==='link'&&(B.p.from===r.from||B.p.to===r.from)
+      ||A.type==='link'&&(A.p.from===r.to||A.p.to===r.to)||B.type==='link'&&(B.p.from===r.from||B.p.to===r.from)||A.p.anchor===r.to||B.p.anchor===r.from
       ||[A,B].some(q=>q.type==='line')&&overlap([ba[0]-.5,ba[1]-.5,ba[2]+.5,ba[3]+.5],bb,0);
     case 'on': return A.p.axes===B.id||A.p.curve===B.id||A.p.anchor===B.id||(exprOf(st,A)!==undefined&&exprOf(st,A)===exprOf(st,B))||axesOf(st,A)===B&&!!B
       ||a[0]>=bb[0]-.5&&a[0]<=bb[2]+.5&&ba[3]>=bb[1]-.5&&ba[1]<=bb[3]+.5;

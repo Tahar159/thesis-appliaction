@@ -1,0 +1,53 @@
+{
+ "turns": [
+  {
+   "role": "parser",
+   "tier": "standard",
+   "seconds": 20.052,
+   "reply": "{\n  \"title\": \"Tangent Line Sliding Along a Cubic Curve\",\n  \"objects\": [\n    {\"id\": \"axes\", \"type\": \"axes\", \"label\": \"coordinate axes for the plot\"},\n    {\"id\": \"curve\", \"type\": \"curve\", \"label\": \"f(x) = x^3/6 - x^2/2 + 2 plotted on axes\"},\n    {\"id\": \"tan\", \"type\": \"tangent\", \"label\": \"tangent line touching the curve, its slope shown live\"},\n    {\"id\": \"title\", \"type\": \"text\", \"label\": \"scene title\"},\n    {\"id\": \"slope\", \"type\": \"text\", \"label\": \"live display of tangent slope {tan.slope}\"}\n  ],\n  \"relations\": [\n    {\"type\": \"on\", \"from\": \"curve\", \"to\": \"axes\"},\n    {\"type\": \"on\", \"from\": \"tan\", \"to\": \"curve\"},\n    {\"type\": \"connected\", \"from\": \"slope\", \"to\": \"tan\"}\n  ],\n  \"motion\": \"tangent at-parameter slides from x = -1.2 to x = 3.4 along the curve\"\n}",
+   "prompt_tokens": 692,
+   "completion_tokens": 1081
+  },
+  {
+   "role": "style",
+   "tier": "light",
+   "seconds": 13.308,
+   "reply": "{\n  \"theme\": \"board\",\n  \"styles\": {\n    \"axes\": {\n      \"color\": \"#ffffff\",\n      \"width\": 2\n    },\n    \"curve\": {\n      \"color\": \"#00ffff\",\n      \"width\": 3\n    },\n    \"tan\": {\n      \"color\": \"#ffff00\",\n      \"width\": 2\n    },\n    \"title\": {\n      \"color\": \"#ffffff\",\n      \"width\": 1\n    },\n    \"slope\": {\n      \"color\": \"#ffff00\",\n      \"width\": 1\n    }\n  }\n}",
+   "prompt_tokens": 472,
+   "completion_tokens": 1222
+  },
+  {
+   "role": "geometry",
+   "tier": "standard",
+   "seconds": 166.894,
+   "reply": "{\n  \"geometric\": {\n    \"axes\": {\n      \"x\": 6,\n      \"y\": 4,\n      \"w\": 36,\n      \"h\": 20,\n      \"xmin\": -2,\n      \"xmax\": 4,\n      \"ymin\": 0,\n      \"ymax\": 4\n    },\n    \"curve\": {\n      \"axes\": \"axes\",\n      \"expr\": \"x^3/6 - x^2/2 + 2\",\n      \"from_x\": -2,\n      \"to_x\": 4\n    },\n    \"tan\": {\n      \"curve\": \"curve\",\n      \"at\": -1.2,\n      \"len\": 8\n    },\n    \"title\": {\n      \"x\": 24,\n      \"y\": 2,\n      \"text\": \"Tangent Line Sliding Along a Cubic Curve\",\n      \"size\": 1.8,\n      \"align\": \"center\"\n    },\n    \"slope\": {\n      \"x\": 24,\n      \"y\": 25.5,\n      \"text\": \"slope = {tan.slope}\",\n      \"size\": 1.2,\n      \"align\": \"center\"\n    }\n  }\n}",
+   "prompt_tokens": 933,
+   "completion_tokens": 10335
+  },
+  {
+   "role": "animation",
+   "tier": "standard",
+   "seconds": 26.464,
+   "reply": "{\n  \"timeline\": [\n    {\"action\": \"appear\", \"target\": \"axes\", \"start\": 0, \"dur\": 1},\n    {\"action\": \"draw\", \"target\": \"curve\", \"start\": 1.5, \"dur\": 2},\n    {\"action\": \"appear\", \"target\": \"title\", \"start\": 3, \"dur\": 1},\n    {\"action\": \"appear\", \"target\": \"tan\", \"start\": 4, \"dur\": 1},\n    {\"action\": \"appear\", \"target\": \"slope\", \"start\": 5, \"dur\": 1},\n    {\"action\": \"drive\", \"target\": \"tan\", \"set\": {\"at\": \"-1.2+23*t/60\"}, \"start\": 6, \"dur\": 12}\n  ]\n}",
+   "prompt_tokens": 899,
+   "completion_tokens": 2141
+  },
+  {
+   "role": "geometry",
+   "tier": "standard",
+   "seconds": 154.595,
+   "reply": "{\"geometric\": {\"slope\": {\"anchor\": \"tan\", \"dx\": 0, \"dy\": -5, \"text\": \"slope = {tan.slope}\", \"size\": 1.2}}}",
+   "prompt_tokens": 1192,
+   "completion_tokens": 13230
+  }
+ ],
+ "retries": 0,
+ "rounds": 1,
+ "tuning": [],
+ "mode": "loop",
+ "policy": "adaptive",
+ "seconds": 368.01,
+ "calls": 5,
+ "prompt_tokens": 4188,
+ "completion_tokens": 28009
+}

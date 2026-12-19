@@ -18,7 +18,17 @@ It turns a written instruction, and optionally a reference image, into an animat
 | Dynamic modification | In the browser: drag elements, edit their numbers or layers, or type a change |
 | Evaluation | Localization, layout and semantic scores; 30 benchmark tasks with hidden answer keys; experiment runner with statistics; fault-injection study |
 
-## Install
+## Quick start
+
+1. Install Python 3.10 or newer from https://www.python.org/downloads/. On Windows, tick "Add python.exe to PATH" during setup.
+2. Download this repository: green **Code** button, then **Download ZIP**, then unzip it.
+3. Double-click **`start-windows.bat`** (Windows) or run **`./start-mac-linux.sh`** (macOS, Linux). The first start installs everything, which takes a few minutes. Then the app opens in your browser.
+
+If `config.json` exists, the start file asks for your API key. It uses the key only for that session and never saves it.
+
+The online version (GitHub Pages, published from `main`) plays, edits and saves scenes in any browser with nothing to install. To build new scenes with the AI agents, run the app on your computer.
+
+## Install by hand
 
 Python 3.10 or newer.
 

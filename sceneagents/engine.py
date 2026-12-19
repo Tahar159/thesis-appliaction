@@ -411,7 +411,7 @@ def related(st, r):
     if k == "inside": return p[0] >= q[0] - .5 and p[1] >= q[1] - .5 and p[2] <= q[2] + .5 and p[3] <= q[3] + .5
     if k == "connected":
         ends = lambda o: (o["p"].get("from"), o["p"].get("to")) if o["type"] == "link" else ()
-        return any(set(ends(o)) == {f, g} for o in st.values()) or g in ends(A) or f in ends(B) or (
+        return any(set(ends(o)) == {f, g} for o in st.values()) or g in ends(A) or f in ends(B) or A["p"].get("anchor") == g or B["p"].get("anchor") == f or (
             "line" in (A["type"], B["type"]) and overlap((p[0] - .5, p[1] - .5, p[2] + .5, p[3] + .5), q, 0))
     ea = expr_of(st, A)
     return g in (A["p"].get("axes"), A["p"].get("curve"), A["p"].get("anchor")) or (ea is not None and ea == expr_of(st, B)) or (

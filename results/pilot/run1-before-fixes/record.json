@@ -1,0 +1,61 @@
+{
+ "turns": [
+  {
+   "role": "parser",
+   "tier": "standard",
+   "seconds": 49.076,
+   "reply": "{\n  \"title\": \"Sliding Tangent on a Cubic\",\n  \"objects\": [\n    {\"id\": \"ax\", \"type\": \"axes\", \"label\": \"coordinate axes spanning x in [-2,4] and y in [0,4]\"},\n    {\"id\": \"c1\", \"type\": \"curve\", \"label\": \"f(x) = x^3/6 - x^2/2 + 2\"},\n    {\"id\": \"p1\", \"type\": \"point\", \"label\": \"point on curve that slides from x = -1.2 to x = 3.4\"},\n    {\"id\": \"t1\", \"type\": \"tangent\", \"label\": \"tangent line to curve at the sliding point, showing instantaneous slope\"},\n    {\"id\": \"s1\", \"type\": \"text\", \"label\": \"live slope readout displaying {t1.slope}\"}\n  ],\n  \"relations\": [\n    {\"type\": \"on\", \"from\": \"c1\", \"to\": \"ax\"},\n    {\"type\": \"on\", \"from\": \"p1\", \"to\": \"c1\"},\n    {\"type\": \"on\", \"from\": \"t1\", \"to\": \"c1\"},\n    {\"type\": \"connected\", \"from\": \"s1\", \"to\": \"t1\"}\n  ],\n  \"motion\": \"point p1 slides continuously along curve c1 from x = -1.2 to x = 3.4; tangent t1 follows at p1's current position; slope text s1 updates live with the tangent's current slope\"\n}",
+   "prompt_tokens": 681,
+   "completion_tokens": 2976
+  },
+  {
+   "role": "style",
+   "tier": "light",
+   "seconds": 24.256,
+   "reply": "{\"theme\":\"blueprint\",\"styles\":{\"ax\":{\"color\":\"#FFFFFF\",\"width\":2,\"fill\":0,\"dash\":false},\"c1\":{\"color\":\"#FFFFFF\",\"width\":3,\"fill\":0,\"dash\":false},\"p1\":{\"color\":\"#FFFFFF\",\"width\":2,\"fill\":1,\"dash\":false},\"t1\":{\"color\":\"#FFFFFF\",\"width\":2,\"fill\":0,\"dash\":false},\"s1\":{\"color\":\"#FFFFFF\",\"width\":1,\"fill\":0,\"dash\":false}}}",
+   "prompt_tokens": 508,
+   "completion_tokens": 2547
+  },
+  {
+   "role": "geometry",
+   "tier": "standard",
+   "seconds": 188.939,
+   "reply": "{\n  \"geometric\": {\n    \"ax\": {\"x\": 5, \"y\": 4, \"w\": 38, \"h\": 20, \"xmin\": -2, \"xmax\": 4, \"ymin\": 0, \"ymax\": 4},\n    \"c1\": {\"axes\": \"ax\", \"expr\": \"(x^3)/6 - (x^2)/2 + 2\", \"from_x\": -2, \"to_x\": 4},\n    \"p1\": {\"curve\": \"c1\", \"x\": -1.2, \"r\": 0.5},\n    \"t1\": {\"curve\": \"c1\", \"at\": -1.2, \"len\": 10},\n    \"s1\": {\"anchor\": \"t1\", \"dx\": 0, \"dy\": -4, \"text\": \"slope = {t1.slope}\", \"size\": 1.2},\n    \"title\": {\"x\": 24, \"y\": 2, \"text\": \"Sliding Tangent on a Cubic\", \"size\": 1.5}\n  }\n}",
+   "prompt_tokens": 1015,
+   "completion_tokens": 16795
+  },
+  {
+   "role": "animation",
+   "tier": "standard",
+   "seconds": 40.218,
+   "reply": "{\"timeline\":[{\"action\":\"appear\",\"target\":\"ax\",\"start\":0,\"dur\":1},{\"action\":\"draw\",\"target\":\"c1\",\"start\":1,\"dur\":2},{\"action\":\"appear\",\"target\":\"p1\",\"start\":3,\"dur\":1},{\"action\":\"appear\",\"target\":\"t1\",\"start\":4,\"dur\":1},{\"action\":\"appear\",\"target\":\"s1\",\"start\":5,\"dur\":1},{\"action\":\"tween\",\"target\":\"p1\",\"param\":\"x\",\"from\":-1.2,\"to\":3.4,\"start\":6,\"dur\":12},{\"action\":\"tween\",\"target\":\"t1\",\"param\":\"at\",\"from\":-1.2,\"to\":3.4,\"start\":6,\"dur\":12}]}",
+   "prompt_tokens": 967,
+   "completion_tokens": 3331
+  },
+  {
+   "role": "geometry",
+   "tier": "standard",
+   "seconds": 49.156,
+   "reply": "{\n  \"geometric\": {\n    \"s1\": {\n      \"x\": 30,\n      \"y\": 5,\n      \"text\": \"slope = {t1.slope}\",\n      \"size\": 1.2\n    }\n  }\n}",
+   "prompt_tokens": 1263,
+   "completion_tokens": 2985
+  },
+  {
+   "role": "geometry",
+   "tier": "standard",
+   "seconds": 23.762,
+   "reply": "{\n  \"geometric\": {\n    \"s1\": {\n      \"anchor\": \"t1\",\n      \"dx\": 2,\n      \"dy\": -2,\n      \"text\": \"slope = {t1.slope}\",\n      \"size\": 1.2\n    }\n  }\n}",
+   "prompt_tokens": 1258,
+   "completion_tokens": 1408
+  }
+ ],
+ "retries": 0,
+ "rounds": 2,
+ "tuning": [],
+ "mode": "loop",
+ "policy": "adaptive",
+ "seconds": 351.16,
+ "calls": 6,
+ "prompt_tokens": 5692,
+ "completion_tokens": 30042
+}
