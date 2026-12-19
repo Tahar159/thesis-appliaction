@@ -1,0 +1,314 @@
+{
+ "sir": {
+  "title": "Bubble Sort Animation",
+  "semantic": {
+   "objects": [
+    {
+     "id": "title",
+     "type": "text",
+     "label": "Scene title: Bubble Sort on 7, 2, 9, 4, 1, 6"
+    },
+    {
+     "id": "b1",
+     "type": "rect",
+     "label": "Bar with text 7, first array element"
+    },
+    {
+     "id": "b2",
+     "type": "rect",
+     "label": "Bar with text 2, second array element"
+    },
+    {
+     "id": "b3",
+     "type": "rect",
+     "label": "Bar with text 9, third array element"
+    },
+    {
+     "id": "b4",
+     "type": "rect",
+     "label": "Bar with text 4, fourth array element"
+    },
+    {
+     "id": "b5",
+     "type": "rect",
+     "label": "Bar with text 1, fifth array element"
+    },
+    {
+     "id": "b6",
+     "type": "rect",
+     "label": "Bar with text 6, sixth array element"
+    }
+   ],
+   "relations": [
+    {
+     "type": "above",
+     "from": "title",
+     "to": "b1"
+    },
+    {
+     "type": "left_of",
+     "from": "b1",
+     "to": "b2"
+    },
+    {
+     "type": "left_of",
+     "from": "b2",
+     "to": "b3"
+    },
+    {
+     "type": "left_of",
+     "from": "b3",
+     "to": "b4"
+    },
+    {
+     "type": "left_of",
+     "from": "b4",
+     "to": "b5"
+    },
+    {
+     "type": "left_of",
+     "from": "b5",
+     "to": "b6"
+    }
+   ],
+   "motion": "Bars b1-b6 animate bubble sort: each pass scans left to right comparing adjacent bars, swapping if left value > right value. Pass 1: compare b1(7),b2(2) swap; b2(7),b3(9) no swap; b3(9),b4(4) swap; b4(9),b5(1) swap; b5(9),b6(6) swap → [2,7,4,1,6,9]. Pass 2: 2,7 no swap; 7,4 swap; 7,1 swap; 7,6 swap → [2,4,1,6,7,9]. Pass 3: 2,4 no swap; 4,1 swap; 4,6 no swap → [2,1,4,6,7,9]. Pass 4: 2,1 swap; 2,4 no swap → [1,2,4,6,7,9]. Pass 5: 1,2 no swap → sorted."
+  },
+  "geometric": {
+   "title": {
+    "x": 24,
+    "y": 3,
+    "size": 1.8,
+    "text": "Bubble Sort Animation"
+   },
+   "b1": {
+    "x": 4,
+    "y": 10,
+    "w": 5,
+    "h": 14,
+    "text": "7"
+   },
+   "b2": {
+    "x": 11,
+    "y": 20,
+    "w": 5,
+    "h": 4,
+    "text": "2"
+   },
+   "b3": {
+    "x": 18,
+    "y": 6,
+    "w": 5,
+    "h": 18,
+    "text": "9"
+   },
+   "b4": {
+    "x": 25,
+    "y": 16,
+    "w": 5,
+    "h": 8,
+    "text": "4"
+   },
+   "b5": {
+    "x": 32,
+    "y": 22,
+    "w": 5,
+    "h": 2,
+    "text": "1"
+   },
+   "b6": {
+    "x": 39,
+    "y": 12,
+    "w": 5,
+    "h": 12,
+    "text": "6"
+   }
+  },
+  "visual": {
+   "theme": "board",
+   "styles": {
+    "title": {
+     "color": "#ffffff",
+     "width": 2.0,
+     "fill": 1
+    },
+    "b1": {
+     "color": "#ff3333",
+     "width": 4.0,
+     "fill": 1
+    },
+    "b2": {
+     "color": "#33ff33",
+     "width": 4.0,
+     "fill": 1
+    },
+    "b3": {
+     "color": "#33ffff",
+     "width": 4.0,
+     "fill": 1
+    },
+    "b4": {
+     "color": "#ffff33",
+     "width": 4.0,
+     "fill": 1
+    },
+    "b5": {
+     "color": "#ff33ff",
+     "width": 4.0,
+     "fill": 1
+    },
+    "b6": {
+     "color": "#ff9933",
+     "width": 4.0,
+     "fill": 1
+    }
+   }
+  },
+  "timeline": [
+   {
+    "action": "appear",
+    "target": "title",
+    "start": 0,
+    "dur": 1.0
+   },
+   {
+    "action": "appear",
+    "target": "b1",
+    "start": 1.0,
+    "dur": 1.0
+   },
+   {
+    "action": "appear",
+    "target": "b2",
+    "start": 2.0,
+    "dur": 1.0
+   },
+   {
+    "action": "appear",
+    "target": "b3",
+    "start": 3.0,
+    "dur": 1.0
+   },
+   {
+    "action": "appear",
+    "target": "b4",
+    "start": 4.0,
+    "dur": 1.0
+   },
+   {
+    "action": "appear",
+    "target": "b5",
+    "start": 5.0,
+    "dur": 1.0
+   },
+   {
+    "action": "appear",
+    "target": "b6",
+    "start": 6.0,
+    "dur": 1.0
+   },
+   {
+    "action": "sort",
+    "target": "b1",
+    "start": 8.0,
+    "dur": 15.0,
+    "algorithm": "bubble"
+   }
+  ]
+ },
+ "first": {
+  "loc": 1.0,
+  "lay": 1.0,
+  "sem": 1.0,
+  "ok": {
+   "loc": 21,
+   "lay": 21,
+   "sem": 28
+  },
+  "tot": {
+   "loc": 21,
+   "lay": 21,
+   "sem": 28
+  },
+  "issues": []
+ },
+ "final": {
+  "loc": 1.0,
+  "lay": 1.0,
+  "sem": 1.0,
+  "ok": {
+   "loc": 21,
+   "lay": 21,
+   "sem": 28
+  },
+  "tot": {
+   "loc": 21,
+   "lay": 21,
+   "sem": 28
+  },
+  "issues": []
+ },
+ "record": {
+  "turns": [
+   {
+    "role": "parser",
+    "tier": "standard",
+    "seconds": 62.66,
+    "reply": "{\n  \"title\": \"Bubble Sort Animation\",\n  \"objects\": [\n    {\"id\": \"title\", \"type\": \"text\", \"label\": \"Scene title: Bubble Sort on 7, 2, 9, 4, 1, 6\"},\n    {\"id\": \"b1\", \"type\": \"rect\", \"label\": \"Bar with text 7, first array element\"},\n    {\"id\": \"b2\", \"type\": \"rect\", \"label\": \"Bar with text 2, second array element\"},\n    {\"id\": \"b3\", \"type\": \"rect\", \"label\": \"Bar with text 9, third array element\"},\n    {\"id\": \"b4\", \"type\": \"rect\", \"label\": \"Bar with text 4, fourth array element\"},\n    {\"id\": \"b5\", \"type\": \"rect\", \"label\": \"Bar with text 1, fifth array element\"},\n    {\"id\": \"b6\", \"type\": \"rect\", \"label\": \"Bar with text 6, sixth array element\"}\n  ],\n  \"relations\": [\n    {\"type\": \"above\", \"from\": \"title\", \"to\": \"b1\"},\n    {\"type\": \"left_of\", \"from\": \"b1\", \"to\": \"b2\"},\n    {\"type\": \"left_of\", \"from\": \"b2\", \"to\": \"b3\"},\n    {\"type\": \"left_of\", \"from\": \"b3\", \"to\": \"b4\"},\n    {\"type\": \"left_of\", \"from\": \"b4\", \"to\": \"b5\"},\n    {\"type\": \"left_of\", \"from\": \"b5\", \"to\": \"b6\"}\n  ],\n  \"motion\": \"Bars b1-b6 animate bubble sort: each pass scans left to right comparing adjacent bars, swapping if left value > right value. Pass 1: compare b1(7),b2(2) swap; b2(7),b3(9) no swap; b3(9),b4(4) swap; b4(9),b5(1) swap; b5(9),b6(6) swap → [2,7,4,1,6,9]. Pass 2: 2,7 no swap; 7,4 swap; 7,1 swap; 7,6 swap → [2,4,1,6,7,9]. Pass 3: 2,4 no swap; 4,1 swap; 4,6 no swap → [2,1,4,6,7,9]. Pass 4: 2,1 swap; 2,4 no swap → [1,2,4,6,7,9]. Pass 5: 1,2 no swap → sorted.\"\n}",
+    "prompt_tokens": 665,
+    "completion_tokens": 3836
+   },
+   {
+    "role": "style",
+    "tier": "standard",
+    "seconds": 31.816,
+    "reply": "{\n  \"theme\": \"board\",\n  \"styles\": {\n    \"title\": {\n      \"color\": \"#ffffff\",\n      \"width\": 2,\n      \"fill\": 1,\n      \"dash\": false\n    },\n    \"b1\": {\n      \"color\": \"#ff3333\",\n      \"width\": 4,\n      \"fill\": 1,\n      \"dash\": false\n    },\n    \"b2\": {\n      \"color\": \"#33ff33\",\n      \"width\": 4,\n      \"fill\": 1,\n      \"dash\": false\n    },\n    \"b3\": {\n      \"color\": \"#33ffff\",\n      \"width\": 4,\n      \"fill\": 1,\n      \"dash\": false\n    },\n    \"b4\": {\n      \"color\": \"#ffff33\",\n      \"width\": 4,\n      \"fill\": 1,\n      \"dash\": false\n    },\n    \"b5\": {\n      \"color\": \"#ff33ff\",\n      \"width\": 4,\n      \"fill\": 1,\n      \"dash\": false\n    },\n    \"b6\": {\n      \"color\": \"#ff9933\",\n      \"width\": 4,\n      \"fill\": 1,\n      \"dash\": false\n    }\n  }\n}",
+    "prompt_tokens": 781,
+    "completion_tokens": 1825
+   },
+   {
+    "role": "geometry",
+    "tier": "standard",
+    "seconds": 47.951,
+    "reply": "{\n  \"geometric\": {\n    \"title\": {\n      \"x\": 24,\n      \"y\": 3,\n      \"text\": \"Bubble Sort Animation\",\n      \"size\": 1.8\n    },\n    \"b1\": {\n      \"x\": 4,\n      \"y\": 10,\n      \"w\": 5,\n      \"h\": 14,\n      \"text\": \"7\"\n    },\n    \"b2\": {\n      \"x\": 11,\n      \"y\": 20,\n      \"w\": 5,\n      \"h\": 4,\n      \"text\": \"2\"\n    },\n    \"b3\": {\n      \"x\": 18,\n      \"y\": 6,\n      \"w\": 5,\n      \"h\": 18,\n      \"text\": \"9\"\n    },\n    \"b4\": {\n      \"x\": 25,\n      \"y\": 16,\n      \"w\": 5,\n      \"h\": 8,\n      \"text\": \"4\"\n    },\n    \"b5\": {\n      \"x\": 32,\n      \"y\": 22,\n      \"w\": 5,\n      \"h\": 2,\n      \"text\": \"1\"\n    },\n    \"b6\": {\n      \"x\": 39,\n      \"y\": 12,\n      \"w\": 5,\n      \"h\": 12,\n      \"text\": \"6\"\n    }\n  }\n}",
+    "prompt_tokens": 1242,
+    "completion_tokens": 2901
+   },
+   {
+    "role": "animation",
+    "tier": "standard",
+    "seconds": 31.846,
+    "reply": "{\n  \"timeline\": [\n    {\"action\": \"appear\", \"target\": \"title\", \"start\": 0, \"dur\": 1},\n    {\"action\": \"appear\", \"target\": \"b1\", \"start\": 1, \"dur\": 1},\n    {\"action\": \"appear\", \"target\": \"b2\", \"start\": 2, \"dur\": 1},\n    {\"action\": \"appear\", \"target\": \"b3\", \"start\": 3, \"dur\": 1},\n    {\"action\": \"appear\", \"target\": \"b4\", \"start\": 4, \"dur\": 1},\n    {\"action\": \"appear\", \"target\": \"b5\", \"start\": 5, \"dur\": 1},\n    {\"action\": \"appear\", \"target\": \"b6\", \"start\": 6, \"dur\": 1},\n    {\"action\": \"sort\", \"target\": \"b1\", \"algorithm\": \"bubble\", \"start\": 8, \"dur\": 15}\n  ]\n}",
+    "prompt_tokens": 1249,
+    "completion_tokens": 1895
+   }
+  ],
+  "retries": 0,
+  "rounds": 0,
+  "tuning": [],
+  "mode": "loop",
+  "policy": "uniform",
+  "seconds": 142.46,
+  "calls": 4,
+  "prompt_tokens": 3937,
+  "completion_tokens": 10457
+ },
+ "task": {
+  "id": "s1",
+  "domain": "algorithms",
+  "instruction": "Animate bubble sort on 7, 2, 9, 4, 1, 6.",
+  "expect": {
+   "types": {
+    "bars": 1
+   },
+   "values": [
+    7,
+    2,
+    9,
+    4,
+    1,
+    6
+   ],
+   "sort": "bubble"
+  }
+ }
+}

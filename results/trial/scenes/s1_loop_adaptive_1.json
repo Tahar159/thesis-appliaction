@@ -1,0 +1,310 @@
+{
+ "sir": {
+  "title": "Bubble Sort Visualization",
+  "semantic": {
+   "objects": [
+    {
+     "id": "title",
+     "type": "text",
+     "label": "Scene title"
+    },
+    {
+     "id": "a",
+     "type": "rect",
+     "label": "Array element 7"
+    },
+    {
+     "id": "b",
+     "type": "rect",
+     "label": "Array element 2"
+    },
+    {
+     "id": "c",
+     "type": "rect",
+     "label": "Array element 9"
+    },
+    {
+     "id": "d",
+     "type": "rect",
+     "label": "Array element 4"
+    },
+    {
+     "id": "e",
+     "type": "rect",
+     "label": "Array element 1"
+    },
+    {
+     "id": "f",
+     "type": "rect",
+     "label": "Array element 6"
+    }
+   ],
+   "relations": [
+    {
+     "type": "aligned_h",
+     "from": "a",
+     "to": "b"
+    },
+    {
+     "type": "aligned_h",
+     "from": "b",
+     "to": "c"
+    },
+    {
+     "type": "aligned_h",
+     "from": "c",
+     "to": "d"
+    },
+    {
+     "type": "aligned_h",
+     "from": "d",
+     "to": "e"
+    },
+    {
+     "type": "aligned_h",
+     "from": "e",
+     "to": "f"
+    }
+   ],
+   "motion": "Pass 1: compare a-b swap; b-c no; c-d swap; d-e swap; e-f swap. Pass 2: a-b no; b-c swap; c-d swap; d-e swap. Pass 3: a-b no; b-c swap; c-d no. Pass 4: a-b swap; b-c no. Array sorted ascending."
+  },
+  "geometric": {
+   "title": {
+    "x": 24,
+    "y": 5,
+    "size": 1.8,
+    "text": "Bubble Sort Visualization",
+    "align": "center"
+   },
+   "a": {
+    "x": 1,
+    "y": 11,
+    "w": 6,
+    "h": 6,
+    "text": "7"
+   },
+   "b": {
+    "x": 9,
+    "y": 11,
+    "w": 6,
+    "h": 6,
+    "text": "2"
+   },
+   "c": {
+    "x": 17,
+    "y": 11,
+    "w": 6,
+    "h": 6,
+    "text": "9"
+   },
+   "d": {
+    "x": 25,
+    "y": 11,
+    "w": 6,
+    "h": 6,
+    "text": "4"
+   },
+   "e": {
+    "x": 33,
+    "y": 11,
+    "w": 6,
+    "h": 6,
+    "text": "1"
+   },
+   "f": {
+    "x": 41,
+    "y": 11,
+    "w": 6,
+    "h": 6,
+    "text": "6"
+   }
+  },
+  "visual": {
+   "theme": "paper",
+   "styles": {
+    "title": {
+     "color": "#2c3e50",
+     "width": 3.0,
+     "fill": 1
+    },
+    "a": {
+     "color": "#e74c3c",
+     "width": 5.0,
+     "fill": 1
+    },
+    "b": {
+     "color": "#3498db",
+     "width": 5.0,
+     "fill": 1
+    },
+    "c": {
+     "color": "#2ecc71",
+     "width": 5.0,
+     "fill": 1
+    },
+    "d": {
+     "color": "#f1c40f",
+     "width": 5.0,
+     "fill": 1
+    },
+    "e": {
+     "color": "#9b59b6",
+     "width": 5.0,
+     "fill": 1
+    },
+    "f": {
+     "color": "#e67e22",
+     "width": 5.0,
+     "fill": 1
+    }
+   }
+  },
+  "timeline": [
+   {
+    "action": "appear",
+    "target": "title",
+    "start": 0,
+    "dur": 1.0
+   },
+   {
+    "action": "appear",
+    "target": "a",
+    "start": 1.0,
+    "dur": 0.5
+   },
+   {
+    "action": "appear",
+    "target": "b",
+    "start": 1.5,
+    "dur": 0.5
+   },
+   {
+    "action": "appear",
+    "target": "c",
+    "start": 2.0,
+    "dur": 0.5
+   },
+   {
+    "action": "appear",
+    "target": "d",
+    "start": 2.5,
+    "dur": 0.5
+   },
+   {
+    "action": "appear",
+    "target": "e",
+    "start": 3.0,
+    "dur": 0.5
+   },
+   {
+    "action": "appear",
+    "target": "f",
+    "start": 3.5,
+    "dur": 0.5
+   },
+   {
+    "action": "sort",
+    "target": "a",
+    "start": 4.5,
+    "dur": 15.0,
+    "algorithm": "bubble"
+   }
+  ]
+ },
+ "first": {
+  "loc": 1.0,
+  "lay": 1.0,
+  "sem": 1.0,
+  "ok": {
+   "loc": 21,
+   "lay": 21,
+   "sem": 27
+  },
+  "tot": {
+   "loc": 21,
+   "lay": 21,
+   "sem": 27
+  },
+  "issues": []
+ },
+ "final": {
+  "loc": 1.0,
+  "lay": 1.0,
+  "sem": 1.0,
+  "ok": {
+   "loc": 21,
+   "lay": 21,
+   "sem": 27
+  },
+  "tot": {
+   "loc": 21,
+   "lay": 21,
+   "sem": 27
+  },
+  "issues": []
+ },
+ "record": {
+  "turns": [
+   {
+    "role": "parser",
+    "tier": "light",
+    "seconds": 48.175,
+    "reply": "{\"title\":\"Bubble Sort Visualization\",\"objects\":[{\"id\":\"title\",\"type\":\"text\",\"label\":\"Scene title\",\"x\":50,\"y\":10,\"text\":\"Bubble Sort on [7, 2, 9, 4, 1, 6]\",\"size\":1.8},{\"id\":\"a\",\"type\":\"rect\",\"label\":\"Array element 7\",\"x\":10,\"y\":24,\"w\":12,\"h\":56,\"text\":\"7\"},{\"id\":\"b\",\"type\":\"rect\",\"label\":\"Array element 2\",\"x\":25,\"y\":64,\"w\":12,\"h\":16,\"text\":\"2\"},{\"id\":\"c\",\"type\":\"rect\",\"label\":\"Array element 9\",\"x\":40,\"y\":8,\"w\":12,\"h\":72,\"text\":\"9\"},{\"id\":\"d\",\"type\":\"rect\",\"label\":\"Array element 4\",\"x\":55,\"y\":48,\"w\":12,\"h\":32,\"text\":\"4\"},{\"id\":\"e\",\"type\":\"rect\",\"label\":\"Array element 1\",\"x\":70,\"y\":72,\"w\":12,\"h\":8,\"text\":\"1\"},{\"id\":\"f\",\"type\":\"rect\",\"label\":\"Array element 6\",\"x\":85,\"y\":32,\"w\":12,\"h\":48,\"text\":\"6\"}],\"relations\":[{\"type\":\"aligned_h\",\"from\":\"a\",\"to\":\"b\"},{\"type\":\"aligned_h\",\"from\":\"b\",\"to\":\"c\"},{\"type\":\"aligned_h\",\"from\":\"c\",\"to\":\"d\"},{\"type\":\"aligned_h\",\"from\":\"d\",\"to\":\"e\"},{\"type\":\"aligned_h\",\"from\":\"e\",\"to\":\"f\"}],\"motion\":\"Pass 1: compare a-b swap; b-c no; c-d swap; d-e swap; e-f swap. Pass 2: a-b no; b-c swap; c-d swap; d-e swap. Pass 3: a-b no; b-c swap; c-d no. Pass 4: a-b swap; b-c no. Array sorted ascending.\"}",
+    "prompt_tokens": 665,
+    "completion_tokens": 5423
+   },
+   {
+    "role": "style",
+    "tier": "light",
+    "seconds": 28.248,
+    "reply": "{\"theme\":\"paper\",\"styles\":{\"title\":{\"color\":\"#2c3e50\",\"width\":3,\"fill\":1,\"dash\":false},\"a\":{\"color\":\"#e74c3c\",\"width\":5,\"fill\":1,\"dash\":false},\"b\":{\"color\":\"#3498db\",\"width\":5,\"fill\":1,\"dash\":false},\"c\":{\"color\":\"#2ecc71\",\"width\":5,\"fill\":1,\"dash\":false},\"d\":{\"color\":\"#f1c40f\",\"width\":5,\"fill\":1,\"dash\":false},\"e\":{\"color\":\"#9b59b6\",\"width\":5,\"fill\":1,\"dash\":false},\"f\":{\"color\":\"#e67e22\",\"width\":5,\"fill\":1,\"dash\":false}}}",
+    "prompt_tokens": 544,
+    "completion_tokens": 3037
+   },
+   {
+    "role": "geometry",
+    "tier": "standard",
+    "seconds": 78.442,
+    "reply": "{\n  \"geometric\": {\n    \"title\": {\"type\": \"text\", \"x\": 24, \"y\": 5, \"text\": \"Bubble Sort Visualization\", \"size\": 1.8, \"align\": \"center\"},\n    \"a\": {\"type\": \"rect\", \"x\": 1, \"y\": 11, \"w\": 6, \"h\": 6, \"text\": \"7\"},\n    \"b\": {\"type\": \"rect\", \"x\": 9, \"y\": 11, \"w\": 6, \"h\": 6, \"text\": \"2\"},\n    \"c\": {\"type\": \"rect\", \"x\": 17, \"y\": 11, \"w\": 6, \"h\": 6, \"text\": \"9\"},\n    \"d\": {\"type\": \"rect\", \"x\": 25, \"y\": 11, \"w\": 6, \"h\": 6, \"text\": \"4\"},\n    \"e\": {\"type\": \"rect\", \"x\": 33, \"y\": 11, \"w\": 6, \"h\": 6, \"text\": \"1\"},\n    \"f\": {\"type\": \"rect\", \"x\": 41, \"y\": 11, \"w\": 6, \"h\": 6, \"text\": \"6\"}\n  }\n}",
+    "prompt_tokens": 1005,
+    "completion_tokens": 6453
+   },
+   {
+    "role": "animation",
+    "tier": "standard",
+    "seconds": 59.843,
+    "reply": "{\n  \"timeline\": [\n    {\"action\": \"appear\", \"target\": \"title\", \"start\": 0, \"dur\": 1},\n    {\"action\": \"appear\", \"target\": \"a\", \"start\": 1, \"dur\": 0.5},\n    {\"action\": \"appear\", \"target\": \"b\", \"start\": 1.5, \"dur\": 0.5},\n    {\"action\": \"appear\", \"target\": \"c\", \"start\": 2, \"dur\": 0.5},\n    {\"action\": \"appear\", \"target\": \"d\", \"start\": 2.5, \"dur\": 0.5},\n    {\"action\": \"appear\", \"target\": \"e\", \"start\": 3, \"dur\": 0.5},\n    {\"action\": \"appear\", \"target\": \"f\", \"start\": 3.5, \"dur\": 0.5},\n    {\"action\": \"sort\", \"target\": \"a\", \"algorithm\": \"bubble\", \"start\": 4.5, \"dur\": 15}\n  ]\n}",
+    "prompt_tokens": 1009,
+    "completion_tokens": 5102
+   }
+  ],
+  "retries": 0,
+  "rounds": 0,
+  "tuning": [],
+  "mode": "loop",
+  "policy": "adaptive",
+  "seconds": 186.47,
+  "calls": 4,
+  "prompt_tokens": 3223,
+  "completion_tokens": 20015
+ },
+ "task": {
+  "id": "s1",
+  "domain": "algorithms",
+  "instruction": "Animate bubble sort on 7, 2, 9, 4, 1, 6.",
+  "expect": {
+   "types": {
+    "bars": 1
+   },
+   "values": [
+    7,
+    2,
+    9,
+    4,
+    1,
+    6
+   ],
+   "sort": "bubble"
+  }
+ }
+}

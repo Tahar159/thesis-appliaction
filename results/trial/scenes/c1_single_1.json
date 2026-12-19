@@ -1,0 +1,295 @@
+{
+ "sir": {
+  "title": "Water Molecule",
+  "semantic": {
+   "objects": [],
+   "relations": [
+    {
+     "type": "connected",
+     "from": "b1",
+     "to": "O"
+    },
+    {
+     "type": "connected",
+     "from": "b1",
+     "to": "H1"
+    },
+    {
+     "type": "connected",
+     "from": "b2",
+     "to": "O"
+    },
+    {
+     "type": "connected",
+     "from": "b2",
+     "to": "H2"
+    },
+    {
+     "type": "above",
+     "from": "T",
+     "to": "O"
+    }
+   ],
+   "motion": ""
+  },
+  "geometric": {},
+  "visual": {
+   "theme": "paper",
+   "styles": {}
+  },
+  "timeline": [
+   {
+    "action": "appear",
+    "target": "O",
+    "start": 0,
+    "dur": 1.0
+   },
+   {
+    "action": "appear",
+    "target": "H1",
+    "start": 1.0,
+    "dur": 1.0
+   },
+   {
+    "action": "appear",
+    "target": "H2",
+    "start": 1.0,
+    "dur": 1.0
+   },
+   {
+    "action": "draw",
+    "target": "b1",
+    "start": 2.0,
+    "dur": 1.0
+   },
+   {
+    "action": "draw",
+    "target": "b2",
+    "start": 2.5,
+    "dur": 1.0
+   },
+   {
+    "action": "appear",
+    "target": "T",
+    "start": 3.5,
+    "dur": 1.0
+   }
+  ]
+ },
+ "first": {
+  "loc": 1.0,
+  "lay": 1.0,
+  "sem": 0.0,
+  "ok": {
+   "loc": 0,
+   "lay": 0,
+   "sem": 0
+  },
+  "tot": {
+   "loc": 0,
+   "lay": 0,
+   "sem": 12
+  },
+  "issues": [
+   {
+    "metric": "sem",
+    "layer": "semantic",
+    "id": "scene",
+    "msg": "the scene has no objects"
+   },
+   {
+    "metric": "sem",
+    "layer": "timeline",
+    "id": "O",
+    "msg": "is animated (\"appear\") but does not exist"
+   },
+   {
+    "metric": "sem",
+    "layer": "timeline",
+    "id": "H1",
+    "msg": "is animated (\"appear\") but does not exist"
+   },
+   {
+    "metric": "sem",
+    "layer": "timeline",
+    "id": "H2",
+    "msg": "is animated (\"appear\") but does not exist"
+   },
+   {
+    "metric": "sem",
+    "layer": "timeline",
+    "id": "b1",
+    "msg": "is animated (\"draw\") but does not exist"
+   },
+   {
+    "metric": "sem",
+    "layer": "timeline",
+    "id": "b2",
+    "msg": "is animated (\"draw\") but does not exist"
+   },
+   {
+    "metric": "sem",
+    "layer": "timeline",
+    "id": "T",
+    "msg": "is animated (\"appear\") but does not exist"
+   },
+   {
+    "metric": "sem",
+    "layer": "semantic",
+    "id": "b1",
+    "msg": "relation \"b1 connected O\" does not hold"
+   },
+   {
+    "metric": "sem",
+    "layer": "semantic",
+    "id": "b1",
+    "msg": "relation \"b1 connected H1\" does not hold"
+   },
+   {
+    "metric": "sem",
+    "layer": "semantic",
+    "id": "b2",
+    "msg": "relation \"b2 connected O\" does not hold"
+   },
+   {
+    "metric": "sem",
+    "layer": "semantic",
+    "id": "b2",
+    "msg": "relation \"b2 connected H2\" does not hold"
+   },
+   {
+    "metric": "sem",
+    "layer": "semantic",
+    "id": "T",
+    "msg": "relation \"T above O\" does not hold"
+   }
+  ]
+ },
+ "final": {
+  "loc": 1.0,
+  "lay": 1.0,
+  "sem": 0.0,
+  "ok": {
+   "loc": 0,
+   "lay": 0,
+   "sem": 0
+  },
+  "tot": {
+   "loc": 0,
+   "lay": 0,
+   "sem": 12
+  },
+  "issues": [
+   {
+    "metric": "sem",
+    "layer": "semantic",
+    "id": "scene",
+    "msg": "the scene has no objects"
+   },
+   {
+    "metric": "sem",
+    "layer": "timeline",
+    "id": "O",
+    "msg": "is animated (\"appear\") but does not exist"
+   },
+   {
+    "metric": "sem",
+    "layer": "timeline",
+    "id": "H1",
+    "msg": "is animated (\"appear\") but does not exist"
+   },
+   {
+    "metric": "sem",
+    "layer": "timeline",
+    "id": "H2",
+    "msg": "is animated (\"appear\") but does not exist"
+   },
+   {
+    "metric": "sem",
+    "layer": "timeline",
+    "id": "b1",
+    "msg": "is animated (\"draw\") but does not exist"
+   },
+   {
+    "metric": "sem",
+    "layer": "timeline",
+    "id": "b2",
+    "msg": "is animated (\"draw\") but does not exist"
+   },
+   {
+    "metric": "sem",
+    "layer": "timeline",
+    "id": "T",
+    "msg": "is animated (\"appear\") but does not exist"
+   },
+   {
+    "metric": "sem",
+    "layer": "semantic",
+    "id": "b1",
+    "msg": "relation \"b1 connected O\" does not hold"
+   },
+   {
+    "metric": "sem",
+    "layer": "semantic",
+    "id": "b1",
+    "msg": "relation \"b1 connected H1\" does not hold"
+   },
+   {
+    "metric": "sem",
+    "layer": "semantic",
+    "id": "b2",
+    "msg": "relation \"b2 connected O\" does not hold"
+   },
+   {
+    "metric": "sem",
+    "layer": "semantic",
+    "id": "b2",
+    "msg": "relation \"b2 connected H2\" does not hold"
+   },
+   {
+    "metric": "sem",
+    "layer": "semantic",
+    "id": "T",
+    "msg": "relation \"T above O\" does not hold"
+   }
+  ]
+ },
+ "record": {
+  "turns": [
+   {
+    "role": "single",
+    "tier": "standard",
+    "seconds": 64.112,
+    "reply": "{\n  \"title\": \"Water Molecule\",\n  \"semantic\": {\n    \"objects\": [\n      {\"id\": \"O\", \"type\": \"atom\", \"label\": \"Oxygen\"},\n      {\"id\": \"H1\", \"type\": \"atom\", \"label\": \"Hydrogen\"},\n      {\"id\": \"H2\", \"type\": \"atom\", \"label\": \"Hydrogen\"},\n      {\"id\": \"b1\", \"type\": \"bond\", \"label\": \"O-H covalent bond\"},\n      {\"id\": \"b2\", \"type\": \"bond\", \"label\": \"O-H covalent bond\"},\n      {\"id\": \"T\", \"type\": \"title\", \"label\": \"Water Molecule\"}\n    ],\n    \"relations\": [\n      {\"type\": \"connected\", \"from\": \"b1\", \"to\": \"O\"},\n      {\"type\": \"connected\", \"from\": \"b1\", \"to\": \"H1\"},\n      {\"type\": \"connected\", \"from\": \"b2\", \"to\": \"O\"},\n      {\"type\": \"connected\", \"from\": \"b2\", \"to\": \"H2\"},\n      {\"type\": \"above\", \"from\": \"T\", \"to\": \"O\"}\n    ],\n    \"motion\": \"\"\n  },\n  \"geometric\": {\n    \"O\": {\"type\": \"circle\", \"cx\": 24, \"cy\": 15, \"r\": 3, \"element\": \"O\"},\n    \"H1\": {\"type\": \"circle\", \"cx\": 19.25, \"cy\": 11.25, \"r\": 2, \"element\": \"H\"},\n    \"H2\": {\"type\": \"circle\", \"cx\": 28.75, \"cy\": 11.25, \"r\": 2, \"element\": \"H\"},\n    \"b1\": {\"type\": \"link\", \"from\": \"O\", \"to\": \"H1\", \"style\": \"line\", \"order\": 1},\n    \"b2\": {\"type\": \"link\", \"from\": \"O\", \"to\": \"H2\", \"style\": \"line\", \"order\": 1},\n    \"T\": {\"type\": \"text\", \"x\": 24, \"y\": 3, \"text\": \"Water Molecule\", \"size\": 1.8, \"align\": \"center\"}\n  },\n  \"visual\": {\n    \"theme\": \"paper\",\n    \"styles\": {\n      \"b1\": {\"color\": \"#555555\", \"width\": 3},\n      \"b2\": {\"color\": \"#555555\", \"width\": 3},\n      \"T\": {\"color\": \"#222222\"}\n    }\n  },\n  \"timeline\": [\n    {\"action\": \"appear\", \"target\": \"O\", \"start\": 0, \"dur\": 1},\n    {\"action\": \"appear\", \"target\": \"H1\", \"start\": 1, \"dur\": 1},\n    {\"action\": \"appear\", \"target\": \"H2\", \"start\": 1, \"dur\": 1},\n    {\"action\": \"draw\", \"target\": \"b1\", \"start\": 2, \"dur\": 1},\n    {\"action\": \"draw\", \"target\": \"b2\", \"start\": 2.5, \"dur\": 1},\n    {\"action\": \"appear\", \"target\": \"T\", \"start\": 3.5, \"dur\": 1}\n  ]\n}",
+    "prompt_tokens": 989,
+    "completion_tokens": 3905
+   }
+  ],
+  "retries": 0,
+  "rounds": 0,
+  "tuning": [],
+  "mode": "single",
+  "policy": "uniform",
+  "seconds": 64.11,
+  "calls": 1,
+  "prompt_tokens": 989,
+  "completion_tokens": 3905
+ },
+ "task": {
+  "id": "c1",
+  "domain": "chemistry",
+  "instruction": "Build a water molecule with its name as a title.",
+  "expect": {
+   "types": {
+    "text": 1
+   },
+   "atoms": {
+    "O": 1,
+    "H": 2
+   },
+   "bonds": {
+    "1": 2
+   }
+  }
+ }
+}

@@ -1,0 +1,306 @@
+{
+ "sir": {
+  "title": "Tangent Line Sliding on f(x) = x² − 2x",
+  "semantic": {
+   "objects": [
+    {
+     "id": "A",
+     "type": "axes",
+     "label": "coordinate axes"
+    },
+    {
+     "id": "C",
+     "type": "curve",
+     "label": "f(x) = x² − 2x"
+    },
+    {
+     "id": "P",
+     "type": "point",
+     "label": "point on curve"
+    },
+    {
+     "id": "T",
+     "type": "tangent",
+     "label": "tangent line"
+    },
+    {
+     "id": "L1",
+     "type": "text",
+     "label": "function label"
+    },
+    {
+     "id": "L2",
+     "type": "text",
+     "label": "slope display"
+    }
+   ],
+   "relations": [
+    {
+     "type": "on",
+     "from": "curve",
+     "to": "axes"
+    },
+    {
+     "type": "on",
+     "from": "point",
+     "to": "curve"
+    },
+    {
+     "type": "on",
+     "from": "tangent",
+     "to": "curve"
+    },
+    {
+     "type": "connected",
+     "from": "text",
+     "to": "point"
+    }
+   ],
+   "motion": "tangent slides along curve from x = 0 to x = 3"
+  },
+  "geometric": {
+   "A": {
+    "x": 6,
+    "y": 3,
+    "w": 36,
+    "h": 21,
+    "xmin": -1,
+    "xmax": 4,
+    "ymin": -2,
+    "ymax": 6
+   },
+   "C": {
+    "from_x": -1,
+    "to_x": 4,
+    "expr": "x^2-2*x",
+    "axes": "A"
+   },
+   "P": {
+    "x": 0,
+    "r": 0.4,
+    "curve": "C"
+   },
+   "T": {
+    "at": 0,
+    "len": 8,
+    "curve": "C"
+   },
+   "L1": {
+    "x": 36,
+    "y": 5,
+    "size": 1.2,
+    "text": "f(x) = x² − 2x",
+    "align": "left"
+   },
+   "L2": {
+    "size": 1,
+    "dx": 2,
+    "dy": -2,
+    "text": "slope = {T.slope}",
+    "anchor": "P"
+   }
+  },
+  "visual": {
+   "theme": "paper",
+   "styles": {
+    "A": {
+     "color": "#333333",
+     "width": 2.0
+    },
+    "C": {
+     "color": "#2266cc",
+     "width": 3.0
+    },
+    "P": {
+     "color": "#cc2222",
+     "width": 2.0,
+     "fill": 1
+    },
+    "T": {
+     "color": "#22aa44",
+     "width": 2.0
+    },
+    "L1": {
+     "color": "#2266cc"
+    },
+    "L2": {
+     "color": "#22aa44"
+    }
+   }
+  },
+  "timeline": [
+   {
+    "action": "appear",
+    "target": "A",
+    "start": 0,
+    "dur": 1.0
+   },
+   {
+    "action": "draw",
+    "target": "C",
+    "start": 1.0,
+    "dur": 1.5
+   },
+   {
+    "action": "appear",
+    "target": "P",
+    "start": 2.5,
+    "dur": 0.5
+   },
+   {
+    "action": "appear",
+    "target": "T",
+    "start": 2.5,
+    "dur": 0.5
+   },
+   {
+    "action": "appear",
+    "target": "L1",
+    "start": 3.0,
+    "dur": 0.5
+   },
+   {
+    "action": "appear",
+    "target": "L2",
+    "start": 3.0,
+    "dur": 0.5
+   },
+   {
+    "action": "tween",
+    "target": "P",
+    "start": 3.5,
+    "dur": 5.0,
+    "param": "x",
+    "to": 3.0,
+    "from": 0.0
+   },
+   {
+    "action": "tween",
+    "target": "T",
+    "start": 3.5,
+    "dur": 5.0,
+    "param": "at",
+    "to": 3.0,
+    "from": 0.0
+   }
+  ]
+ },
+ "first": {
+  "loc": 1.0,
+  "lay": 1.0,
+  "sem": 0.8333333333333334,
+  "ok": {
+   "loc": 23,
+   "lay": 1,
+   "sem": 20
+  },
+  "tot": {
+   "loc": 23,
+   "lay": 1,
+   "sem": 24
+  },
+  "issues": [
+   {
+    "metric": "sem",
+    "layer": "semantic",
+    "id": "curve",
+    "msg": "relation \"curve on axes\" does not hold"
+   },
+   {
+    "metric": "sem",
+    "layer": "semantic",
+    "id": "point",
+    "msg": "relation \"point on curve\" does not hold"
+   },
+   {
+    "metric": "sem",
+    "layer": "semantic",
+    "id": "tangent",
+    "msg": "relation \"tangent on curve\" does not hold"
+   },
+   {
+    "metric": "sem",
+    "layer": "semantic",
+    "id": "text",
+    "msg": "relation \"text connected point\" does not hold"
+   }
+  ]
+ },
+ "final": {
+  "loc": 1.0,
+  "lay": 1.0,
+  "sem": 0.8333333333333334,
+  "ok": {
+   "loc": 23,
+   "lay": 1,
+   "sem": 20
+  },
+  "tot": {
+   "loc": 23,
+   "lay": 1,
+   "sem": 24
+  },
+  "issues": [
+   {
+    "metric": "sem",
+    "layer": "semantic",
+    "id": "curve",
+    "msg": "relation \"curve on axes\" does not hold"
+   },
+   {
+    "metric": "sem",
+    "layer": "semantic",
+    "id": "point",
+    "msg": "relation \"point on curve\" does not hold"
+   },
+   {
+    "metric": "sem",
+    "layer": "semantic",
+    "id": "tangent",
+    "msg": "relation \"tangent on curve\" does not hold"
+   },
+   {
+    "metric": "sem",
+    "layer": "semantic",
+    "id": "text",
+    "msg": "relation \"text connected point\" does not hold"
+   }
+  ]
+ },
+ "record": {
+  "turns": [
+   {
+    "role": "single",
+    "tier": "standard",
+    "seconds": 64.156,
+    "reply": "{\n  \"title\": \"Tangent Line Sliding on f(x) = x² − 2x\",\n  \"semantic\": {\n    \"objects\": [\n      {\"id\": \"A\", \"type\": \"axes\", \"label\": \"coordinate axes\"},\n      {\"id\": \"C\", \"type\": \"curve\", \"label\": \"f(x) = x² − 2x\"},\n      {\"id\": \"P\", \"type\": \"point\", \"label\": \"point on curve\"},\n      {\"id\": \"T\", \"type\": \"tangent\", \"label\": \"tangent line\"},\n      {\"id\": \"L1\", \"type\": \"text\", \"label\": \"function label\"},\n      {\"id\": \"L2\", \"type\": \"text\", \"label\": \"slope display\"}\n    ],\n    \"relations\": [\n      {\"type\": \"on\", \"from\": \"curve\", \"to\": \"axes\"},\n      {\"type\": \"on\", \"from\": \"point\", \"to\": \"curve\"},\n      {\"type\": \"on\", \"from\": \"tangent\", \"to\": \"curve\"},\n      {\"type\": \"connected\", \"from\": \"text\", \"to\": \"point\"}\n    ],\n    \"motion\": \"tangent slides along curve from x = 0 to x = 3\"\n  },\n  \"geometric\": {\n    \"A\": {\"type\": \"axes\", \"x\": 6, \"y\": 3, \"w\": 36, \"h\": 21, \"xmin\": -1, \"xmax\": 4, \"ymin\": -2, \"ymax\": 6},\n    \"C\": {\"type\": \"curve\", \"axes\": \"A\", \"expr\": \"x^2-2*x\", \"from_x\": -1, \"to_x\": 4},\n    \"P\": {\"type\": \"point\", \"curve\": \"C\", \"x\": 0, \"r\": 0.4},\n    \"T\": {\"type\": \"tangent\", \"curve\": \"C\", \"at\": 0, \"len\": 8},\n    \"L1\": {\"type\": \"text\", \"x\": 36, \"y\": 5, \"text\": \"f(x) = x² − 2x\", \"size\": 1.2, \"align\": \"left\"},\n    \"L2\": {\"type\": \"text\", \"anchor\": \"P\", \"dx\": 2, \"dy\": -2, \"text\": \"slope = {T.slope}\", \"size\": 1}\n  },\n  \"visual\": {\n    \"theme\": \"paper\",\n    \"styles\": {\n      \"A\": {\"color\": \"#333333\", \"width\": 2},\n      \"C\": {\"color\": \"#2266cc\", \"width\": 3},\n      \"P\": {\"color\": \"#cc2222\", \"width\": 2, \"fill\": 1},\n      \"T\": {\"color\": \"#22aa44\", \"width\": 2},\n      \"L1\": {\"color\": \"#2266cc\"},\n      \"L2\": {\"color\": \"#22aa44\"}\n    }\n  },\n  \"timeline\": [\n    {\"action\": \"appear\", \"target\": \"A\", \"start\": 0, \"dur\": 1},\n    {\"action\": \"draw\", \"target\": \"C\", \"start\": 1, \"dur\": 1.5},\n    {\"action\": \"appear\", \"target\": \"P\", \"start\": 2.5, \"dur\": 0.5},\n    {\"action\": \"appear\", \"target\": \"T\", \"start\": 2.5, \"dur\": 0.5},\n    {\"action\": \"appear\", \"target\": \"L1\", \"start\": 3, \"dur\": 0.5},\n    {\"action\": \"appear\", \"target\": \"L2\", \"start\": 3, \"dur\": 0.5},\n    {\"action\": \"tween\", \"target\": \"P\", \"param\": \"x\", \"from\": 0, \"to\": 3, \"start\": 3.5, \"dur\": 5},\n    {\"action\": \"tween\", \"target\": \"T\", \"param\": \"at\", \"from\": 0, \"to\": 3, \"start\": 3.5, \"dur\": 5}\n  ]\n}",
+    "prompt_tokens": 1006,
+    "completion_tokens": 3863
+   }
+  ],
+  "retries": 0,
+  "rounds": 0,
+  "tuning": [],
+  "mode": "single",
+  "policy": "uniform",
+  "seconds": 64.16,
+  "calls": 1,
+  "prompt_tokens": 1006,
+  "completion_tokens": 3863
+ },
+ "task": {
+  "id": "f1",
+  "domain": "functions",
+  "instruction": "Plot f(x) = x^2 - 2x on axes and slide a tangent line along the curve, showing its slope live.",
+  "expect": {
+   "types": {
+    "axes": 1,
+    "curve": 1,
+    "tangent": 1
+   },
+   "function": "x^2-2*x",
+   "live": "slope",
+   "motion": true
+  }
+ }
+}

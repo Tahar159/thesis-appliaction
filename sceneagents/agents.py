@@ -58,6 +58,13 @@ def allocate(policy, instruction, n=None, image=False):
     return dict(vision="standard", parser="standard" if load > 4 else "light", geometry=heavy, style="light", animation=heavy)
 
 
+def no_new_problems(new, old):
+    """A change is kept only if every problem it leaves was already there. Comparing counts alone would let a repair
+    swap one problem for a different one."""
+    key = lambda q: {(i["metric"], i["id"], i["msg"]) for i in q["issues"]}
+    return key(new) <= key(old)
+
+
 class Pipeline:
     def __init__(self, clients, mode="loop", policy="adaptive", max_rounds=2, log=lambda role, msg: None, on_step=None, on_scene=None):
         """on_step(role, info) and on_scene(sir) report progress, for example to the browser app. Both are optional."""
@@ -128,7 +135,7 @@ class Pipeline:
         best, q, cand = sir, first, sir
         for r in range(self.max_rounds + 1):
             tuned, fixes = tune(cand); tq = evaluate(tuned)          # parameter fine-tuning, no model call
-            if len(tq["issues"]) <= len(q["issues"]):
+            if no_new_problems(tq, q):
                 best, q = tuned, tq; self.rec["tuning"] += fixes
             self.on_scene(best)
             if not q["issues"] or r == self.max_rounds: break

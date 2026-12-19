@@ -1,0 +1,298 @@
+{
+ "sir": {
+  "title": "Tangent Slope Visualization",
+  "semantic": {
+   "objects": [
+    {
+     "id": "a",
+     "type": "axes",
+     "label": "Coordinate axes for plotting"
+    },
+    {
+     "id": "c",
+     "type": "curve",
+     "label": "Parabola f(x) = x^2 - 2x"
+    },
+    {
+     "id": "p",
+     "type": "point",
+     "label": "Interactive point sliding along the curve"
+    },
+    {
+     "id": "t",
+     "type": "tangent",
+     "label": "Tangent line to the curve at point p"
+    },
+    {
+     "id": "title",
+     "type": "text",
+     "label": "Scene title"
+    },
+    {
+     "id": "slope_display",
+     "type": "text",
+     "label": "Live display of {tan.slope}"
+    }
+   ],
+   "relations": [
+    {
+     "type": "on",
+     "from": "c",
+     "to": "a"
+    },
+    {
+     "type": "on",
+     "from": "p",
+     "to": "c"
+    },
+    {
+     "type": "connected",
+     "from": "t",
+     "to": "p"
+    }
+   ],
+   "motion": "Point p slides horizontally along curve c from x=-1 to x=5. As p moves, tangent t continuously repositions and rotates to maintain contact at p, while slope_display updates live with {tan.slope}."
+  },
+  "geometric": {
+   "a": {
+    "x": 3,
+    "y": 3,
+    "w": 42,
+    "h": 20,
+    "xmin": -1.5,
+    "xmax": 6,
+    "ymin": -3,
+    "ymax": 18
+   },
+   "c": {
+    "expr": "x^2-2*x",
+    "axes": "a"
+   },
+   "p": {
+    "x": 2,
+    "r": 0.5,
+    "curve": "c"
+   },
+   "t": {
+    "len": 6,
+    "curve": "c"
+   },
+   "title": {
+    "x": 24,
+    "y": 1.5,
+    "size": 1.8,
+    "text": "Tangent Slope Visualization"
+   },
+   "slope_display": {
+    "x": 24,
+    "y": 25,
+    "size": 1.4,
+    "text": "Slope = {tan.slope}"
+   }
+  },
+  "visual": {
+   "theme": "paper",
+   "styles": {
+    "a": {
+     "color": "#222222",
+     "width": 2.0,
+     "fill": 0
+    },
+    "c": {
+     "color": "#E53935",
+     "width": 3.0,
+     "fill": 0
+    },
+    "p": {
+     "color": "#1E88E5",
+     "width": 6.0,
+     "fill": 1
+    },
+    "t": {
+     "color": "#43A047",
+     "width": 2.0,
+     "fill": 0
+    },
+    "title": {
+     "color": "#222222",
+     "width": 1.0,
+     "fill": 0
+    },
+    "slope_display": {
+     "color": "#43A047",
+     "width": 1.0,
+     "fill": 0
+    }
+   }
+  },
+  "timeline": [
+   {
+    "action": "appear",
+    "target": "title",
+    "start": 0,
+    "dur": 1.0
+   },
+   {
+    "action": "appear",
+    "target": "a",
+    "start": 0.5,
+    "dur": 1.0
+   },
+   {
+    "action": "draw",
+    "target": "c",
+    "start": 1.5,
+    "dur": 2.0
+   },
+   {
+    "action": "appear",
+    "target": "p",
+    "start": 3.5,
+    "dur": 0.5
+   },
+   {
+    "action": "appear",
+    "target": "t",
+    "start": 4.0,
+    "dur": 0.5
+   },
+   {
+    "action": "appear",
+    "target": "slope_display",
+    "start": 4.0,
+    "dur": 0.5
+   },
+   {
+    "action": "drive",
+    "target": "p",
+    "start": 4.5,
+    "dur": 10.0,
+    "set": {
+     "x": "2+3*sin(2*3.14159*t/10)"
+    }
+   }
+  ]
+ },
+ "first": {
+  "loc": 1.0,
+  "lay": 1.0,
+  "sem": 0.9545454545454546,
+  "ok": {
+   "loc": 23,
+   "lay": 1,
+   "sem": 21
+  },
+  "tot": {
+   "loc": 23,
+   "lay": 1,
+   "sem": 22
+  },
+  "issues": [
+   {
+    "metric": "sem",
+    "layer": "geometric",
+    "id": "t",
+    "msg": "relation \"t connected p\" does not hold"
+   }
+  ]
+ },
+ "final": {
+  "loc": 1.0,
+  "lay": 1.0,
+  "sem": 0.9545454545454546,
+  "ok": {
+   "loc": 23,
+   "lay": 1,
+   "sem": 21
+  },
+  "tot": {
+   "loc": 23,
+   "lay": 1,
+   "sem": 22
+  },
+  "issues": [
+   {
+    "metric": "sem",
+    "layer": "geometric",
+    "id": "t",
+    "msg": "relation \"t connected p\" does not hold"
+   }
+  ]
+ },
+ "record": {
+  "turns": [
+   {
+    "role": "parser",
+    "tier": "light",
+    "seconds": 36.474,
+    "reply": "{\n  \"title\": \"Tangent Slope Visualization\",\n  \"objects\": [\n    {\"id\": \"a\", \"type\": \"axes\", \"label\": \"Coordinate axes for plotting\"},\n    {\"id\": \"c\", \"type\": \"curve\", \"label\": \"Parabola f(x) = x^2 - 2x\"},\n    {\"id\": \"p\", \"type\": \"point\", \"label\": \"Interactive point sliding along the curve\"},\n    {\"id\": \"t\", \"type\": \"tangent\", \"label\": \"Tangent line to the curve at point p\"},\n    {\"id\": \"title\", \"type\": \"text\", \"label\": \"Scene title\"},\n    {\"id\": \"slope_display\", \"type\": \"text\", \"label\": \"Live display of {tan.slope}\"}\n  ],\n  \"relations\": [\n    {\"type\": \"on\", \"from\": \"c\", \"to\": \"a\"},\n    {\"type\": \"on\", \"from\": \"p\", \"to\": \"c\"},\n    {\"type\": \"connected\", \"from\": \"t\", \"to\": \"p\"}\n  ],\n  \"motion\": \"Point p slides horizontally along curve c from x=-1 to x=5. As p moves, tangent t continuously repositions and rotates to maintain contact at p, while slope_display updates live with {tan.slope}.\"\n}",
+    "prompt_tokens": 671,
+    "completion_tokens": 3889
+   },
+   {
+    "role": "style",
+    "tier": "light",
+    "seconds": 21.803,
+    "reply": "{\n  \"theme\": \"paper\",\n  \"styles\": {\n    \"a\": {\n      \"color\": \"#222222\",\n      \"width\": 2,\n      \"fill\": 0,\n      \"dash\": false\n    },\n    \"c\": {\n      \"color\": \"#E53935\",\n      \"width\": 3,\n      \"fill\": 0,\n      \"dash\": false\n    },\n    \"p\": {\n      \"color\": \"#1E88E5\",\n      \"width\": 6,\n      \"fill\": 1,\n      \"dash\": false\n    },\n    \"t\": {\n      \"color\": \"#43A047\",\n      \"width\": 2,\n      \"fill\": 0,\n      \"dash\": false\n    },\n    \"title\": {\n      \"color\": \"#222222\",\n      \"width\": 1,\n      \"fill\": 0,\n      \"dash\": false\n    },\n    \"slope_display\": {\n      \"color\": \"#43A047\",\n      \"width\": 1,\n      \"fill\": 0,\n      \"dash\": false\n    }\n  }\n}",
+    "prompt_tokens": 481,
+    "completion_tokens": 1988
+   },
+   {
+    "role": "geometry",
+    "tier": "standard",
+    "seconds": 515.481,
+    "reply": "{\n  \"geometric\": {\n    \"a\": {\n      \"x\": 3,\n      \"y\": 3,\n      \"w\": 42,\n      \"h\": 20,\n      \"xmin\": -1.5,\n      \"xmax\": 6,\n      \"ymin\": -3,\n      \"ymax\": 18\n    },\n    \"c\": {\n      \"axes\": \"a\",\n      \"expr\": \"x^2-2*x\"\n    },\n    \"p\": {\n      \"curve\": \"c\",\n      \"x\": 2,\n      \"r\": 0.5\n    },\n    \"t\": {\n      \"curve\": \"c\",\n      \"at\": 2,\n      \"len\": 6\n    },\n    \"title\": {\n      \"x\": 24,\n      \"y\": 1.5,\n      \"text\": \"Tangent Slope Visualization\",\n      \"size\": 1.8\n    },\n    \"slope_display\": {\n      \"x\": 24,\n      \"y\": 25,\n      \"text\": \"Slope = {tan.slope}\",\n      \"size\": 1.4\n    }\n  }\n}",
+    "prompt_tokens": 942,
+    "completion_tokens": 12496
+   },
+   {
+    "role": "animation",
+    "tier": "standard",
+    "seconds": 160.847,
+    "reply": "{\n  \"timeline\": [\n    {\"action\":\"appear\",\"target\":\"title\",\"start\":0,\"dur\":1},\n    {\"action\":\"appear\",\"target\":\"a\",\"start\":0.5,\"dur\":1},\n    {\"action\":\"draw\",\"target\":\"c\",\"start\":1.5,\"dur\":2},\n    {\"action\":\"appear\",\"target\":\"p\",\"start\":3.5,\"dur\":0.5},\n    {\"action\":\"appear\",\"target\":\"t\",\"start\":4,\"dur\":0.5},\n    {\"action\":\"appear\",\"target\":\"slope_display\",\"start\":4,\"dur\":0.5},\n    {\"action\":\"drive\",\"target\":\"p\",\"set\":{\"x\":\"2+3*sin(2*3.14159*t/10)\"},\"start\":4.5,\"dur\":10}\n  ]\n}",
+    "prompt_tokens": 896,
+    "completion_tokens": 8980
+   },
+   {
+    "role": "geometry",
+    "tier": "standard",
+    "seconds": 18.976,
+    "reply": "{\"geometric\":{\"t\":{\"curve\":\"c\",\"at\":\"{p.x}\",\"len\":6}}}",
+    "prompt_tokens": 1189,
+    "completion_tokens": 1067
+   },
+   {
+    "role": "geometry",
+    "tier": "standard",
+    "seconds": 22.788,
+    "reply": "{\n  \"geometric\": {\n    \"t\": {\n      \"curve\": \"c\",\n      \"at\": \"{p.x}\",\n      \"len\": 6\n    }\n  }\n}",
+    "prompt_tokens": 1183,
+    "completion_tokens": 1334
+   }
+  ],
+  "retries": 0,
+  "rounds": 2,
+  "tuning": [],
+  "mode": "loop",
+  "policy": "adaptive",
+  "seconds": 754.57,
+  "calls": 6,
+  "prompt_tokens": 5362,
+  "completion_tokens": 29754
+ },
+ "task": {
+  "id": "f1",
+  "domain": "functions",
+  "instruction": "Plot f(x) = x^2 - 2x on axes and slide a tangent line along the curve, showing its slope live.",
+  "expect": {
+   "types": {
+    "axes": 1,
+    "curve": 1,
+    "tangent": 1
+   },
+   "function": "x^2-2*x",
+   "live": "slope",
+   "motion": true
+  }
+ }
+}

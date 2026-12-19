@@ -1,0 +1,253 @@
+{
+ "sir": {
+  "title": "Water Molecule",
+  "semantic": {
+   "objects": [
+    {
+     "id": "title",
+     "type": "text",
+     "label": "Scene title identifying the molecule"
+    },
+    {
+     "id": "o",
+     "type": "circle",
+     "label": "Oxygen atom, central atom of water"
+    },
+    {
+     "id": "h1",
+     "type": "circle",
+     "label": "First hydrogen atom bonded to oxygen"
+    },
+    {
+     "id": "h2",
+     "type": "circle",
+     "label": "Second hydrogen atom bonded to oxygen"
+    },
+    {
+     "id": "b1",
+     "type": "link",
+     "label": "Single covalent bond between oxygen and first hydrogen"
+    },
+    {
+     "id": "b2",
+     "type": "link",
+     "label": "Single covalent bond between oxygen and second hydrogen"
+    }
+   ],
+   "relations": [
+    {
+     "type": "above",
+     "from": "title",
+     "to": "o"
+    }
+   ],
+   "motion": "none"
+  },
+  "geometric": {
+   "title": {
+    "x": 24,
+    "y": 4,
+    "size": 1.8,
+    "text": "Water Molecule",
+    "align": "center"
+   },
+   "o": {
+    "cx": 24,
+    "cy": 14,
+    "r": 3.5,
+    "element": "O"
+   },
+   "h1": {
+    "cx": 16,
+    "cy": 21.25,
+    "r": 2.5,
+    "element": "H"
+   },
+   "h2": {
+    "cx": 32,
+    "cy": 21.25,
+    "r": 2.5,
+    "element": "H"
+   },
+   "b1": {
+    "order": 1,
+    "from": "o",
+    "to": "h1",
+    "style": "line"
+   },
+   "b2": {
+    "order": 1,
+    "from": "o",
+    "to": "h2",
+    "style": "line"
+   }
+  },
+  "visual": {
+   "theme": "blueprint",
+   "styles": {
+    "title": {
+     "color": "#00ffff",
+     "width": 2.0,
+     "fill": 0
+    },
+    "o": {
+     "color": "#ff4444",
+     "width": 4.0,
+     "fill": 1
+    },
+    "h1": {
+     "color": "#ffffff",
+     "width": 4.0,
+     "fill": 1
+    },
+    "h2": {
+     "color": "#ffffff",
+     "width": 4.0,
+     "fill": 1
+    },
+    "b1": {
+     "color": "#ffff00",
+     "width": 6.0,
+     "fill": 0
+    },
+    "b2": {
+     "color": "#ffff00",
+     "width": 6.0,
+     "fill": 0
+    }
+   }
+  },
+  "timeline": [
+   {
+    "action": "appear",
+    "target": "title",
+    "start": 0,
+    "dur": 1.5
+   },
+   {
+    "action": "appear",
+    "target": "o",
+    "start": 2.0,
+    "dur": 1.5
+   },
+   {
+    "action": "appear",
+    "target": "b1",
+    "start": 4.0,
+    "dur": 1.0
+   },
+   {
+    "action": "appear",
+    "target": "b2",
+    "start": 5.0,
+    "dur": 1.0
+   },
+   {
+    "action": "appear",
+    "target": "h1",
+    "start": 6.0,
+    "dur": 1.0
+   },
+   {
+    "action": "appear",
+    "target": "h2",
+    "start": 7.0,
+    "dur": 1.0
+   }
+  ]
+ },
+ "first": {
+  "loc": 1.0,
+  "lay": 1.0,
+  "sem": 1.0,
+  "ok": {
+   "loc": 16,
+   "lay": 6,
+   "sem": 19
+  },
+  "tot": {
+   "loc": 16,
+   "lay": 6,
+   "sem": 19
+  },
+  "issues": []
+ },
+ "final": {
+  "loc": 1.0,
+  "lay": 1.0,
+  "sem": 1.0,
+  "ok": {
+   "loc": 16,
+   "lay": 6,
+   "sem": 19
+  },
+  "tot": {
+   "loc": 16,
+   "lay": 6,
+   "sem": 19
+  },
+  "issues": []
+ },
+ "record": {
+  "turns": [
+   {
+    "role": "parser",
+    "tier": "standard",
+    "seconds": 46.102,
+    "reply": "{\n  \"title\": \"Water Molecule\",\n  \"objects\": [\n    {\"id\": \"title\", \"type\": \"text\", \"x\": 20, \"y\": 3, \"text\": \"Water Molecule\", \"size\": 1.8, \"label\": \"Scene title identifying the molecule\"},\n    {\"id\": \"o\", \"type\": \"circle\", \"cx\": 20, \"cy\": 16, \"r\": 2.5, \"element\": \"O\", \"label\": \"Oxygen atom, central atom of water\"},\n    {\"id\": \"h1\", \"type\": \"circle\", \"cx\": 13, \"cy\": 23, \"r\": 1.8, \"element\": \"H\", \"label\": \"First hydrogen atom bonded to oxygen\"},\n    {\"id\": \"h2\", \"type\": \"circle\", \"cx\": 27, \"cy\": 23, \"r\": 1.8, \"element\": \"H\", \"label\": \"Second hydrogen atom bonded to oxygen\"},\n    {\"id\": \"b1\", \"type\": \"link\", \"from\": \"o\", \"to\": \"h1\", \"order\": 1, \"label\": \"Single covalent bond between oxygen and first hydrogen\"},\n    {\"id\": \"b2\", \"type\": \"link\", \"from\": \"o\", \"to\": \"h2\", \"order\": 1, \"label\": \"Single covalent bond between oxygen and second hydrogen\"}\n  ],\n  \"relations\": [\n    {\"type\": \"above\", \"from\": \"title\", \"to\": \"o\"}\n  ],\n  \"motion\": \"none\"\n}",
+    "prompt_tokens": 654,
+    "completion_tokens": 2820
+   },
+   {
+    "role": "style",
+    "tier": "standard",
+    "seconds": 28.756,
+    "reply": "{\n  \"theme\": \"blueprint\",\n  \"styles\": {\n    \"title\": {\n      \"color\": \"#00ffff\",\n      \"width\": 2,\n      \"fill\": 0,\n      \"dash\": false\n    },\n    \"o\": {\n      \"color\": \"#ff4444\",\n      \"width\": 4,\n      \"fill\": 1,\n      \"dash\": false\n    },\n    \"h1\": {\n      \"color\": \"#ffffff\",\n      \"width\": 4,\n      \"fill\": 1,\n      \"dash\": false\n    },\n    \"h2\": {\n      \"color\": \"#ffffff\",\n      \"width\": 4,\n      \"fill\": 1,\n      \"dash\": false\n    },\n    \"b1\": {\n      \"color\": \"#ffff00\",\n      \"width\": 6,\n      \"fill\": 0,\n      \"dash\": false\n    },\n    \"b2\": {\n      \"color\": \"#ffff00\",\n      \"width\": 6,\n      \"fill\": 0,\n      \"dash\": false\n    }\n  }\n}",
+    "prompt_tokens": 386,
+    "completion_tokens": 1655
+   },
+   {
+    "role": "geometry",
+    "tier": "standard",
+    "seconds": 39.65,
+    "reply": "{\n  \"geometric\": {\n    \"title\": {\n      \"x\": 24,\n      \"y\": 4,\n      \"text\": \"Water Molecule\",\n      \"size\": 1.8,\n      \"align\": \"center\"\n    },\n    \"o\": {\n      \"cx\": 24,\n      \"cy\": 14,\n      \"r\": 3.5,\n      \"element\": \"O\"\n    },\n    \"h1\": {\n      \"cx\": 16,\n      \"cy\": 21.25,\n      \"r\": 2.5,\n      \"element\": \"H\"\n    },\n    \"h2\": {\n      \"cx\": 32,\n      \"cy\": 21.25,\n      \"r\": 2.5,\n      \"element\": \"H\"\n    },\n    \"b1\": {\n      \"from\": \"o\",\n      \"to\": \"h1\",\n      \"style\": \"line\",\n      \"order\": 1\n    },\n    \"b2\": {\n      \"from\": \"o\",\n      \"to\": \"h2\",\n      \"style\": \"line\",\n      \"order\": 1\n    }\n  }\n}",
+    "prompt_tokens": 847,
+    "completion_tokens": 3010
+   },
+   {
+    "role": "animation",
+    "tier": "standard",
+    "seconds": 17.847,
+    "reply": "{\n  \"timeline\": [\n    {\"action\": \"appear\", \"target\": \"title\", \"start\": 0, \"dur\": 1.5},\n    {\"action\": \"appear\", \"target\": \"o\", \"start\": 2, \"dur\": 1.5},\n    {\"action\": \"appear\", \"target\": \"b1\", \"start\": 4, \"dur\": 1},\n    {\"action\": \"appear\", \"target\": \"b2\", \"start\": 5, \"dur\": 1},\n    {\"action\": \"appear\", \"target\": \"h1\", \"start\": 6, \"dur\": 1},\n    {\"action\": \"appear\", \"target\": \"h2\", \"start\": 7, \"dur\": 1}\n  ]\n}",
+    "prompt_tokens": 802,
+    "completion_tokens": 1044
+   }
+  ],
+  "retries": 0,
+  "rounds": 0,
+  "tuning": [],
+  "mode": "loop",
+  "policy": "uniform",
+  "seconds": 103.6,
+  "calls": 4,
+  "prompt_tokens": 2689,
+  "completion_tokens": 8529
+ },
+ "task": {
+  "id": "c1",
+  "domain": "chemistry",
+  "instruction": "Build a water molecule with its name as a title.",
+  "expect": {
+   "types": {
+    "text": 1
+   },
+   "atoms": {
+    "O": 1,
+    "H": 2
+   },
+   "bonds": {
+    "1": 2
+   }
+  }
+ }
+}
