@@ -11,7 +11,7 @@ from pathlib import Path
 from .engine import evaluate, normalize
 
 WEB = Path(__file__).parent / "web"
-FILES = {"/": "index.html", **{f"/{n}": n for n in ("index.html", "engine.js", "examples.js", "app.js", "lab.html", "lab.css", "lab.js", "jets.js", "network.html", "network.js", "runs.js")}}
+FILES = {"/": "index.html", **{f"/{p.name}": p.name for p in WEB.iterdir() if p.suffix in (".html", ".js", ".css")}}
 TYPES = {".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".css": "text/css; charset=utf-8"}
 MAX_BODY = 12 * 1024 * 1024
 RUNS: dict[str, tuple] = {}
