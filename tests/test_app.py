@@ -66,7 +66,7 @@ def test_server_pages_and_status(app):
 def test_every_page_and_the_files_it_loads_are_served(app):
     import re
     call, *_ = app
-    for page in ("/index.html", "/lesson.html", "/practice.html", "/solve.html", "/lab.html", "/network.html", "/builder.html"):
+    for page in ("/index.html", "/lesson.html", "/practice.html", "/solve.html", "/lab.html", "/neural.html", "/network.html", "/builder.html"):
         code, html = call(page); assert code == 200
         for ref in re.findall(r'(?:src|href)="([\w.]+\.(?:js|css|html))"', html.decode()): assert call("/" + ref)[0] == 200, ref
 
