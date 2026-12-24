@@ -54,7 +54,7 @@ def app(tmp_path, monkeypatch):
 
 def test_server_pages_and_status(app):
     call, tmp, mp = app
-    code, page = call("/"); assert code == 200 and b"engine.js" in page and b"agents.js" not in page
+    assert call("/")[0] == 200; code, page = call("/builder.html"); assert code == 200 and b"engine.js" in page and b"agents.js" not in page
     assert call("/engine.js")[0] == 200 and call("/../config.json")[0] == 404 and call("/server.py")[0] == 404
     assert not json.loads(call("/api/status")[1])["model"]
     (tmp / "config.json").write_text((ROOT / "config.example.json").read_text(encoding="utf-8"), encoding="utf-8")
@@ -66,7 +66,7 @@ def test_server_pages_and_status(app):
 def test_every_page_and_the_files_it_loads_are_served(app):
     import re
     call, *_ = app
-    for page in ("/index.html", "/lab.html", "/network.html"):
+    for page in ("/index.html", "/lesson.html", "/practice.html", "/lab.html", "/network.html", "/builder.html"):
         code, html = call(page); assert code == 200
         for ref in re.findall(r'(?:src|href)="([\w.]+\.(?:js|css|html))"', html.decode()): assert call("/" + ref)[0] == 200, ref
 
