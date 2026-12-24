@@ -26,7 +26,7 @@ It turns a written instruction, and optionally a reference image, into an animat
 
 If `config.json` exists, the start file asks for your API key. It uses the key only for that session and never saves it.
 
-The online version (GitHub Pages, published from `main`) plays, edits and saves scenes in any browser with nothing to install. To build new scenes with the AI agents, run the app on your computer.
+The online version (GitHub Pages, published from `main`) has the whole course, and plays, edits and saves scenes, in any browser with nothing to install. To build new scenes with the AI agents, run the app on your computer.
 
 ## Install by hand
 
@@ -48,16 +48,20 @@ On macOS or Linux, Cairo itself must be installed for pictures and video (`brew 
 python -m sceneagents app
 ```
 
-The app opens in your browser at http://127.0.0.1:8765. It runs only on your own computer. Without a model you can already open the four examples, play them, drag elements, edit layers, and save pictures, video and scene data. To build new scenes, connect a model first.
+The app opens in your browser at http://127.0.0.1:8765. It runs only on your own computer. Without a model you can use the whole course. In the scene builder you can open the four examples, play them, drag elements, edit layers, and save pictures, video and scene data. To build new scenes, connect a model first.
 
-## The three pages
+## The pages
 
 | Page | What it does | Needs a model |
 |---|---|---|
-| Scene builder | Build, play and edit scenes | Only for Build and Change |
-| Maths lab | Six interactive topics: calculus, linear maps, optimisation, Fourier series, dynamical systems, cross-attention. Live formulas and 18 self-checking challenges. A calculus picture can be opened in the scene builder as a SIR | No |
+| Learn | A course of 13 lessons, from the derivative to attention, drawn as a map that shows what builds on what. Every lesson has a live picture, tasks that check themselves, questions with a reason for every answer, and a proof you open line by line | No |
+| Practice | 39 kinds of exercises with new numbers every time and worked solutions, a mixed test of 10 questions, and a list of mistakes to try again | No |
+| Maths lab | Nine interactive topics: calculus, gradients, linear maps, Fourier series, dynamical systems, probability, optimisation, neural networks, cross-attention. Live formulas and 27 self-checking challenges. A calculus picture can be opened in the scene builder as a SIR | No |
 | Agent network | Replays the 12 recorded trial runs: which agent worked when, its reply, tokens, the shared SIR and the feedback loop, next to the four-method comparison | No |
+| Scene builder | Build, play and edit scenes | Only for Build and Change |
 
+Progress is kept in the browser of the person who learns. Nothing is sent anywhere.
+The idea of a small network that can be watched while it learns comes from [TensorFlow Playground](https://playground.tensorflow.org). The code here is separate and adds the equations of each neuron and a numerical check of backpropagation.
 After a new experiment, run `python -m sceneagents.web_runs [folder]` to put its runs on the Agent network page.
 The cross-attention topic is a teaching model with hand-set features. It is not the trained fusion module of the proposal.
 
@@ -112,7 +116,7 @@ The first three use the same standard model, so differences come from the method
 | `sceneagents/agents.py` | AutoGen agents, adaptive allocation, feedback loop, edit agent |
 | `sceneagents/prompts.py` | All prompts |
 | `sceneagents/server.py` | Local server for the browser app |
-| `sceneagents/web/` | Browser app: drawing, animation, editing, experiment log |
+| `sceneagents/web/` | Browser app. `builder.html`: scenes. `lessons.js`, `practice.js`: course texts and exercises. `lab.js`, `labs2.js`: interactive topics. `tex.js`: formulas. `network.js`: agent runs |
 | `sceneagents/benchmark.py`, `benchmark/tasks.json` | 30 tasks and their answer keys |
 | `sceneagents/experiment.py` | Experiment runner and statistics |
 | `sceneagents/faults.py`, `results/faults.csv` | Fault-injection study and its measured results |
@@ -123,9 +127,10 @@ The first three use the same standard model, so differences come from the method
 - All automated tests pass with scripted model replies. The app was also tested in a browser against a stand-in model server. It has also run with real Qwen models: 2 pilot runs and a 12-run trial, stored in `results/`. **The full 360-run experiment has not been done yet.**
 - Images are read by a multimodal model and passed on as text. There is no trained ViT cross-attention fusion module (proposal, slide 19).
 - AutoGen has been in maintenance mode since October 2025. Only `agents.py` depends on it.
+- The course has not been tested with students, so nothing is claimed about how well people learn from it.
 - The quality scores measure whether a scene agrees with itself. Task correctness against the answer keys is the stronger measure.
 - Text width is estimated, so scores are the same on every computer.
 
 ## Use of AI
 
-The prototype code, tests and benchmark tasks were written with the help of Claude (Anthropic). Declare this in the thesis, following the national guideline of May 2026 and the university's rules.
+The prototype code, lessons, exercises, tests and benchmark tasks were written with the help of Claude (Anthropic). Declare this in the thesis, following the national guideline of May 2026 and the university's rules.
