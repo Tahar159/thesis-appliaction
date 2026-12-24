@@ -54,12 +54,13 @@ The app opens in your browser at http://127.0.0.1:8765. It runs only on your own
 
 | Page | What it does | Needs a model |
 |---|---|---|
-| Learn | A course of 13 lessons, from the derivative to attention, drawn as a map that shows what builds on what. Every lesson has a live picture, tasks that check themselves, questions with a reason for every answer, and a proof you open line by line | No |
-| Practice | 39 kinds of exercises with new numbers every time and worked solutions, a mixed test of 10 questions, and a list of mistakes to try again | No |
-| Maths lab | Nine interactive topics: calculus, gradients, linear maps, Fourier series, dynamical systems, probability, optimisation, neural networks, cross-attention. Live formulas and 27 self-checking challenges. A calculus picture can be opened in the scene builder as a SIR | No |
+| Learn | A course of 14 lessons, from the derivative to attention, drawn as a map that shows what builds on what. Every lesson has a live picture, tasks that check themselves, questions with a reason for every answer, and a proof you open line by line. A lesson can also be played like a video, with an optional voice from the browser | No |
+| Practice | 43 kinds of exercises with new numbers every time and worked solutions, a mixed test of 10 questions, and a list of mistakes to try again | No |
+| Maths lab | Ten interactive topics: calculus, gradients, solid geometry, linear maps, Fourier series, dynamical systems, probability, optimisation, neural networks, cross-attention. Live formulas and 30 self-checking challenges. A calculus picture can be opened in the scene builder as a SIR | No |
 | Agent network | Replays the 12 recorded trial runs: which agent worked when, its reply, tokens, the shared SIR and the feedback loop, next to the four-method comparison | No |
 | Scene builder | Build, play and edit scenes | Only for Build and Change |
 
+All pages are in English and Chinese. The button at the top right of the menu changes the language, and so does `?lang=zh` or `?lang=en` in the address.
 Progress is kept in the browser of the person who learns. Nothing is sent anywhere.
 The idea of a small network that can be watched while it learns comes from [TensorFlow Playground](https://playground.tensorflow.org). The code here is separate and adds the equations of each neuron and a numerical check of backpropagation.
 After a new experiment, run `python -m sceneagents.web_runs [folder]` to put its runs on the Agent network page.
@@ -116,7 +117,7 @@ The first three use the same standard model, so differences come from the method
 | `sceneagents/agents.py` | AutoGen agents, adaptive allocation, feedback loop, edit agent |
 | `sceneagents/prompts.py` | All prompts |
 | `sceneagents/server.py` | Local server for the browser app |
-| `sceneagents/web/` | Browser app. `builder.html`: scenes. `lessons.js`, `practice.js`: course texts and exercises. `lab.js`, `labs2.js`: interactive topics. `tex.js`: formulas. `network.js`: agent runs |
+| `sceneagents/web/` | Browser app. `builder.html`: scenes. `lessons.js`, `practice.js`: course texts and exercises. `lab.js`, `labs2.js`, `labs3.js`: interactive topics. `film.js`: lessons as a video. `i18n.js`, `zh.js`, `zh-lessons.js`: Chinese. `tex.js`: formulas. `network.js`: agent runs |
 | `sceneagents/benchmark.py`, `benchmark/tasks.json` | 30 tasks and their answer keys |
 | `sceneagents/experiment.py` | Experiment runner and statistics |
 | `sceneagents/faults.py`, `results/faults.csv` | Fault-injection study and its measured results |
@@ -128,6 +129,7 @@ The first three use the same standard model, so differences come from the method
 - Images are read by a multimodal model and passed on as text. There is no trained ViT cross-attention fusion module (proposal, slide 19).
 - AutoGen has been in maintenance mode since October 2025. Only `agents.py` depends on it.
 - The course has not been tested with students, so nothing is claimed about how well people learn from it.
+- The Chinese text was written with AI help and has not been checked by a mathematics teacher.
 - The quality scores measure whether a scene agrees with itself. Task correctness against the answer keys is the stronger measure.
 - Text width is estimated, so scores are the same on every computer.
 
