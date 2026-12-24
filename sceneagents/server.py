@@ -36,6 +36,12 @@ def model_status(config: str) -> dict:
     return dict(model=True, vision=bool({**common, **cfg["standard"]}.get("vision")), note=f"Models: light {names['light']}, standard {names['standard']}, strong {names['strong']}.")
 
 
+def chat_options(path) -> dict:
+    """Qwen models on DashScope may think for minutes. A limit keeps an answer on the page "Solve a problem" to about two minutes."""
+    cfg = json.loads(Path(path).read_text(encoding="utf-8")); url = {**cfg.get("common", {}), **cfg.get("standard", {})}.get("base_url") or ""
+    return {"extra_body": {"thinking_budget": 4000}} if "dashscope" in url else {}
+
+
 def to_image(data_url: str | None):
     if not data_url: return None
     from PIL import Image as PILImage
@@ -138,7 +144,7 @@ class Handler(BaseHTTPRequestHandler):
                 elif m.get("role") == "assistant": msgs.append(AssistantMessage(content=text, source="teacher"))
                 else: msgs.append(UserMessage(content=[text, img] if img and i == len(raw) - 1 else text, source="student"))
             loop = asyncio.new_event_loop()
-            try: res = loop.run_until_complete(load_clients(self.config)["standard"].create(msgs))
+            try: res = loop.run_until_complete(load_clients(self.config)["standard"].create(msgs, extra_create_args=chat_options(self.config)))
             finally: _close(loop)
             self._send(200, {"text": res.content if isinstance(res.content, str) else "", "tokens": res.usage.prompt_tokens + res.usage.completion_tokens})
         except Exception as e:
