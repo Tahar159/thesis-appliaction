@@ -106,9 +106,10 @@ class Handler(BaseHTTPRequestHandler):
             run = RUNS.get(str(body.get("id")))
             if run: run[0].call_soon_threadsafe(run[1].cancel)
             return self._send(200, {"stopped": bool(run)})
-        if path not in ("/api/build", "/api/edit"): return self._send(404, {"error": "not found"})
+        if path not in ("/api/build", "/api/edit", "/api/chat"): return self._send(404, {"error": "not found"})
         if not model_status(self.config)["model"]: return self._send(409, {"error": model_status(self.config)["note"]})
         if path == "/api/edit": return self._edit(body)
+        if path == "/api/chat": return self._chat(body)
         self._build(body)
 
     def _edit(self, body):
@@ -120,6 +121,26 @@ class Handler(BaseHTTPRequestHandler):
             try: sir = loop.run_until_complete(edit(load_clients(self.config), normalize(body.get("sir")), text))
             finally: _close(loop)
             self._send(200, {"sir": sir})
+        except Exception as e:
+            self._send(500, {"error": f"{type(e).__name__}: {e}"[:500]})
+
+    def _chat(self, body):
+        """One answer of the standard model for the page "Solve a problem". The key never leaves this computer."""
+        from autogen_core.models import AssistantMessage, SystemMessage, UserMessage
+        from .agents import load_clients
+        try:
+            raw = body.get("messages")
+            if not isinstance(raw, list) or not raw or len(raw) > 40 or not all(isinstance(m, dict) and isinstance(m.get("content"), str) for m in raw): raise ValueError("expected a list of messages")
+            img = to_image(body.get("image")); msgs = []
+            for i, m in enumerate(raw):
+                text = m["content"]
+                if m.get("role") == "system": msgs.append(SystemMessage(content=text))
+                elif m.get("role") == "assistant": msgs.append(AssistantMessage(content=text, source="teacher"))
+                else: msgs.append(UserMessage(content=[text, img] if img and i == len(raw) - 1 else text, source="student"))
+            loop = asyncio.new_event_loop()
+            try: res = loop.run_until_complete(load_clients(self.config)["standard"].create(msgs))
+            finally: _close(loop)
+            self._send(200, {"text": res.content if isinstance(res.content, str) else "", "tokens": res.usage.prompt_tokens + res.usage.completion_tokens})
         except Exception as e:
             self._send(500, {"error": f"{type(e).__name__}: {e}"[:500]})
 
