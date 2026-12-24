@@ -56,12 +56,21 @@ The app opens in your browser at http://127.0.0.1:8765. It runs only on your own
 |---|---|---|
 | Learn | A course of 14 lessons, from the derivative to attention, drawn as a map that shows what builds on what. Every lesson has a live picture, tasks that check themselves, questions with a reason for every answer, and a proof you open line by line. A lesson can also be played like a video, with an optional voice from the browser | No |
 | Practice | 43 kinds of exercises with new numbers every time and worked solutions, a mixed test of 10 questions, and a list of mistakes to try again | No |
+| Solve a problem | A problem as text or photo becomes a picture you can move and a solution step by step. Also: self-test, marking of handwriting, questions, video, presentation, similar problems, problem book, list of mistakes, test paper, knowledge map, data editor | Not for the 12 examples; yes for your own problems |
 | Maths lab | Ten interactive topics: calculus, gradients, solid geometry, linear maps, Fourier series, dynamical systems, probability, optimisation, neural networks, cross-attention. Live formulas and 30 self-checking challenges. A calculus picture can be opened in the scene builder as a SIR | No |
 | Agent network | Replays the 12 recorded trial runs: which agent worked when, its reply, tokens, the shared SIR and the feedback loop, next to the four-method comparison | No |
 | Scene builder | Build, play and edit scenes | Only for Build and Change |
 
 All pages are in English and Chinese. The button at the top right of the menu changes the language, and so does `?lang=zh` or `?lang=en` in the address.
-Progress is kept in the browser of the person who learns. Nothing is sent anywhere.
+Progress is kept in the browser of the person who learns. Nothing is sent anywhere, except what you send to an AI service yourself on the page Solve a problem.
+
+### Solve a problem: AI and checks
+
+- On the public page every visitor uses their own API key. The key is stored only in that browser and is sent only to the service the visitor chooses: ModelScope, Alibaba Cloud (Qwen), DeepSeek or another OpenAI-compatible address that allows calls from web pages. On your own computer the page can use the model of `config.json` instead.
+- The model describes the drawing as data. The page computes the drawing, measures it, and compares it with the given facts and the answer. Differences go back to the model, at most twice. This is the feedback loop of the thesis applied to a problem.
+- **Answer checked** means that the calculated answer agrees with the measured drawing. It does not prove every sentence of the explanation. If the model misreads the problem, drawing and answer can agree and still be wrong.
+- The feature list follows a colleague's site, [MathMate](https://yomoodxycmlmath-ai.com/). Code, design and examples here are separate.
+
 The idea of a small network that can be watched while it learns comes from [TensorFlow Playground](https://playground.tensorflow.org). The code here is separate and adds the equations of each neuron and a numerical check of backpropagation.
 After a new experiment, run `python -m sceneagents.web_runs [folder]` to put its runs on the Agent network page.
 The cross-attention topic is a teaching model with hand-set features. It is not the trained fusion module of the proposal.
@@ -117,7 +126,7 @@ The first three use the same standard model, so differences come from the method
 | `sceneagents/agents.py` | AutoGen agents, adaptive allocation, feedback loop, edit agent |
 | `sceneagents/prompts.py` | All prompts |
 | `sceneagents/server.py` | Local server for the browser app |
-| `sceneagents/web/` | Browser app. `builder.html`: scenes. `lessons.js`, `practice.js`: course texts and exercises. `lab.js`, `labs2.js`, `labs3.js`: interactive topics. `film.js`: lessons as a video. `i18n.js`, `zh.js`, `zh-lessons.js`: Chinese. `tex.js`: formulas. `network.js`: agent runs |
+| `sceneagents/web/` | Browser app. `builder.html`: scenes. `lessons.js`, `practice.js`: course texts and exercises. `lab.js`, `labs2.js`, `labs3.js`: interactive topics. `film.js`: lessons as a video. `solve.js`, `solve-ai.js`, `solve-geo.js`, `solve-text.js`, `solve-examples.js`: the page Solve a problem. `i18n.js`, `zh.js`, `zh-lessons.js`: Chinese. `tex.js`: formulas. `network.js`: agent runs |
 | `sceneagents/benchmark.py`, `benchmark/tasks.json` | 30 tasks and their answer keys |
 | `sceneagents/experiment.py` | Experiment runner and statistics |
 | `sceneagents/faults.py`, `results/faults.csv` | Fault-injection study and its measured results |
