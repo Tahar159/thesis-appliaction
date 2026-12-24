@@ -40,8 +40,8 @@ function convert(src,block) {
 }
 const T=(s,block=false)=>convert(s,block);
 /* a space inside \text{...} is written as ~ because the tokeniser drops spaces */
-const fix=s=>s.replace(/\\text\{([^}]*)\}/g,(m,x)=>`\\text{${x.replace(/ /g,'~')}}`);
+const fix=s=>s.replace(/\\text\{([^}]*)\}/g,(m,x)=>`\\text{${I18N.tr(x).replace(/ /g,'~')}}`);
 const F=(s,b)=>T(fix(s),b);
-F.html=s=>s.replace(/\$\$([^$]+)\$\$/g,(m,x)=>F(x,true)).replace(/\$([^$]+)\$/g,(m,x)=>F(x));
+F.html=s=>I18N.tr(s).replace(/\$\$([^$]+)\$\$/g,(m,x)=>F(x,true)).replace(/\$([^$]+)\$/g,(m,x)=>F(x));
 return F;
 })();
