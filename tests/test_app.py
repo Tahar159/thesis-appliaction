@@ -66,7 +66,7 @@ def test_server_pages_and_status(app):
 def test_every_page_and_the_files_it_loads_are_served(app):
     import re
     call, *_ = app
-    for page in ("/index.html", "/lesson.html", "/practice.html", "/lab.html", "/network.html", "/builder.html"):
+    for page in ("/index.html", "/lesson.html", "/practice.html", "/solve.html", "/lab.html", "/network.html", "/builder.html"):
         code, html = call(page); assert code == 200
         for ref in re.findall(r'(?:src|href)="([\w.]+\.(?:js|css|html))"', html.decode()): assert call("/" + ref)[0] == 200, ref
 
@@ -86,6 +86,21 @@ def test_server_refuses_other_sites(app):
     assert call("/", host="evil.example")[0] == 403
     assert call("/api/build", {"instruction": "x"}, ctype="text/plain")[0] == 400        # plain cross-site form posts cannot start a run
     assert call("/api/build", {"instruction": "x"})[0] == 409                           # no model configured
+
+
+def test_chat_route_answers_without_showing_the_key(app):
+    """The page "Solve a problem" may use the model of this computer; bad input and errors come back as messages."""
+    import sceneagents.agents as A
+    call, tmp, mp = app
+    msg = {"messages": [{"role": "system", "content": "teacher"}, {"role": "user", "content": "1+1?"}, {"role": "assistant", "content": "3"}, {"role": "user", "content": "sure?"}]}
+    assert call("/api/chat", msg)[0] == 409
+    (tmp / "config.json").write_text((ROOT / "config.example.json").read_text(encoding="utf-8"), encoding="utf-8"); mp.setenv("SCENE_API_KEY", "secret-value")
+    client = ReplayChatCompletionClient(["It is 2."]); mp.setattr(A, "load_clients", lambda config: {"standard": client})
+    code, out = call("/api/chat", msg)
+    assert code == 200 and json.loads(out)["text"] == "It is 2." and b"secret-value" not in out
+    for bad in ({}, {"messages": []}, {"messages": "hi"}, {"messages": [{"role": "user", "content": 5}]}, {"messages": [{"role": "user", "content": "x"}] * 41}):
+        code, out = call("/api/chat", bad); assert code == 500 and "messages" in json.loads(out)["error"]
+    assert call("/api/chat", msg, ctype="text/plain")[0] == 400
 
 
 def test_a_repair_may_not_swap_one_problem_for_another():
