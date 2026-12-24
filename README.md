@@ -37,7 +37,7 @@ python -m venv .venv
 .venv\Scripts\activate            (Windows)
 source .venv/bin/activate         (macOS, Linux)
 pip install -r requirements.txt
-python -m pytest -q               (should say: 35 passed)
+python -m pytest -q               (should say: 38 passed)
 ```
 
 On macOS or Linux, Cairo itself must be installed for pictures and video (`brew install cairo` or `sudo apt install libcairo2`). Labels use the font Noto Sans CJK SC if it is installed.
@@ -49,6 +49,17 @@ python -m sceneagents app
 ```
 
 The app opens in your browser at http://127.0.0.1:8765. It runs only on your own computer. Without a model you can already open the four examples, play them, drag elements, edit layers, and save pictures, video and scene data. To build new scenes, connect a model first.
+
+## The three pages
+
+| Page | What it does | Needs a model |
+|---|---|---|
+| Scene builder | Build, play and edit scenes | Only for Build and Change |
+| Maths lab | Six interactive topics: calculus, linear maps, optimisation, Fourier series, dynamical systems, cross-attention. Live formulas and 18 self-checking challenges. A calculus picture can be opened in the scene builder as a SIR | No |
+| Agent network | Replays the 12 recorded trial runs: which agent worked when, its reply, tokens, the shared SIR and the feedback loop, next to the four-method comparison | No |
+
+After a new experiment, run `python -m sceneagents.web_runs [folder]` to put its runs on the Agent network page.
+The cross-attention topic is a teaching model with hand-set features. It is not the trained fusion module of the proposal.
 
 ## Connect a model
 
@@ -109,7 +120,7 @@ The first three use the same standard model, so differences come from the method
 
 ## Status and limits
 
-- All automated tests pass with scripted model replies. The app was also tested in a browser against a stand-in model server. **It has not yet run with a real language model.**
+- All automated tests pass with scripted model replies. The app was also tested in a browser against a stand-in model server. It has also run with real Qwen models: 2 pilot runs and a 12-run trial, stored in `results/`. **The full 360-run experiment has not been done yet.**
 - Images are read by a multimodal model and passed on as text. There is no trained ViT cross-attention fusion module (proposal, slide 19).
 - AutoGen has been in maintenance mode since October 2025. Only `agents.py` depends on it.
 - The quality scores measure whether a scene agrees with itself. Task correctness against the answer keys is the stronger measure.
