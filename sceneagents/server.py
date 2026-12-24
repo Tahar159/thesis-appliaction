@@ -11,8 +11,8 @@ from pathlib import Path
 from .engine import evaluate, normalize
 
 WEB = Path(__file__).parent / "web"
-FILES = {"/": "index.html", "/index.html": "index.html", "/engine.js": "engine.js", "/examples.js": "examples.js", "/app.js": "app.js"}
-TYPES = {".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8"}
+FILES = {"/": "index.html", **{f"/{n}": n for n in ("index.html", "engine.js", "examples.js", "app.js", "lab.html", "lab.css", "lab.js", "jets.js", "network.html", "network.js", "runs.js")}}
+TYPES = {".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".css": "text/css; charset=utf-8"}
 MAX_BODY = 12 * 1024 * 1024
 RUNS: dict[str, tuple] = {}
 
@@ -53,9 +53,27 @@ class Handler(BaseHTTPRequestHandler):
         if args and str(args[1])[:1] in "45": super().log_message(fmt, *args)
 
     def _host_ok(self):
-        """Refuse requests whose Host is not this computer (protects against DNS rebinding)."""
-        host = (self.headers.get("Host") or "").rsplit(":", 1)[0].strip("[]")
-        return host in ("127.0.0.1", "localhost", "::1")
+        """Refuse requests whose Host is not this computer (protects against DNS rebinding).
+        Sharing mode (SCENE_SHARE_PASSWORD set) also accepts a Cloudflare quick-tunnel address, behind a password."""
+        host = (self.headers.get("Host") or "").rsplit(":", 1)[0].strip("[]").lower()
+        if host in ("127.0.0.1", "localhost", "::1"): return True
+        return bool(os.environ.get("SCENE_SHARE_PASSWORD")) and host.endswith(".trycloudflare.com")
+
+    def _auth_ok(self):
+        """In sharing mode every request needs the password (HTTP Basic, any user name)."""
+        pw = os.environ.get("SCENE_SHARE_PASSWORD")
+        if not pw: return True
+        import hmac
+        got = self.headers.get("Authorization") or ""
+        if got.startswith("Basic "):
+            try: given = base64.b64decode(got[6:]).decode("utf-8", "replace").split(":", 1)[-1]
+            except ValueError: return False
+            return hmac.compare_digest(given.encode(), pw.encode())
+        return False
+
+    def _ask_auth(self):
+        self.send_response(401); self.send_header("WWW-Authenticate", 'Basic realm="Scene agents", charset="UTF-8"')
+        self.send_header("Content-Length", "0"); self.end_headers()
 
     def _send(self, code, body, ctype="application/json; charset=utf-8"):
         data = body if isinstance(body, bytes) else json.dumps(body, ensure_ascii=False).encode("utf-8")
@@ -64,6 +82,7 @@ class Handler(BaseHTTPRequestHandler):
 
     def do_GET(self):
         if not self._host_ok(): return self._send(403, {"error": "forbidden host"})
+        if not self._auth_ok(): return self._ask_auth()
         path = self.path.split("?", 1)[0]
         if path == "/api/status": return self._send(200, model_status(self.config))
         name = FILES.get(path)
@@ -79,6 +98,7 @@ class Handler(BaseHTTPRequestHandler):
 
     def do_POST(self):
         if not self._host_ok(): return self._send(403, {"error": "forbidden host"})
+        if not self._auth_ok(): return self._ask_auth()
         try: body = self._body()
         except ValueError as e: return self._send(400, {"error": str(e)})
         path = self.path.split("?", 1)[0]
