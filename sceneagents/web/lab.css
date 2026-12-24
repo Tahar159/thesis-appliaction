@@ -1,0 +1,47 @@
+/* Shared look of the Maths lab and the Agent network pages. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1a22);--plane:light-dark(#f3f7f9,#08141a);--ink:light-dark(#13232b,#e6f0f4);--mut:light-dark(#51646e,#9db3bd);--line:light-dark(#d3dfe5,#28434f);--top:light-dark(#0b3a50,#062433);--soft:light-dark(#e9f3f7,#12303d);--act:light-dark(#006a94,#5cc0e6);--on:light-dark(#fff,#06202c);--ok:light-dark(#20713c,#82d79b);--hot:light-dark(#b3372a,#ff9483)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--plane);color:var(--ink);font:16px/1.5 "IBM Plex Sans","Segoe UI","Noto Sans SC",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul{margin:0}h2{font-size:18px;font-weight:600}h3{font-size:15px;font-weight:600}.m{color:var(--mut);font-size:14px}
+[hidden]{display:none!important}:focus-visible{outline:3px solid var(--act);outline-offset:2px}
+button,select,input{font:inherit;color:inherit}
+button,select,input[type=text]{background:var(--bg);border:1px solid var(--line);border-radius:6px;min-height:42px;padding:7px 12px}
+button{cursor:pointer;font-weight:500}button:hover{border-color:var(--act)}button:disabled{opacity:.45;cursor:default}
+.go{background:var(--act);color:var(--on);border-color:var(--act)}
+input[type=range]{width:100%;accent-color:var(--act);min-height:30px;display:block}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.site{background:var(--top);color:#fff;padding:12px max(2vw,16px);display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center}
+.site b{font-size:19px;font-weight:600}.site nav{display:flex;flex-wrap:wrap;gap:4px}
+.site a{color:#fff;text-decoration:none;padding:7px 12px;border-radius:6px}.site a:hover{background:#ffffff1f}.site a[aria-current]{background:#ffffff2e;font-weight:600}
+.page{max-width:1560px;margin:auto;padding:18px max(2vw,16px) 40px}
+.tabs{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-bottom:16px}
+.tabs button{display:grid;gap:1px;text-align:left;padding:9px 12px;line-height:1.3}.tabs small{color:var(--mut);font-size:13px;font-weight:400}
+.tabs button[aria-selected=true]{background:var(--act);color:var(--on);border-color:var(--act)}.tabs button[aria-selected=true] small{color:inherit;opacity:.85}
+.lab{display:grid;grid-template-columns:250px minmax(0,1fr) 320px;gap:16px;align-items:start}
+.panel{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:16px}.panel+.panel{margin-top:16px}
+.ctl{display:block;margin-top:13px;font-size:14px;color:var(--mut)}.ctl:first-child{margin-top:0}.ctl select,.ctl input[type=text]{width:100%;color:var(--ink);margin-top:3px}
+.ctl span{display:flex;justify-content:space-between}.ctl output{color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}
+.ctl.chk{display:flex;gap:9px;align-items:center;color:var(--ink);cursor:pointer}.ctl.chk input{width:18px;height:18px;accent-color:var(--act);margin:0}
+.err{color:var(--hot);font-size:14px;min-height:0}
+#stage,#out{display:block;width:100%;border-radius:8px;background:#0d1b22;touch-action:none}
+.bar{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin-top:10px}.bar .m{flex:1 1 220px}
+.key{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:10px;font-size:14px;background:#0d1b22;color:#e8f1f4;border-radius:8px;padding:8px 14px}.key i{display:inline-block;width:18px;height:4px;border-radius:2px;margin-right:6px;vertical-align:middle}
+.eq{font:18px/1.6 "Cambria Math",Cambria,"STIX Two Text",Georgia,serif;margin-top:10px;overflow-wrap:anywhere}.eq i{padding-right:.09em}.eq b{color:var(--act);font-weight:600}
+.eq .mx{display:inline-grid;grid-template-columns:auto auto;gap:0 12px;border:solid var(--ink);border-width:0 1.5px;border-radius:7px;padding:2px 9px;vertical-align:middle;text-align:right;line-height:1.4}
+.vals{display:grid;grid-template-columns:1fr auto;gap:4px 12px;margin-top:10px;font-size:14px;border-top:1px solid var(--line);padding-top:10px}.vals b{font-variant-numeric:tabular-nums;text-align:right}
+.panel p{margin-top:8px;font-size:15px}
+.goals{list-style:none;padding:0}.goals li{display:grid;grid-template-columns:24px 1fr;gap:8px;margin-top:11px;font-size:15px}
+.goals i{width:22px;height:22px;border:2px solid var(--line);border-radius:50%;display:grid;place-items:center;font:700 13px/1 system-ui}.goals .won i{background:var(--ok);border-color:var(--ok);color:var(--bg)}
+.goals summary{color:var(--act);font-size:14px;cursor:pointer}
+/* agent network */
+.net{display:grid;grid-template-columns:minmax(0,1fr) 420px;gap:16px;align-items:start}
+#graph{display:block;width:100%;height:auto;border-radius:8px;background:#0d1b22}
+#graph .node{cursor:pointer}#graph .node:focus-visible{outline:none}#graph .node:focus-visible .box{stroke:#fff;stroke-width:3}
+#graph text{font-family:"IBM Plex Sans","Segoe UI","Noto Sans SC",system-ui,sans-serif}
+.picks{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:14px;align-items:end}.picks label{font-size:14px;color:var(--mut);flex:1 1 200px}.picks select{display:block;width:100%;color:var(--ink);margin-top:3px}
+pre{font:13px/1.5 "IBM Plex Mono",Consolas,monospace;background:var(--soft);padding:10px;margin:10px 0 0;overflow:auto;max-height:330px;border-radius:6px}
+.cmp{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:14px}.cmp h3{margin-bottom:8px}
+.hb{display:grid;grid-template-columns:118px 1fr 62px;gap:8px;align-items:center;font-size:14px;margin-top:7px}.hb div{height:14px}.hb div i{display:block;height:100%;background:var(--act);border-radius:0 4px 4px 0;min-width:2px}.hb b{text-align:right;font-variant-numeric:tabular-nums}.hb.now span{font-weight:700}
+.issues{padding-left:18px;font-size:14px;margin-top:8px}
+@media(max-width:1180px){.lab{grid-template-columns:230px minmax(0,1fr)}.lab>.side{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:16px}.side .panel+.panel{margin-top:0}.tabs{grid-template-columns:repeat(3,1fr)}.net{grid-template-columns:1fr}}
+@media(max-width:760px){.lab{grid-template-columns:1fr}.lab>.mid{order:-1}.lab>.side{grid-template-columns:1fr}.tabs{grid-template-columns:repeat(2,1fr)}.cmp{grid-template-columns:1fr;gap:18px}}

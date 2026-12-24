@@ -105,7 +105,9 @@ $('vid').onclick=()=>{ if (recording) return; const D=Engine.duration(sir), type
 
 /* boot */
 const boot=d=>{ d=d||{}; sir=Engine.normalize(d.sir||EXAMPLES[0].sir); t=d.sir?d.t||0:5.2; $('ask').value=d.ask??EXAMPLES[0].prompt; $('say').value=d.say||''; if (d.mode) $('mode').value=d.mode; if (d.pol) $('pol').value=d.pol; if (d.sir) say('Your scene was restored.'); if (matchMedia('(prefers-reduced-motion:reduce)').matches) setPlay(false); agents(); drawLog(); refresh(); paint(); requestAnimationFrame(n=>{last=n;tick(n);}); document.fonts?.ready.then(()=>{refresh();}); };
-boot();
+/* a scene handed over by the Maths lab */
+let handed=null; try { handed=JSON.parse(sessionStorage.getItem('scene-open')); sessionStorage.removeItem('scene-open'); } catch {}
+boot(handed); if (handed?.sir) say('Scene from the Maths lab. Every part is editable, and the quality checks below apply to it.');
 $('edgo').disabled=true; $('png').hidden=$('js').hidden=$('vid').hidden=false;
 fetch('/api/status').then(r=>r.json()).then(st=>{ model=!!st.model; $('note').textContent=st.note; $('imgrow').hidden=!st.vision;
   if (model) setBusy(busy); else $('build').textContent='Model not connected'; }).catch(()=>{ const local=/^(127\.0\.0\.1|localhost|\[::1\])$/.test(location.hostname);

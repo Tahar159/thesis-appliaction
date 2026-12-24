@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maths lab - Scene agents</title><link rel="stylesheet" href="lab.css"></head><body>
+<header class="site"><b>Scene agents</b><nav aria-label="Pages"><a href="index.html">Scene builder</a><a href="lab.html" aria-current="page">Maths lab</a><a href="network.html">Agent network</a></nav></header>
+<main class="page">
+<h1 hidden>Maths lab</h1>
+<div class="tabs" id="tabs" role="tablist" aria-label="Topics"></div>
+<div class="lab">
+ <section class="panel" id="ctl" aria-label="Controls"></section>
+ <section class="mid" aria-label="Picture">
+  <canvas id="stage" tabindex="0"></canvas>
+  <div class="bar"><button id="play" class="go">Play</button><button id="reset">Reset</button><button id="send" hidden>Open in scene builder</button><span class="m" id="tip"></span></div>
+  <div class="key" id="key"></div>
+ </section>
+ <div class="side">
+  <section class="panel" aria-label="The mathematics"><h2>The mathematics</h2><div id="math"></div></section>
+  <section class="panel" aria-label="Challenges"><h2>Challenges</h2><ul class="goals" id="goals"></ul></section>
+ </div>
+</div>
+</main>
+<script src="engine.js"></script><script src="jets.js"></script><script src="lab.js"></script>
+</body></html>

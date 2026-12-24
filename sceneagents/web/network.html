@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agent network - Scene agents</title><link rel="stylesheet" href="lab.css"></head><body>
+<header class="site"><b>Scene agents</b><nav aria-label="Pages"><a href="index.html">Scene builder</a><a href="lab.html">Maths lab</a><a href="network.html" aria-current="page">Agent network</a></nav></header>
+<main class="page">
+<h1 hidden>Agent network</h1>
+<div class="picks"><label>Task<select id="task"></select></label><label>Method<select id="cond"></select></label><label>Replay speed<select id="speed"><option value="5">5 times faster</option><option value="20" selected>20 times faster</option><option value="60">60 times faster</option></select></label></div>
+<div class="net">
+ <section aria-label="Network">
+  <svg id="graph" viewBox="0 0 960 560" role="group" aria-label="Agents and the shared representation"></svg>
+  <div class="bar"><button id="play" class="go">Play</button><button id="next">Next agent</button><input id="time" type="range" min="0" step="any" aria-label="Replay time" style="flex:1 1 200px;width:auto"><span id="clock" style="font-variant-numeric:tabular-nums"></span></div>
+  <p class="m" id="src" style="margin-top:8px"></p>
+ </section>
+ <section aria-label="Result">
+  <canvas id="out" width="960" height="540" aria-label="The scene as it stands at this moment"></canvas>
+  <p class="m" id="when" style="margin-top:8px"></p>
+  <div class="panel" style="margin-top:12px"><h2 id="dn"></h2><div id="dd"></div></div>
+ </section>
+</div>
+<section class="panel" style="margin-top:16px"><h2>The four methods on this task</h2><div class="cmp" id="cmp"></div><p class="m" id="note" style="margin-top:14px"></p></section>
+</main>
+<script src="engine.js"></script><script src="runs.js"></script><script src="network.js"></script>
+</body></html>
