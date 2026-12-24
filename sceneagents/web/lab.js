@@ -1,4 +1,4 @@
-/* Maths lab: six interactive topics. Everything is computed in the browser; no language model is used here. */
+/* Maths lab: the first six interactive topics (labs2.js adds three more). Everything is computed in the browser; no language model is used here. */
 const Lab = (() => {
 const $=i=>document.getElementById(i), esc=s=>String(s).replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`);
 const cv=$('stage'), g=cv.getContext('2d');
@@ -15,7 +15,7 @@ function view(r,x0,x1,y0,y1) { return {r,x0,x1,y0,y1,X:x=>r.x+(x-x0)/(x1-x0)*r.w
 /* same scale on both axes, centred on (cx, cy), at least +-half shown */
 function square(r,half,cx=0,cy=0) { const s=Math.min(r.w,r.h)/(2*half); return view(r,cx-r.w/2/s,cx+r.w/2/s,cy-r.h/2/s,cy+r.h/2/s); }
 const nice=r=>{ const e=10**Math.floor(Math.log10(r/8)),m=r/8/e; return (m<1.5?1:m<3.5?2:m<7.5?5:10)*e; };
-function text(s,x,y,o={}) { g.font=`${o.b?600:500} ${o.z||13}px "IBM Plex Sans","Noto Sans SC",system-ui,sans-serif`; g.textAlign=o.a||'left'; g.textBaseline=o.v||'middle'; g.fillStyle=o.c||C.mut; g.fillText(s,x,y); }
+function text(s,x,y,o={}) { g.font=`${o.b?600:500} ${o.z||13}px "IBM Plex Sans","Segoe UI","Noto Sans SC",system-ui,sans-serif`; g.textAlign=o.a||'left'; g.textBaseline=o.v||'middle'; g.fillStyle=o.c||C.mut; g.fillText(s,x,y); }
 function axes(v,lab=true) {
   const {r}=v, sx=nice(v.x1-v.x0), sy=nice(v.y1-v.y0); g.lineWidth=1; g.strokeStyle=C.grid; g.beginPath();
   for (let x=Math.ceil(v.x0/sx)*sx;x<=v.x1;x+=sx) { g.moveTo(v.X(x),r.y); g.lineTo(v.X(x),r.y+r.h); }
@@ -235,20 +235,20 @@ const attention={name:'Cross-attention',sub:'linking words to images',
 };
 
 /* ---------- page ---------- */
-const LABS={calculus,linear,optim,fourier,ode,attention}, state={}; let cur='calculus', playing=false, dirty=true, last=0, seen='';
+const LABS={calculus,linear,optim,fourier,ode,attention}, state={}; let cur='calculus', playing=false, dirty=true, last=0, seen='', only=null, hook=null;
 const WON='scene-lab-goals'; let won={}; try { won=JSON.parse(localStorage.getItem(WON))||{}; } catch {}
 const L=()=>LABS[cur], S=()=>state[cur];
-function controls() { $('ctl').innerHTML=L().ctl(S()).map(c=>c.t==='pick'?`<label class="ctl">${c.l}<select data-k="${c.k}">${Object.entries(c.o).map(([v,l])=>`<option value="${esc(v)}" ${String(S()[c.k]??'')===v?'selected':''}>${esc(l)}</option>`).join('')}</select></label>`:c.t==='text'?`<label class="ctl">${c.l}<input type="text" data-k="${c.k}" spellcheck="false" value="${esc(S()[c.k])}"></label><p class="err" id="err" role="status">${esc(S().err||'')}</p>`:c.t==='chk'?`<label class="ctl chk"><input type="checkbox" data-k="${c.k}" ${S()[c.k]?'checked':''}>${c.l}</label>`:`<label class="ctl"><span>${c.l}<output data-o="${c.k}"></output></span><input type="range" data-k="${c.k}" min="${c.a}" max="${c.b}" step="${c.s}"></label>`).join(''); sync(); }
+function controls() { $('ctl').innerHTML=L().ctl(S()).filter(c=>!only||only.includes(c.k)).map(c=>c.t==='pick'?`<label class="ctl">${c.l}<select data-k="${c.k}">${Object.entries(c.o).map(([v,l])=>`<option value="${esc(v)}" ${String(S()[c.k]??'')===v?'selected':''}>${esc(l)}</option>`).join('')}</select></label>`:c.t==='text'?`<label class="ctl">${c.l}<input type="text" data-k="${c.k}" spellcheck="false" value="${esc(S()[c.k])}"></label><p class="err" id="err" role="status">${esc(S().err||'')}</p>`:c.t==='chk'?`<label class="ctl chk"><input type="checkbox" data-k="${c.k}" ${S()[c.k]?'checked':''}>${c.l}</label>`:`<label class="ctl"><span>${c.l}<output data-o="${c.k}"></output></span><input type="range" data-k="${c.k}" min="${c.a}" max="${c.b}" step="${c.s}"></label>`).join(''); sync(); }
 function sync() { for (const c of L().ctl(S())) if (!c.t) { const i=$('ctl').querySelector(`[data-k="${c.k}"]`),o=$('ctl').querySelector(`[data-o="${c.k}"]`); if (!i) continue; if (document.activeElement!==i||playing||+i.value!==S()[c.k]) i.value=S()[c.k]; o.textContent=c.f?c.f(S()[c.k]):n(S()[c.k],3); } }
-function goals() { $('goals').innerHTML=L().goals.map(([q,,hint],i)=>`<li class="${won[cur+i]?'won':''}"><i aria-hidden="true">${won[cur+i]?'✓':i+1}</i><div>${q}${won[cur+i]?' <b>Solved</b>':''}<details><summary>Hint</summary>${hint}</details></div></li>`).join(''); }
+function goals() { if (!$('goals')) return; $('goals').innerHTML=L().goals.map(([q,,hint],i)=>`<li class="${won[cur+i]?'won':''}"><i aria-hidden="true">${won[cur+i]?'✓':i+1}</i><div>${q}${won[cur+i]?' <b>Solved</b>':''}<details><summary>Hint</summary>${hint}</details></div></li>`).join(''); }
 function paint() { const d=Math.min(2,devicePixelRatio||1), W=cv.clientWidth, H=Math.round(clamp(W*.64,W<560?480:400,660)); if (cv.width!==Math.round(W*d)||cv.height!==Math.round(H*d)) { cv.style.height=H+'px'; cv.width=Math.round(W*d); cv.height=Math.round(H*d); } w=W; h=H; g.setTransform(d,0,0,d,0,0); g.fillStyle=C.bg; g.fillRect(0,0,w,h); g.lineCap='round'; L().draw(S());
   const m=L().math(S()); if (m!==seen) { seen=m; $('math').innerHTML=m; } const k=L().key(S()).map(([c,l])=>`<span><i style="background:${c}"></i>${l}</span>`).join(''); if ($('key').dataset.k!==k) { $('key').innerHTML=k; $('key').dataset.k=k; } $('tip').textContent=L().tip(S()); sync();
-  let ch=false; L().goals.forEach((q,i)=>{ if (!won[cur+i]&&S().touched&&q[1](S())) { won[cur+i]=1; ch=true; } }); if (ch) { try { localStorage.setItem(WON,JSON.stringify(won)); } catch {} goals(); } }
+  let ch=false; L().goals.forEach((q,i)=>{ if (!won[cur+i]&&S().touched&&q[1](S())) { won[cur+i]=1; ch=true; } }); if (ch) { try { localStorage.setItem(WON,JSON.stringify(won)); } catch {} goals(); } hook?.(S()); }
 function setPlay(p) { playing=p; $('play').textContent=p?'Pause':'Play'; }
 function tick(now) { const dt=Math.min(.08,(now-last)/1000); last=now; if (playing) { if (L().step(S(),dt)) setPlay(false); dirty=true; } if (dirty) { dirty=false; paint(); } requestAnimationFrame(tick); }
-function open(k) { cur=Object.hasOwn(LABS,k)?k:'calculus'; state[cur]??=L().init(); if (cur==='calculus') calculus.set(S(),''); setPlay(false); $('tabs').innerHTML=Object.entries(LABS).map(([i,l])=>`<button role="tab" data-k="${i}" aria-selected="${i===cur}">${l.name}<small>${l.sub}</small></button>`).join(''); $('send').hidden=!L().scene; cv.setAttribute('aria-label',`Interactive picture: ${L().name}`); controls(); goals(); dirty=true; if (location.hash.slice(1)!==cur) history.replaceState(null,'','#'+cur); }
-$('tabs').onclick=e=>{ const b=e.target.closest('button'); if (b) { open(b.dataset.k); $('tabs').querySelector('[aria-selected=true]').focus(); } };
-$('tabs').onkeydown=e=>{ const K=Object.keys(LABS), d={ArrowRight:1,ArrowLeft:-1}[e.key]; if (d) { open(K[(K.indexOf(cur)+d+K.length)%K.length]); $('tabs').querySelector('[aria-selected=true]').focus(); } };
+function open(k) { cur=Object.hasOwn(LABS,k)?k:'calculus'; state[cur]??=L().init(); if (cur==='calculus') calculus.set(S(),''); setPlay(false); if ($('tabs')) $('tabs').innerHTML=Object.entries(LABS).map(([i,l])=>`<button role="tab" data-k="${i}" aria-selected="${i===cur}">${l.name}<small>${l.sub}</small></button>`).join(''); $('send').hidden=!L().scene; cv.setAttribute('aria-label',`Interactive picture: ${L().name}`); controls(); goals(); dirty=true; if ($('tabs')&&location.hash.slice(1)!==cur) history.replaceState(null,'','#'+cur); }
+if ($('tabs')) $('tabs').onclick=e=>{ const b=e.target.closest('button'); if (b) { open(b.dataset.k); $('tabs').querySelector('[aria-selected=true]').focus(); } };
+if ($('tabs')) $('tabs').onkeydown=e=>{ const K=Object.keys(LABS), d={ArrowRight:1,ArrowLeft:-1}[e.key]; if (d) { open(K[(K.indexOf(cur)+d+K.length)%K.length]); $('tabs').querySelector('[aria-selected=true]').focus(); } };
 const change=e=>{ const k=e.target.dataset.k; if (!k) return; const s=S(), t=e.target; s[k]=t.type==='checkbox'?t.checked:t.type==='range'?+t.value:t.value; s.touched=true;
   if (cur==='calculus') { if (s.a>s.b-.1) { if (k==='a') s.a=+(s.b-.1).toFixed(2); else s.b=+(s.a+.1).toFixed(2); } } if (cur==='linear'&&'abcd'.includes(k)) s.k=1;
   const re=L().set(s,k); if (k==='expr') $('err').textContent=s.err; else if (re) { controls(); $('ctl').querySelector(`[data-k="${k}"]`)?.focus(); } if (cur==='linear'&&s.go) setPlay(true); dirty=true; };
@@ -259,9 +259,11 @@ cv.onpointermove=e=>{ if (held) { L().move(S(),...at(e)); dirty=true; } };
 cv.onpointerup=cv.onpointercancel=()=>{ held=false; S().grab=null; L().up?.(S()); };
 cv.onkeydown=e=>{ if (e.key===' ') { e.preventDefault(); $('play').click(); } };
 $('play').onclick=()=>{ S().touched=true; setPlay(!playing); };
-$('reset').onclick=()=>{ state[cur]=L().init(); open(cur); };
-$('send').onclick=()=>{ try { sessionStorage.setItem('scene-open',JSON.stringify({sir:L().scene(S()),ask:`Plot f(x) = ${S().ok||S().expr} on axes and explain its ${S().mode}.`})); location.href='index.html'; } catch (e) { $('tip').textContent='The scene could not be passed on: '+e.message; } };
-new ResizeObserver(()=>{ dirty=true; }).observe(cv.parentElement); addEventListener('hashchange',()=>open(location.hash.slice(1)));
-open(location.hash.slice(1)||'calculus'); requestAnimationFrame(t=>{ last=t; tick(t); });
-return {LABS,state,paint,Jets};
+$('reset').onclick=()=>{ if (again) go(...again); else { state[cur]=L().init(); open(cur); } };
+$('send').onclick=()=>{ try { sessionStorage.setItem('scene-open',JSON.stringify({sir:L().scene(S()),ask:`Plot f(x) = ${S().ok||S().expr} on axes and explain its ${S().mode}.`})); location.href='builder.html'; } catch (e) { $('tip').textContent='The scene could not be passed on: '+e.message; } };
+new ResizeObserver(()=>{ dirty=true; }).observe(cv.parentElement); /* a lesson shows one lab in a chosen state, with only the controls it needs */
+let again=null;
+function go(k,patch={},show=null) { again=[k,patch,show]; const l=LABS[k], s=l.init(); Object.assign(s,structuredClone(patch)); if (k==='ode') { l.start(s); Object.assign(s,patch); l.start(s,true); } else if (k==='optim') l.start(s,patch.p0); else if (k==='fourier') l.load(s); else if (k==='neural') l.build(s); only=show; state[k]=s; open(k); }
+addEventListener('DOMContentLoaded',()=>{ if ($('tabs')) { addEventListener('hashchange',()=>open(location.hash.slice(1))); open(location.hash.slice(1)||'calculus'); } requestAnimationFrame(t=>{ last=t; tick(t); }); });
+return {LABS,state,paint,go,play:p=>setPlay(p),watch:f=>hook=f,tools:{C,n,vals,eq,esc,clamp,view,square,text,axes,clip,curve,dot,seg,arrow,path,full,eig2,ramp,g,size:()=>[w,h]}};
 })();
