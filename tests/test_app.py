@@ -63,6 +63,24 @@ def test_server_pages_and_status(app):
     assert json.loads(st)["model"] and b"secret-value" not in st
 
 
+def test_every_page_and_the_files_it_loads_are_served(app):
+    import re
+    call, *_ = app
+    for page in ("/index.html", "/lab.html", "/network.html"):
+        code, html = call(page); assert code == 200
+        for ref in re.findall(r'(?:src|href)="([\w.]+\.(?:js|css|html))"', html.decode()): assert call("/" + ref)[0] == 200, ref
+
+
+def test_recorded_runs_replay_to_the_saved_scenes():
+    from sceneagents.web_runs import build
+    runs = build(ROOT / "results" / "trial"); assert len(runs) == 12
+    for r in runs:
+        assert r["turns"][-1]["scene"] == r["sir"] and abs(r["turns"][-1]["end"] - r["seconds"]) < 1
+        assert sum(t["prompt"] + t["out"] for t in r["turns"]) == r["prompt"] + r["out"]
+    js = (ROOT / "sceneagents" / "web" / "runs.js").read_text(encoding="utf-8")
+    assert json.loads(js[js.index("["):js.rindex(";")]) == json.loads(json.dumps(runs))          # the page shows the current records
+
+
 def test_server_refuses_other_sites(app):
     call, tmp, mp = app
     assert call("/", host="evil.example")[0] == 403
