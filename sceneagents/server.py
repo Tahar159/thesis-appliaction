@@ -197,7 +197,7 @@ def _close(loop):
 
 def serve(port=8765, config="config.json", open_browser=True):
     Handler.config = config
-    httpd = ThreadingHTTPServer(("127.0.0.1", port), Handler); httpd.daemon_threads = True
+    ThreadingHTTPServer.request_queue_size = 64; httpd = ThreadingHTTPServer(("127.0.0.1", port), Handler); httpd.daemon_threads = True
     url = f"http://127.0.0.1:{httpd.server_address[1]}/"
     print(f"Scene agents is running at {url}\n{model_status(config)['note']}\nPress Ctrl+C to stop.")
     if open_browser: threading.Timer(.5, lambda: webbrowser.open(url)).start()
