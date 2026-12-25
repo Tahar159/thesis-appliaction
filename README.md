@@ -68,6 +68,7 @@ Progress is kept in the browser of the person who learns. Nothing is sent anywhe
 
 - On the public page every visitor uses their own API key. The key is stored only in that browser and is sent only to the service the visitor chooses: ModelScope, Alibaba Cloud (Qwen), DeepSeek or another OpenAI-compatible address that allows calls from web pages. On your own computer the page can use the model of `config.json` instead.
 - The model describes the drawing as data. The page computes the drawing, measures it, and compares it with the given facts and the answer. Differences go back to the model, at most twice. This is the feedback loop of the thesis applied to a problem.
+- A simple calculation such as 6 + 5 is done again by the page itself.
 - An equation is checked by putting the answer into it, and the page looks for forgotten solutions. Calculations with plain numbers in the steps are done again.
 - The second check can be switched off. Another request reads every step, a judge removes false alarms, and the author corrects what is left, once. It costs 1 to 3 more requests for each problem. It is AI too and can miss a mistake.
 - The teacher video is made from the solution without AI. For your own problems the AI can write a richer script with one more request. Lengths and angles that do not agree with the picture are not written.
