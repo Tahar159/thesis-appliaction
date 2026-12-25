@@ -37,7 +37,7 @@ python -m venv .venv
 .venv\Scripts\activate            (Windows)
 source .venv/bin/activate         (macOS, Linux)
 pip install -r requirements.txt
-python -m pytest -q               (should say: 38 passed)
+python -m pytest -q               (should say: 39 passed)
 ```
 
 On macOS or Linux, Cairo itself must be installed for pictures and video (`brew install cairo` or `sudo apt install libcairo2`). Labels use the font Noto Sans CJK SC if it is installed.
@@ -56,7 +56,7 @@ The app opens in your browser at http://127.0.0.1:8765. It runs only on your own
 |---|---|---|
 | Learn | A course of 14 lessons, from the derivative to attention, drawn as a map that shows what builds on what. Every lesson has a live picture, tasks that check themselves, questions with a reason for every answer, and a proof you open line by line. A lesson can also be played like a video, with an optional voice from the browser | No |
 | Practice | 43 kinds of exercises with new numbers every time and worked solutions, a mixed test of 10 questions, and a list of mistakes to try again | No |
-| Solve a problem | A problem as text or photo becomes a picture you can move and a solution step by step. Also: self-test, marking of handwriting, questions, video with voice, saving the video as a file (without voice), presentation, similar problems, problem book, list of mistakes, test paper, knowledge map, data editor | Not for the 12 examples; yes for your own problems |
+| Solve a problem | A problem as text or photo becomes a picture you can move and a solution step by step. Also: a teacher video that draws in the picture and writes on a blackboard while it speaks, saving the video as a file (without voice), folding of flat shapes, a writing board for algebra, zoom, knowledge cards, self-test, marking of handwriting (up to 3 photos), questions, presentation, similar problems, problem book with chapters, list of mistakes, test paper, knowledge map, data editor | Not for the 14 examples; yes for your own problems |
 | Maths lab | Ten interactive topics: calculus, gradients, solid geometry, linear maps, Fourier series, dynamical systems, probability, optimisation, neural networks, cross-attention. Live formulas and 30 self-checking challenges. The neural network has its own page (`neural.html`), with a layout inspired by [TensorFlow Playground](https://playground.tensorflow.org), written from scratch. A calculus picture can be opened in the scene builder as a SIR | No |
 | Agent network | Replays the 12 recorded trial runs: which agent worked when, its reply, tokens, the shared SIR and the feedback loop, next to the four-method comparison | No |
 | Scene builder | Build, play and edit scenes | Only for Build and Change |
@@ -68,6 +68,10 @@ Progress is kept in the browser of the person who learns. Nothing is sent anywhe
 
 - On the public page every visitor uses their own API key. The key is stored only in that browser and is sent only to the service the visitor chooses: ModelScope, Alibaba Cloud (Qwen), DeepSeek or another OpenAI-compatible address that allows calls from web pages. On your own computer the page can use the model of `config.json` instead.
 - The model describes the drawing as data. The page computes the drawing, measures it, and compares it with the given facts and the answer. Differences go back to the model, at most twice. This is the feedback loop of the thesis applied to a problem.
+- An equation is checked by putting the answer into it, and the page looks for forgotten solutions. Calculations with plain numbers in the steps are done again.
+- The second check can be switched off. Another request reads every step, a judge removes false alarms, and the author corrects what is left, once. It costs 1 to 3 more requests for each problem. It is AI too and can miss a mistake.
+- The teacher video is made from the solution without AI. For your own problems the AI can write a richer script with one more request. Lengths and angles that do not agree with the picture are not written.
+- Photos can be read by another service than the one that solves, for example when that model cannot see pictures.
 - **Answer checked** means that the calculated answer agrees with the measured drawing. It does not prove every sentence of the explanation. If the model misreads the problem, drawing and answer can agree and still be wrong.
 - The feature list follows a colleague's site, [MathMate](https://yomoodxycmlmath-ai.com/). Code, design and examples here are separate.
 
@@ -126,7 +130,7 @@ The first three use the same standard model, so differences come from the method
 | `sceneagents/agents.py` | AutoGen agents, adaptive allocation, feedback loop, edit agent |
 | `sceneagents/prompts.py` | All prompts |
 | `sceneagents/server.py` | Local server for the browser app |
-| `sceneagents/web/` | Browser app. `builder.html`: scenes. `lessons.js`, `practice.js`: course texts and exercises. `lab.js`, `labs2.js`, `labs3.js`: interactive topics. `film.js`: lessons as a video. `solve.js`, `solve-ai.js`, `solve-geo.js`, `solve-text.js`, `solve-examples.js`: the page Solve a problem. `i18n.js`, `zh.js`, `zh-lessons.js`: Chinese. `tex.js`: formulas. `network.js`: agent runs |
+| `sceneagents/web/` | Browser app. `builder.html`: scenes. `lessons.js`, `practice.js`: course texts and exercises. `lab.js`, `labs2.js`, `labs3.js`: interactive topics. `film.js`: lessons as a video. `solve.js`, `solve-ai.js`, `solve-geo.js`, `solve-text.js`, `solve-examples.js`, `solve-film.js` (teacher video), `solve-topics.js` (knowledge cards): the page Solve a problem. `i18n.js`, `zh.js`, `zh-lessons.js`: Chinese. `tex.js`: formulas. `network.js`: agent runs |
 | `sceneagents/benchmark.py`, `benchmark/tasks.json` | 30 tasks and their answer keys |
 | `sceneagents/experiment.py` | Experiment runner and statistics |
 | `sceneagents/faults.py`, `results/faults.csv` | Fault-injection study and its measured results |
