@@ -45,3 +45,4 @@ pre{font:13px/1.5 "IBM Plex Mono",Consolas,monospace;background:var(--soft);padd
 .issues{padding-left:18px;font-size:14px;margin-top:8px}
 @media(max-width:1180px){.lab{grid-template-columns:230px minmax(0,1fr)}.lab>.side{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:16px}.side .panel+.panel{margin-top:0}.tabs{grid-template-columns:repeat(3,1fr)}.net{grid-template-columns:1fr}}
 @media(max-width:760px){.lab{grid-template-columns:1fr}.lab>.mid{order:-1}.lab>.side{grid-template-columns:1fr}.tabs{grid-template-columns:repeat(2,1fr)}.cmp{grid-template-columns:1fr;gap:18px}}
+@media(max-width:700px){.net .wide{overflow-x:auto}.net #graph{width:720px}}

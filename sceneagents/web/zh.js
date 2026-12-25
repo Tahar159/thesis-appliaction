@@ -216,6 +216,8 @@ true slope f′(x) => 真实斜率 f′(x)
 difference => 差
 second derivative f″(x) => 二阶导数 f″(x)
 The error of the secant is about <i>h</i>·f″(x)/# = #, so halving <i>h</i> roughly halves the error. => 割线的误差约为 <i>h</i>·f″(x)/# = #，所以 <i>h</i> 减半，误差大约也减半。
+undefined => 无定义
+The function has no value or no slope here. Choose another point x. => 函数在这里没有值或没有斜率，请换一个点 x。
 The function is rising here. => 函数在这里上升。
 The function is falling here. => 函数在这里下降。
 The slope is zero here: a local minimum. => 这里斜率为零：局部极小值。

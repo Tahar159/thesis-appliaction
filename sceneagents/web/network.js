@@ -68,7 +68,7 @@ $('task').innerHTML=[...new Set(RUNS.map(r=>r.task))].map(t=>`<option value="${t
 $('task').onchange=$('cond').onchange=()=>choose($('task').value,$('cond').value);
 $('speed').onchange=e=>{ spd=+e.target.value; };
 $('play').onclick=()=>{ if (!playing&&T>=end()-1e-6) T=0; setPlay(!playing); };
-$('next').onclick=()=>{ setPlay(false); const t=[...new Set(run.turns.map(t=>t.end))].sort((a,b)=>a-b).find(e=>e>T+1e-6); if (t===undefined) { T=0; return; } T=t; pick=run.turns.find(q=>q.end===t).role; setPlay(false); };
+$('next').onclick=()=>{ setPlay(false); const t=[...new Set(run.turns.map(t=>t.end))].sort((a,b)=>a-b).find(e=>e>T+1e-6); if (t===undefined) { T=0; setPlay(false); return; } T=t; pick=run.turns.find(q=>q.end===t).role; setPlay(false); };
 $('time').oninput=e=>{ T=+e.target.value; setPlay(false); };
 const sel=e=>{ const n=e.target.closest?.('.node'); if (n) { pick=n.dataset.k; draw(); } };
 $('graph').onpointerdown=sel; $('graph').onkeydown=e=>{ if (e.key==='Enter'||e.key===' ') { e.preventDefault(); sel(e); } };
